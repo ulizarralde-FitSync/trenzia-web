@@ -46,6 +46,11 @@ a.card{box-shadow:inset 3px 0 0 var(--o)}
 .convs li{display:flex;justify-content:space-between;gap:8px;padding:6px 0 0;margin-top:6px;border-top:1px solid var(--sep);color:var(--k)}
 .sin{font-size:14px;color:var(--titanio);margin:8px 0 0;padding-top:6px;border-top:1px solid var(--sep)}
 .sin a{color:var(--k);text-decoration:underline}
+/* Sin convocatoria cargada (revisión del web-68): en tinta, no en hueso; así se distinguen de las cargadas */
+.card.sin-carga{background:var(--k);border:1px solid var(--line);color:var(--txt)}
+.card.sin-carga p{color:var(--muted)}
+.card.sin-carga .sin{color:var(--muted);border-top-color:var(--line)}
+.card.sin-carga .sin a{color:var(--txt);text-decoration:underline}
 .est{flex:none;font-size:12.5px;border-radius:999px;padding:2px 10px;border:1px solid;white-space:nowrap;align-self:flex-start}
 /* Las etiquetas van sobre hueso: colores de texto con 4,5:1; «Próximamente», relleno naranja */
 .est.inscripcion_abierta,.est.inscripcion{color:var(--azul);border-color:var(--azul)}
