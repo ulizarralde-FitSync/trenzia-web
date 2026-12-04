@@ -1,9 +1,11 @@
 /* Páginas de probadores (probar*.html). Mismo aspecto que la portada.
    Paleta V2 (web-68): fondo tinta, campos y tarjetas en hueso con texto tinta,
    naranja solo de relleno o como texto sobre tinta. Ver ESTILO.md. */
-:root{color-scheme:dark;--o:#FF5A1F;--k:#0B0C0E;--txt:#FAFAFA;--line:#3A3E44;--muted:#B8BCC4;--soft:#B8BCC4;--field:#EDE9E1;--titanio:#5B6068;--sep:#D6D1C7;--err:#FF8A7A;--err-hueso:#B42318;--ok:#1F9A55}
+@font-face{font-family:Inter;src:url(/fuentes/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}@font-face{font-family:Poppins;src:url(/fuentes/poppins-latin-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{color-scheme:dark;--o:#FF5A1F;--k:#0B0C0E;--txt:#FAFAFA;--line:#5B6068;--muted:#9A9FA8;--soft:#9A9FA8;--field:#EDE9E1;--titanio:#5B6068;--sep:#D6D1C7;--err:#FF8A7A;--err-hueso:#B42318;--ok:#1F9A55}
+h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:700}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--k);color:var(--txt);line-height:1.6}
+body{margin:0;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--k);color:var(--txt);line-height:1.6}
 main{max-width:640px;margin:0 auto;padding:48px 16px 48px}
 .brand{display:flex;align-items:center;gap:12px;margin-bottom:32px;color:var(--txt);text-decoration:none}
 .brand img{width:auto;height:40px}

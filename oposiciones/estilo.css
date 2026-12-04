@@ -5,9 +5,11 @@
    Paleta V2 (web-68): fondo tinta; tarjetas, tablas y campos en hueso con
    texto tinta y secundario titanio. El naranja va de relleno o como texto
    sobre tinta, nunca como texto sobre hueso. */
-:root{color-scheme:dark;--o:#FF5A1F;--k:#0B0C0E;--txt:#FAFAFA;--line:#3A3E44;--muted:#B8BCC4;--soft:#B8BCC4;--list:#FAFAFA;--hueso:#EDE9E1;--titanio:#5B6068;--sep:#D6D1C7;--apagado:#868B93;--err:#FF8A7A;--err-hueso:#B42318;--ok:#1F9A55;--ok-texto:#16713F;--azul:#1D5C99}
+@font-face{font-family:Inter;src:url(/fuentes/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}@font-face{font-family:Poppins;src:url(/fuentes/poppins-latin-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{color-scheme:dark;--o:#FF5A1F;--k:#0B0C0E;--txt:#FAFAFA;--line:#5B6068;--muted:#9A9FA8;--soft:#9A9FA8;--list:#FAFAFA;--hueso:#EDE9E1;--titanio:#5B6068;--sep:#D6D1C7;--apagado:#868B93;--err:#FF8A7A;--err-hueso:#B42318;--ok:#1F9A55;--ok-texto:#16713F;--azul:#1D5C99}
+h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:700}
 *{box-sizing:border-box}
-body{margin:0;background:var(--k);color:var(--txt);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+body{margin:0;background:var(--k);color:var(--txt);font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
 main{max-width:640px;margin:0 auto;padding:24px 16px 48px}
 a{color:var(--txt)}
 .proto{border:1px dashed #FFD54A;color:#FFE38A;border-radius:12px;padding:10px 14px;font-size:14px;margin:0 0 24px}
