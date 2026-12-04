@@ -4,14 +4,14 @@ Lo que hay publicado hoy en la web. Si vas a cambiar o añadir algo, mantén est
 
 ## Colores
 
-Paleta V2 (web-68, diciembre de 2026): la de la app. Tinta de fondo, hueso para lo que se lee de cerca y naranja para lo que hay que ver primero.
+Paleta oficial V2 con icono (Urko, 04/12/2026): la misma en la app, la web y las redes. Muestra: `comercial/marca/anexos/Paleta-oficial-V2-con-icono-2026-12-04.png`. Tinta de fondo, hueso para lo que se lee de cerca y naranja para acciones y acento. Grises oficiales: `#5B6068`, `#868B93` y `#9A9FA8`.
 
 | Uso | Color |
 |---|---|
 | Fondo de página (tinta) | `#0B0C0E` |
 | Texto sobre el fondo y titulares | `#FAFAFA` |
-| Texto secundario sobre el fondo (entradilla, ayudas, pie) | `#B8BCC4` |
-| Bordes y líneas sobre el fondo | `#3A3E44` |
+| Texto secundario sobre el fondo (entradilla, ayudas, pie) | `#9A9FA8` (7,4:1; hasta el 04/12, `#B8BCC4`) |
+| Bordes y líneas sobre el fondo | `#5B6068` (3,1:1; hasta el 04/12, `#3A3E44`) |
 | Tarjetas, campos, tablas y cajas (hueso) | `#EDE9E1`, con texto tinta `#0B0C0E` |
 | Texto secundario en las tarjetas (titanio) | `#5B6068` |
 | Separadores dentro de las tarjetas | `#D6D1C7` |
@@ -34,11 +34,11 @@ En `probar.css` están como variables: `--o` (naranja), `--k` (tinta), `--txt`, 
 
 ## Tipografía
 
-- Fuente del sistema, sin fuentes externas: `-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif`.
+- Texto en **Inter** y titulares (h1 y h2) en **Poppins Bold**, como la app (paleta oficial, 04/12/2026). Alojadas en la propia web, en `/fuentes/` (woff2 recortadas a alfabeto latino, de Fontsource, licencia OFL en `fuentes/OFL-*.txt`), con `font-display: swap`; nunca desde Google Fonts. Si no cargan, la del sistema: `-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif`. El logo ya lleva Poppins trazada en vectores.
 - Interlineado 1,6.
 - Titular principal (h1): 34 px en la portada y 30 px en las páginas de probadores, negrita, interlineado 1,2. La parte destacada va en naranja (`<em>` sin cursiva). En las páginas legales, 28 px.
 - Títulos de sección (h2): 26 px en la portada, 20 px en las páginas de probadores y 21 px en las legales.
-- Entradilla: 18 o 19 px, en `#B8BCC4`.
+- Entradilla: 18 o 19 px, en `#9A9FA8`.
 - Texto pequeño (ayudas, pie): 14 px.
 - Campos de formulario: 16 px como mínimo, para que el iPhone no haga zoom.
 
@@ -57,10 +57,10 @@ Fuente única: el kit del logo v3 (`tienda\trenzia-logo-v3\`, con cesión de der
 - **Botón secundario:** transparente, borde de 2 px y texto en negrita, los dos en `#FAFAFA`, también en píldora (web-68; antes, borde naranja). A 17 px en el móvil para que quepa en una línea; desde 520 px de ancho va al lado del principal, a 19 px y con su misma altura.
 - **Insignias de las tiendas** (web-66): las oficiales en español, sin modificar, en `img/`: «Consíguelo en el App Store» (`insignia-app-store.svg`, de Apple Marketing Tools: en español de España dice «Consíguelo», no «Descárgalo») y «Disponible en Google Play» (`insignia-google-play.png`, del generador de Google, con margen transparente arriba y abajo). El `alt` es el texto de la insignia. App Store a 48 px de alto y Google Play a 62 px, para que se vean del mismo tamaño y quepan en una línea a 375 px. Nunca una insignia redibujada. Enlazan a la ficha de cada tienda en la misma pestaña, con `rel="noopener"`.
 - **Tarjetas y cajas:** fondo hueso `#EDE9E1` sin borde, texto tinta, esquinas de 12 px, relleno de 18 a 20 px. Dentro, los botones secundarios van en tinta. Las tarjetas de la lista del selector de oposición, más compactas: 14 × 16 px.
-- **Campos de formulario:** fondo hueso `#EDE9E1`, texto tinta, borde `#3A3E44`, esquinas de 8 px. Dentro de una tarjeta hueso, fondo `#FAFAFA` y borde titanio.
-- **Chips de filtro:** píldora hueso con texto tinta y borde `#3A3E44`. Seleccionado: relleno naranja y texto tinta en negrita.
-- **Capturas de la app** (portada, web-61): imagen de producto, no decoración. Pantallas reales de la app, recortadas por dentro del marco de la tienda (sin el rótulo ni el borde del marco). Sin marco de teléfono dibujado, sin sombras ni degradados: esquinas de 12 px y borde de 1 px `#3A3E44`. En WebP, a 390 px y a 780 px (2x) en `img/`, con `width` y `height`, `loading="lazy"` y un `alt` que describe la pantalla. Como mucho 320 px de ancho en el móvil y 280 px en escritorio, donde van a un lado y el texto al otro, alternando.
-- **Bloque de captura:** título (h3) de 21 px y dos líneas de texto en `#B8BCC4`.
+- **Campos de formulario:** fondo hueso `#EDE9E1`, texto tinta, borde `#5B6068`, esquinas de 8 px. Dentro de una tarjeta hueso, fondo `#FAFAFA` y borde titanio.
+- **Chips de filtro:** píldora hueso con texto tinta y borde `#5B6068`. Seleccionado: relleno naranja y texto tinta en negrita.
+- **Capturas de la app** (portada, web-61): imagen de producto, no decoración. Pantallas reales de la app, recortadas por dentro del marco de la tienda (sin el rótulo ni el borde del marco). Sin marco de teléfono dibujado, sin sombras ni degradados: esquinas de 12 px y borde de 1 px `#5B6068`. En WebP, a 390 px y a 780 px (2x) en `img/`, con `width` y `height`, `loading="lazy"` y un `alt` que describe la pantalla. Como mucho 320 px de ancho en el móvil y 280 px en escritorio, donde van a un lado y el texto al otro, alternando.
+- **Bloque de captura:** título (h3) de 21 px y dos líneas de texto en `#9A9FA8`.
 - **Línea de posición:** una frase de 19 px en `#FAFAFA`, con borde naranja de 3 px a la izquierda y 16 px de separación.
 - **Preguntas frecuentes** (portada): desplegables (`<details>`), cada una en una tarjeta hueso con texto tinta, la pregunta en negrita a 17 px y la respuesta debajo de una línea `#D6D1C7`; los enlaces, en tinta y subrayados. Cada una lleva `data-faq` con un identificador corto (para el evento `faq_abierta`) y van también en el JSON-LD como `FAQPage`, con el mismo texto.
 - **Foco (accesibilidad):** contorno de 2 px: `#FAFAFA` sobre el fondo, tinta dentro de las tarjetas hueso y del bloque naranja, naranja en los campos. No se quita nunca.
@@ -72,7 +72,7 @@ Mismas medidas que las páginas de probadores (640 px, h1 de 30 px). Su estilo e
 - **Tarjeta de organismo** (índice): hueso con texto tinta, 14 × 16 px. Si tiene página, lleva la barra naranja a la izquierda (`box-shadow: inset`) y una flecha `›` en tinta.
 - **Etiqueta de estado de la convocatoria:** píldora de 12,5 px con borde y texto del mismo color: azul `#1D5C99` para «Inscripción abierta», verde (`#16713F`, borde `#1F9A55`) para «Pruebas pendientes», relleno naranja con texto tinta para «Próximamente» y titanio con borde `#868B93` para «Cerrada», «Anulada» y «Suspendida». El texto es el estado tal como llega de la app; si no tiene fecha, añade «, sin fecha».
 - **Selector de convocatorias:** una tarjeta-botón hueso por convocatoria, una sola elegida (`role="radio"`). La elegida, con borde naranja y la barra naranja a la izquierda.
-- **Avisos:** caja de 14 px sobre el fondo, con borde `#3A3E44` y borde izquierdo de 3 px: gris para «sin fecha» y «no revisado por Trenzia», naranja para los demás. Siempre va el último: «Fuente:» con el enlace a las bases. «Manda siempre la convocatoria oficial» va una sola vez, al final de la frase de cotejo, y el pie de la página lo repite.
+- **Avisos:** caja de 14 px sobre el fondo, con borde `#5B6068` y borde izquierdo de 3 px: gris para «sin fecha» y «no revisado por Trenzia», naranja para los demás. Siempre va el último: «Fuente:» con el enlace a las bases. «Manda siempre la convocatoria oficial» va una sola vez, al final de la frase de cotejo, y el pie de la página lo repite.
 - **Tablas de marcas:** dentro de un desplegable («Ver la tabla oficial»), dos columnas (Marca y Puntos), dentro de la tarjeta hueso de la prueba, con una línea `#D6D1C7` entre filas; la fila de tu marca, con relleno naranja y texto tinta. Si la prueba puntúa en escala lineal, la tabla tiene solo dos filas y debajo la frase «Entre medias, proporcional (dos decimales)».
 - **Calculadora:** una tarjeta hueso por prueba con el campo de la marca (16 px, máximo 150 px de ancho), los puntos en grande (22 px, negrita), una barra de progreso naranja de 6 px sobre `#D6D1C7` y un mensaje de 14 px en verde `#16713F` (apto) o rojo `#B42318` (no apto). Debajo, la tarjeta hueso del total (30 px) con la regla de la convocatoria en una lista con ✓, ✕ u ○.
 - **Sexo:** control segmentado en píldora; el elegido, con relleno naranja y texto tinta.
@@ -85,7 +85,7 @@ Mismas medidas que las páginas de probadores (640 px, h1 de 30 px). Su estilo e
 - Márgenes laterales de 16 a 20 px.
 - Móvil primero: casi todas las visitas llegarán desde Instagram y TikTok. En pantalla ancha, como mucho tres columnas (como "Cómo funciona", a partir de 720 px).
 - Nunca scroll horizontal.
-- Pie con una línea `#3A3E44` arriba, enlaces en `#FAFAFA` y texto en `#B8BCC4`.
+- Pie con una línea `#5B6068` arriba, enlaces en `#FAFAFA` y texto en `#9A9FA8`.
 
 ## Técnico
 
@@ -105,4 +105,4 @@ Mismas medidas que las páginas de probadores (640 px, h1 de 30 px). Su estilo e
 
 ## Pendiente
 
-Los colores ya son los de la app (paleta V2, web-68). Falta la fuente: la app usa Inter y la web la del sistema. Unificarla es una mejora posible, siempre con Inter alojada en la propia web (no desde Google Fonts).
+Colores y fuentes ya son los de la app (paleta oficial, 04/12/2026). Fuera de la paleta quedan, a propósito: el verde de texto `#16713F` (el oficial `#1F9A55` da 3,0:1 sobre hueso y no llega para texto), el separador hueso `#D6D1C7`, el azul `#1D5C99` y los rojos de error, que son funcionales. La `og-image.png` sigue con fondo `#0C0C0C` y el blanco del logo es el del kit.
