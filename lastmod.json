@@ -1,7 +1,7 @@
 {
   "oposiciones/": {
-    "hash": "ccc0ab3c76501e83",
-    "fecha": "2026-12-04"
+    "hash": "aac9e4bb5fd80ef7",
+    "fecha": "2026-12-05"
   },
   "oposiciones/bomberos-auton-cantabria.html": {
     "hash": "af5eb7c8b2dff496",
@@ -19,6 +19,10 @@
     "hash": "fe8ee25dc82e68b3",
     "fecha": "2026-12-02"
   },
+  "oposiciones/bomberos-auton-murcia.html": {
+    "hash": "9d2d6cbeb6dc4094",
+    "fecha": "2026-12-05"
+  },
   "oposiciones/bomberos-auton-navarra.html": {
     "hash": "e4603886f5f312ed",
     "fecha": "2026-12-02"
@@ -32,8 +36,8 @@
     "fecha": "2026-12-02"
   },
   "oposiciones/bomberos-mun-alicante.html": {
-    "hash": "0487d1b54d3008a2",
-    "fecha": "2026-12-02"
+    "hash": "434af259e4ed7391",
+    "fecha": "2026-12-05"
   },
   "oposiciones/bomberos-mun-bilbao.html": {
     "hash": "82d518bb8a65e624",
@@ -43,13 +47,17 @@
     "hash": "15543b1b508e2a37",
     "fecha": "2026-12-02"
   },
+  "oposiciones/bomberos-mun-la-oliva.html": {
+    "hash": "3ce2f6c0c2b7d031",
+    "fecha": "2026-12-05"
+  },
   "oposiciones/bomberos-mun-sevilla.html": {
     "hash": "636df1c168e8f3e6",
     "fecha": "2026-12-04"
   },
   "oposiciones/bomberos-mun-toledo.html": {
-    "hash": "77520e226e98ab21",
-    "fecha": "2026-12-02"
+    "hash": "0375acf15e373668",
+    "fecha": "2026-12-05"
   },
   "oposiciones/bomberos-mun-torrelavega.html": {
     "hash": "cebef330ab483f49",
@@ -75,6 +83,10 @@
     "hash": "61acab1b7eddf716",
     "fecha": "2026-12-02"
   },
+  "oposiciones/bomberos-prov-granada.html": {
+    "hash": "212cb5c6eb23da5f",
+    "fecha": "2026-12-05"
+  },
   "oposiciones/bomberos-prov-toledo.html": {
     "hash": "9a65b02e8ca53c72",
     "fecha": "2026-12-02"
@@ -96,8 +108,12 @@
     "fecha": "2026-12-02"
   },
   "oposiciones/mossos-desquadra.html": {
-    "hash": "6c92001653135be5",
-    "fecha": "2026-12-04"
+    "hash": "deb1f82ab9689eb0",
+    "fecha": "2026-12-05"
+  },
+  "oposiciones/pl-caldes-destrac.html": {
+    "hash": "abee9bd1b46a3496",
+    "fecha": "2026-12-05"
   },
   "oposiciones/policia-municipal-madrid.html": {
     "hash": "a3d448c2a41555c9",
@@ -106,6 +122,18 @@
   "oposiciones/policia-local-murcia.html": {
     "hash": "e75c5b443031841e",
     "fecha": "2026-12-02"
+  },
+  "oposiciones/pl-roses.html": {
+    "hash": "04c9cb4a9880cb71",
+    "fecha": "2026-12-05"
+  },
+  "oposiciones/pl-sant-esteve-sesrovires.html": {
+    "hash": "3c9a86a290033471",
+    "fecha": "2026-12-05"
+  },
+  "oposiciones/pl-torello.html": {
+    "hash": "918d075556ef5933",
+    "fecha": "2026-12-05"
   },
   "oposiciones/policia-local-zaragoza.html": {
     "hash": "ea44ef581fcbe25f",
@@ -128,15 +156,19 @@
     "fecha": "2026-12-02"
   },
   "oposiciones/policia-local-comunitat-valenciana.html": {
-    "hash": "b71beacdf8abf1d0",
-    "fecha": "2026-12-02"
+    "hash": "b0caa3e2e5240f80",
+    "fecha": "2026-12-05"
   },
   "oposiciones/policia-local-extremadura.html": {
-    "hash": "3e083618c3c1d8d1",
-    "fecha": "2026-12-02"
+    "hash": "3b972c25c4803ba2",
+    "fecha": "2026-12-05"
   },
   "oposiciones/policia-local-galicia.html": {
     "hash": "58d28f2e351adc56",
     "fecha": "2026-12-02"
+  },
+  "oposiciones/policia-local-puigcerda.html": {
+    "hash": "b629a911ff74aa8f",
+    "fecha": "2026-12-05"
   }
 }

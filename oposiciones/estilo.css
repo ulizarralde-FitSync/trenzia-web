@@ -155,6 +155,8 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-si
 .fecha-nac{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 0}
 .fecha-nac label{font-size:14px;color:var(--soft)}
 .fecha-nac input{max-width:190px}
+/* T-041 (05/12): sobre tinta, el titanio no llega a 4,5:1 (3,09): la unidad de la edad y el mensaje sin edad, en gris claro (7,6:1). */
+.fecha-nac .unidad,#calc-cuerpo>.msg{color:var(--muted)}
 .nota-edad{font-size:14px;color:var(--muted);margin:8px 0 0}
 .lineal{font-size:14px;color:var(--muted);margin:4px 0 0}
 footer a{color:var(--txt)}
