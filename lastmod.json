@@ -1,7 +1,7 @@
 {
   "oposiciones/": {
-    "hash": "3bfd160deb522efa",
-    "fecha": "2026-12-05"
+    "hash": "f22bddb620fae3e4",
+    "fecha": "2026-12-06"
   },
   "oposiciones/bomberos-auton-cantabria.html": {
     "hash": "af5eb7c8b2dff496",
@@ -152,8 +152,8 @@
     "fecha": "2026-12-02"
   },
   "oposiciones/policia-local-andalucia.html": {
-    "hash": "295dd491b633eff0",
-    "fecha": "2026-12-05"
+    "hash": "c65e417af4930a28",
+    "fecha": "2026-12-06"
   },
   "oposiciones/policia-local-castilla-y-leon.html": {
     "hash": "3f0c904af414c7cf",
@@ -174,5 +174,9 @@
   "oposiciones/policia-local-puigcerda.html": {
     "hash": "b629a911ff74aa8f",
     "fecha": "2026-12-05"
+  },
+  "oposiciones/policia-mun-barcelona.html": {
+    "hash": "33861cb27e61a603",
+    "fecha": "2026-12-06"
   }
 }
