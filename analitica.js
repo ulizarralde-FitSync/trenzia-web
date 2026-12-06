@@ -11,20 +11,21 @@
  * - Sin perfiles de persona, sin autocapture, sin grabación, encuestas, heatmaps ni flags.
  * - Nada personal: solo códigos y números. La URL va sin query, salvo ref y utm_*.
  * - Con «No rastrear» o Global Privacy Control, no se carga nada.
- * - Solo en trenzia.es: en local o en una vista previa no sale nada.
+ * - Solo en trenzia.es y trenzia.app (la portada pt-BR, T-126): en local o en una vista previa no sale nada.
+ * - Todos los eventos llevan idioma: el lang de la página («es» o «pt-BR», T-126).
  *
  * Eventos de clic: clic_probar (enlaces a probar), clic_oposiciones (los de la portada
  * a /oposiciones/, con su origen) y clic_tienda (los de App Store y Google Play, con
  * tienda y origen; web-66). faq_abierta: al abrir una pregunta frecuente de la portada. Un clic antes de que cargue posthog-js (tras load, cuando
  * el navegador queda ocioso, 3 s como mucho) se queda en la cola y se pierde al cambiar de página.
  *
- * Lo cargan la portada, probar y /oposiciones/. Las páginas con token
+ * Lo cargan la portada (también la pt-BR), probar y /oposiciones/. Las páginas con token
  * (probar-confirmar, probar-gestionar, opinion), la 404 y los legales, no.
  */
 (function () {
   "use strict";
   var cola = (window.trz = window.trz || []);
-  if (location.hostname !== "trenzia.es") return;
+  if (location.hostname !== "trenzia.es" && location.hostname !== "trenzia.app") return;
   if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true) return;
 
   // La clave del proyecto de PostHog es pública por diseño (la misma que la app).
@@ -70,11 +71,11 @@
     var u;
     try { u = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
     // A una tienda (web-66): tienda app_store o google_play, y origen portada_arriba,
-    // portada_faq, probar u otro. Solo códigos.
+    // portada_abajo (el botón final de la portada pt-BR), portada_faq, probar u otro. Solo códigos.
     var tienda = u.hostname === "apps.apple.com" ? "app_store" : u.hostname === "play.google.com" ? "google_play" : null;
     if (tienda) {
       var origen = a.dataset.origen;
-      if (!/^(portada_arriba|portada_faq|probar)$/.test(origen || "")) origen = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
+      if (!/^(portada_arriba|portada_abajo|portada_faq|probar)$/.test(origen || "")) origen = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
       cola.push(["clic_tienda", { tienda: tienda, origen: origen }]);
       return;
     }
@@ -126,7 +127,8 @@
         disable_compression: true,
         before_send: antesDeEnviar,
         loaded: function (ph) {
-          ph.register(ref ? { canal: "web", ref: ref } : { canal: "web" });
+          var idioma = /^(es|pt-BR)$/.test(document.documentElement.lang) ? document.documentElement.lang : "otro";
+          ph.register(ref ? { canal: "web", idioma: idioma, ref: ref } : { canal: "web", idioma: idioma });
           ph.capture("$pageview");
           // Lo que se apuntó antes de cargar, y desde ahora, directo.
           for (var i = 0; i < cola.length; i++) enviar(ph, cola[i]);
