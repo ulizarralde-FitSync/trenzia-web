@@ -11,12 +11,12 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <title>Trenzia · Un plan para todas tus pruebas físicas</title>
 <link rel="canonical" href="https://trenzia.es/">
-<meta name="description" content="Trenzia reparte todas las pruebas físicas de tu oposición en un plan con el baremo de tu convocatoria y lo ajusta cada día según cómo llegas.">
+<meta name="description" content="Trenzia reparte carrera, natación, fuerza y técnica en tu semana, con el baremo de las bases de tu convocatoria y el tiempo que tú tienes.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trenzia">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Trenzia · Un plan para todas tus pruebas físicas">
-<meta property="og:description" content="Trenzia reparte todas las pruebas físicas de tu oposición en un plan con el baremo de tu convocatoria y lo ajusta cada día según cómo llegas.">
+<meta property="og:description" content="Trenzia reparte carrera, natación, fuerza y técnica en tu semana, con el baremo de las bases de tu convocatoria y el tiempo que tú tienes.">
 <meta property="og:url" content="https://trenzia.es/">
 <meta property="og:image" content="https://trenzia.es/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -62,7 +62,7 @@
    "name": "Trenzia",
    "applicationCategory": "HealthApplication",
    "operatingSystem": "iOS, Android",
-   "description": "Trenzia es una app para preparar las pruebas físicas de las oposiciones: bomberos, Ertzaintza, Policía Local, policía y ejército. Calcula cuánto te falta para el apto con el baremo oficial de tu convocatoria, junta todas las pruebas en un plan semanal que se adapta a cómo llegas cada día y permite hacer simulacros con nota. Hecha en Bilbao (España).",
+   "description": "Trenzia es una app para preparar las pruebas físicas de las oposiciones: bomberos, Ertzaintza, Policía Local, policía y ejército. Calcula cuánto te falta para el apto con el baremo de las bases de tu convocatoria, junta todas las pruebas en un plan semanal que se adapta a cómo llegas cada día y permite hacer simulacros con nota. Hecha en Bilbao (España).",
    "url": "https://trenzia.es/",
    "publisher": {
     "@id": "https://trenzia.es/#organizacion"
@@ -94,6 +94,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Trenzia organiza tu plan y lo ajusta cada día a cómo llegas. El trabajo de un preparador es otro y muy valioso: corregir tu técnica y ver qué le conviene a tu cuerpo, algo que una app no ve. Si ya tienes uno, Trenzia ordena todas tus pruebas en un solo plan y tu preparador puede centrarse en lo que solo una persona puede ver."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hacéis con mis datos de salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tu plan se calcula con datos de salud: tus marcas, tus sesiones, cómo llegas cada mañana (sueño, estrés, agujetas) y, solo si quieres contarlo, tus lesiones. Solo los usamos con tu consentimiento explícito, que te pedimos en la app antes de empezar, y solo para preparar tu plan y ajustarlo. Lo que cuentas en «Salud y lesiones» es voluntario y puedes borrarlo cuando quieras desde esa pantalla. Para redactar tu plan y responder al entrenador con IA, enviamos parte de tus datos a Anthropic, nuestro proveedor de IA, que los procesa en Estados Unidos. No recibe tu nombre, ni tu correo, ni ningún identificador de tu cuenta, ni tus lesiones, y no usa tus datos para entrenar sus modelos. No vendemos tus datos ni los usamos para publicidad. Puedes retirar tu consentimiento cuando quieras desde Ajustes. Como la app no funciona sin estos datos, retirarlo supone eliminar tu cuenta y tus datos. Todo el detalle está en la política de privacidad (https://trenzia.es/privacidad.html)."
      }
     },
     {
@@ -190,6 +198,7 @@
  .bloque h3{font-size:20px;line-height:26px;letter-spacing:-.01em;margin:0 0 8px}
  .bloque p{margin:0;color:var(--muted)}
  @media (min-width:720px){.bloque{grid-template-columns:280px 1fr;gap:48px;align-items:center}.bloque:nth-child(even){grid-template-columns:1fr 280px}.bloque:nth-child(even) .captura{order:2}}
+ .bloque.sin-captura{display:block;max-width:720px;border-left:3px solid var(--borde);padding-left:16px}
  .posicion{font-size:19px;border-left:3px solid var(--o);padding:4px 0 4px 16px;margin:48px 0 0;max-width:720px}
 
  /* 5. Cómo funciona: tres pasos en tarjetas hueso, con la cifra grande */
@@ -201,6 +210,11 @@
  .pasos li div strong{color:var(--bg)}
  @media (min-width:720px){.pasos{grid-template-columns:repeat(3,1fr)}.pasos li{flex-direction:column}}
 
+ /* 6. Cómo planifica Trenzia: el resumen y la frase que más protege */
+ .metodo ul{margin:0 0 20px;padding:0 0 0 20px;max-width:720px;display:grid;gap:8px}
+ .metodo li::marker{color:var(--o)}
+ .nadie{font-size:19px;font-weight:600;background:var(--s1);border:1px solid var(--borde);border-radius:var(--r);padding:16px 18px;margin:0 0 12px;max-width:720px}
+
  /* 7. Para qué oposiciones */
  .cuerpos{font-size:19px;line-height:1.5;margin:0 0 20px;max-width:720px}
  .enlace-flecha{font-weight:700;font-size:17px;display:inline-flex;align-items:center;min-height:44px}
@@ -209,7 +223,8 @@
  .faq{max-width:720px}
  .faq details{background:var(--s1);border:1px solid var(--borde);border-radius:var(--r);padding:0 18px;margin:0 0 8px}
  .faq summary{cursor:pointer;font-weight:600;font-size:17px;padding:14px 0;min-height:44px}
- .faq details p{margin:0;padding:12px 0 16px;border-top:1px solid var(--borde);color:var(--muted)}
+ .faq details>p,.faq .resp{margin:0;padding:12px 0 16px;border-top:1px solid var(--borde);color:var(--muted)}
+ .faq .resp p{margin:0 0 10px}.faq .resp p:last-child{margin:0}
  .faq details a{color:var(--txt);text-decoration:underline}
 
  /* Cierre: el bloque destacado, naranja con las tres líneas de fondo muy tenues */
@@ -242,8 +257,8 @@
 <main class="ancho">
  <div class="heroe">
   <div>
-   <h1>Preparas varias pruebas físicas. <em>¿Qué entrenas hoy?</em></h1>
-   <p class="entradilla">Carrera, natación, cuerda, press banca. Cada prueba pide algo distinto y la semana no da para todo. Trenzia las reparte en un plan con el baremo de tu convocatoria y lo ajusta cada día según cómo llegas.</p>
+   <h1>Tus pruebas físicas en un plan que <em>se ajusta cada día a cómo llegas.</em></h1>
+   <p class="entradilla">Trenzia reparte carrera, natación, fuerza y técnica en tu semana, con el baremo de las bases de tu convocatoria y el tiempo que tú tienes.</p>
    <p class="tiendas" id="descarga">
     <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_arriba"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
     <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_arriba"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
@@ -258,29 +273,28 @@
   <ul>
    <li>Entrenas mucho y no sabes si llegas.</li>
    <li>Acabas entrenando tu prueba favorita y la floja se queda atrás.</li>
-   <li>En muchas convocatorias, una sola prueba por debajo del mínimo te deja fuera.</li>
+   <li>En muchas convocatorias, una sola prueba por debajo del mínimo elimina.</li>
   </ul>
  </section>
 
  <section class="resuelve" aria-labelledby="resuelve-titulo">
   <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>02</p>
-  <h2 id="resuelve-titulo">Cómo lo resuelve Trenzia</h2>
+  <h2 id="resuelve-titulo">Qué hace Trenzia</h2>
   <div class="bloques">
    <div class="bloque">
     <img class="captura" src="img/app-semana-390.webp" srcset="img/app-semana-390.webp 390w, img/app-semana-780.webp 780w" sizes="280px" width="390" height="750" loading="lazy" decoding="async" alt="Pantalla Semana de la app: el plan del 16 al 22 de noviembre, con carrera, dominadas y salto de altura en días distintos y uno de descanso.">
-    <div><h3>Un solo plan para todas tus pruebas</h3><p>Reparte carrera, natación, fuerza y técnica en tu semana, sin pasarte de carga ni dejar ninguna atrás.</p></div>
-   </div>
-   <div class="bloque">
-    <img class="captura" src="img/app-hoy-390.webp" srcset="img/app-hoy-390.webp 390w, img/app-hoy-780.webp 780w" sizes="280px" width="390" height="765" loading="lazy" decoding="async" alt="Pantalla Hoy de la app: 118 días para el examen y cómo llegas hoy, 81, con la sesión al 100 %.">
-    <div><h3>Sabes qué toca hoy</h3><p>Abres la app y tienes la sesión del día, con sus series, ritmos y descansos.</p></div>
+    <div><h3>Un solo plan para todas tus pruebas</h3><p>Cada semana se reparten según tus días, tus instalaciones y el descanso que necesita cada grupo de músculos.</p></div>
    </div>
    <div class="bloque">
     <img class="captura" src="img/app-checkin-390.webp" srcset="img/app-checkin-390.webp 390w, img/app-checkin-780.webp 780w" sizes="280px" width="390" height="799" loading="lazy" decoding="async" alt="Check-in de la mañana en la app: horas y calidad del sueño, estrés y agujetas, cada uno en su escala.">
-    <div><h3>Se ajusta cada mañana</h3><p>Cuentas cómo llegas. Si vienes cansado o con molestias, la sesión cambia.</p></div>
+    <div><h3>Cada mañana, cómo llegas</h3><p>Antes de entrenar te pregunta cómo has dormido, el estrés y las agujetas, y ajusta la sesión de hoy.</p></div>
    </div>
    <div class="bloque">
     <img class="captura" src="img/app-progreso-390.webp" srcset="img/app-progreso-390.webp 390w, img/app-progreso-780.webp 780w" sizes="280px" width="390" height="562" loading="lazy" decoding="async" alt="Progreso en dominadas: 15 de 18 repeticiones, el 83 % del objetivo, con la línea del apto en 18.">
-    <div><h3>Cuánto te falta para el apto</h3><p>Apuntas tus marcas o haces un simulacro y ves cuánto te falta en cada prueba, con el baremo de tu convocatoria. Si tu convocatoria no está, subes las bases en PDF y la app las lee.</p></div>
+    <div><h3>Cuánto te falta, con el baremo de tu convocatoria</h3><p>Metes tus marcas y ves en qué nivel está cada prueba frente al mínimo de tu convocatoria.</p></div>
+   </div>
+   <div class="bloque sin-captura">
+    <div><h3>Tu tiempo manda</h3><p>El plan se hace con los días y los minutos que tú dices tener; si no cabe todo, te dice qué se queda fuera.</p></div>
    </div>
   </div>
   <p class="posicion">Trenzia hace el plan. La técnica la corrige tu preparador.</p>
@@ -296,19 +310,33 @@
   </ol>
  </section>
 
- <section aria-labelledby="oposiciones-titulo">
+ <section class="metodo" aria-labelledby="metodo-titulo">
   <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>04</p>
+  <h2 id="metodo-titulo">Cómo planifica Trenzia</h2>
+  <ul>
+   <li>Primero las pruebas que eliminan, hasta tres con prioridad a la vez; las demás se mantienen.</li>
+   <li>Al menos un día libre a la semana y 48 horas entre sesiones fuertes de los mismos músculos.</li>
+   <li>La última semana, menos series y la misma intensidad, para llegar fresco.</li>
+   <li>Casi todos los estudios son con deportistas, no con opositores.</li>
+  </ul>
+  <p class="nadie">Nadie puede prometer el apto, y Trenzia tampoco. Te da un plan coherente con tus marcas, tu fecha y tu tiempo.</p>
+  <a class="enlace-flecha" href="/como-planifica-trenzia.html">Lee cómo planifica Trenzia&nbsp;›</a>
+ </section>
+
+ <section aria-labelledby="oposiciones-titulo">
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>05</p>
   <h2 id="oposiciones-titulo">Para qué oposiciones</h2>
   <p class="cuerpos">Bomberos, Policía Nacional, Guardia Civil, Ertzaintza, Mossos, policías locales, Fuerzas Armadas y más.</p>
   <a class="enlace-flecha" href="/oposiciones/" data-origen="portada_oposiciones">Mira las pruebas de tu oposición&nbsp;›</a>
  </section>
 
  <section class="faq" aria-labelledby="faq-titulo">
-  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>05</p>
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>06</p>
   <h2 id="faq-titulo">Preguntas frecuentes</h2>
   <details data-faq="oposiciones"><summary>¿Para qué oposiciones sirve?</summary><p>Para las que tienen pruebas físicas: bomberos, policía local, Policía Nacional, Guardia Civil, Ertzaintza, Mossos, Policía Foral y Fuerzas Armadas. <a href="/oposiciones/">Mira si está la tuya</a>.</p></details>
   <details data-faq="no_esta"><summary>¿Y si mi convocatoria no está?</summary><p>Subes las bases en PDF y la app lee las pruebas y el baremo.</p></details>
   <details data-faq="preparador"><summary>¿Sustituye a mi preparador?</summary><p>Trenzia organiza tu plan y lo ajusta cada día a cómo llegas. El trabajo de un preparador es otro y muy valioso: corregir tu técnica y ver qué le conviene a tu cuerpo, algo que una app no ve. Si ya tienes uno, Trenzia ordena todas tus pruebas en un solo plan y tu preparador puede centrarse en lo que solo una persona puede ver.</p></details>
+  <details data-faq="datos_salud"><summary>¿Qué hacéis con mis datos de salud?</summary><div class="resp"><p>Tu plan se calcula con datos de salud: tus marcas, tus sesiones, cómo llegas cada mañana (sueño, estrés, agujetas) y, solo si quieres contarlo, tus lesiones. Solo los usamos con tu consentimiento explícito, que te pedimos en la app antes de empezar, y solo para preparar tu plan y ajustarlo.</p><p>Lo que cuentas en «Salud y lesiones» es voluntario y puedes borrarlo cuando quieras desde esa pantalla.</p><p>Para redactar tu plan y responder al entrenador con IA, enviamos parte de tus datos a Anthropic, nuestro proveedor de IA, que los procesa en Estados Unidos. No recibe tu nombre, ni tu correo, ni ningún identificador de tu cuenta, ni tus lesiones, y no usa tus datos para entrenar sus modelos.</p><p>No vendemos tus datos ni los usamos para publicidad. Puedes retirar tu consentimiento cuando quieras desde Ajustes. Como la app no funciona sin estos datos, retirarlo supone eliminar tu cuenta y tus datos. Todo el detalle está en la <a href="privacidad.html">política de privacidad</a>.</p></div></details>
   <details data-faq="apto"><summary>¿Me asegura el apto?</summary><p>No. Ninguna app puede. Te dice cuánto te falta en cada prueba y qué entrenar para recortarlo.</p></details>
   <details data-faq="marcas"><summary>¿De dónde salen las marcas?</summary><p>De las bases oficiales de cada convocatoria. Cada ficha enlaza a su boletín. Manda siempre la convocatoria oficial.</p></details>
   <details data-faq="probar"><summary>¿Cómo la consigo?</summary><p>Está en <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_faq">App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_faq">Google Play</a>. Descárgala, elige tu oposición y la app te prepara el plan para tus pruebas físicas.</p></details>
@@ -321,7 +349,7 @@
 </main>
 
 <footer class="ancho">
- <p><a href="/oposiciones/">Pruebas físicas por oposición</a></p>
+ <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/como-planifica-trenzia.html">Cómo planifica Trenzia</a></p>
  <p>
   <a href="privacidad.html">Política de privacidad</a>
   <a href="terminos.html">Términos de uso</a>
@@ -331,6 +359,7 @@
  </p>
  <p>Síguenos: <a href="https://www.instagram.com/trenzia.app/" rel="noopener me">Instagram</a> <a href="https://www.tiktok.com/@trenziaapp" rel="noopener me">TikTok</a> <a href="https://www.linkedin.com/company/trenzia/" rel="noopener me">LinkedIn</a></p>
  <p>Contacto: <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a></p>
+ <p>Trenzia es independiente y no está vinculada a ningún cuerpo ni organismo convocante.</p>
 </footer>
 <script src="/oposiciones/ref.js"></script>
 <script src="/analitica.js" defer></script>
