@@ -1,20 +1,20 @@
 /*
  * El ?ref= de una campaña, de enlace en enlace (encargo web-37).
  *
- * Quien llega con ?ref=X a la portada, a probar o a /oposiciones/ lo lleva en los
- * enlaces a esas mismas páginas, para que el alta en probar salga atribuida a X.
+ * Quien llega con ?ref=X a la portada, a probar, a /oposiciones/ o a «Cómo planifica
+ * Trenzia» lo lleva en los enlaces a esas mismas páginas, para atribuir la visita a X.
  * Solo por la URL y solo durante la visita: sin cookies ni almacenamiento en el
  * navegador, que necesitarían consentimiento. Sin ?ref= válido, no toca nada.
  *
  * Lo publica el generador en /oposiciones/ref.js y lo cargan también las páginas
- * de la raíz (index, 404, opinion, probar).
+ * de la raíz (index, 404, opinion, probar, como-planifica-trenzia).
  */
 (function () {
   var ref = new URLSearchParams(location.search).get("ref");
   // Solo [a-z0-9-] y hasta 40: lo demás se ignora, nunca se pega tal cual.
   if (!ref || !/^[a-z0-9-]{1,40}$/.test(ref)) return;
-  // La portada, probar y /oposiciones/ (índice y fichas). Los legales, probar-confirmar y probar-gestionar, no.
-  var DESTINOS = /^\/(index\.html|probar(\.html)?|oposiciones\/([a-z0-9-]+\.html)?)?$/;
+  // La portada, probar, /oposiciones/ (índice y fichas) y la página del método. Los legales, probar-confirmar y probar-gestionar, no.
+  var DESTINOS = /^\/(index\.html|probar(\.html)?|como-planifica-trenzia\.html|oposiciones\/([a-z0-9-]+\.html)?)?$/;
   var enlaces = document.querySelectorAll("a[href]");
   for (var i = 0; i < enlaces.length; i++) {
     var a = enlaces[i];

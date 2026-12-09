@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<title>Cómo planifica Trenzia</title>
+<link rel="canonical" href="https://trenzia.es/como-planifica-trenzia.html">
+<meta name="description" content="Trenzia no te da una tabla genérica. Calcula tu plan con las marcas que tienes hoy, las pruebas de tu convocatoria y el tiempo que tú dices que tienes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trenzia">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Cómo planifica Trenzia">
+<meta property="og:description" content="Trenzia no te da una tabla genérica. Calcula tu plan con las marcas que tienes hoy, las pruebas de tu convocatoria y el tiempo que tú dices que tienes.">
+<meta property="og:url" content="https://trenzia.es/como-planifica-trenzia.html">
+<meta property="og:image" content="https://trenzia.es/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de Trenzia">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+ /* Portal (encargo del 09/12/2026): tokens de T-170, los de la app. Ver ESTILO.md. */
+ @font-face{font-family:Inter;src:url(/fuentes/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+ :root{color-scheme:dark;--bg:#0B0C0E;--s1:#14161A;--s2:#1C1F24;--borde:#2A2E35;--txt:#FAFAFA;--muted:#B8BDC7;--sutil:#A3A8B2;--o:#FF5A1F;--hueso:#EDE9E1;--sep:#D6D1C7;--titanio:#5B6068;--r-s:6px;--r:12px;--r-m:16px;--r-l:20px}
+ *{box-sizing:border-box}
+ html{scroll-padding-top:16px}
+ @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+ body{margin:0;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;background:var(--bg);color:var(--txt);font-variant-numeric:tabular-nums}
+ h1,h2,h3{font-weight:700;margin:0}
+ a{color:var(--txt)}
+ a:focus-visible,summary:focus-visible{outline:2px solid var(--txt);outline-offset:3px;border-radius:4px}
+ .ancho{max-width:1040px;margin:0 auto;padding:0 16px}
+ @media (min-width:520px){.ancho{padding:0 24px}}
+
+ /* 1. Cabecera: logo, «Oposiciones» y el botón principal */
+ .cab{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+ .cab .logo{display:inline-flex;align-items:center;min-height:44px}
+ .cab .logo img{display:block;height:32px;width:auto}
+ .cab .logo .completo{display:none}
+ @media (min-width:480px){.cab .logo .simbolo{display:none}.cab .logo .completo{display:block}}
+ .cab nav{display:flex;align-items:center;gap:8px}
+ .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 8px;min-height:44px;display:inline-flex;align-items:center}
+ .cab nav a.enlace:hover{text-decoration:underline}
+
+ /* Botón principal: naranja con texto tinta (la única acción naranja de cada bloque) */
+ .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--o);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px;border-radius:var(--r);padding:10px 16px;white-space:nowrap}
+ .boton:focus-visible{outline:2px solid var(--txt);outline-offset:3px}
+ .boton.grande{font-size:18px;min-height:52px;padding:14px 24px}
+
+ /* Rótulo técnico: número de sección y las tres líneas del símbolo, en pequeño */
+ .rotulo{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--sutil);margin:0 0 12px}
+ .lineas{display:inline-flex;gap:3px}
+ .lineas i{display:block;width:4px;height:12px;background:var(--titanio);transform:skewX(-20deg);border-radius:1px}
+ .lineas i:first-child{background:var(--o)}
+
+ section{padding:56px 0 0}
+ h2{font-size:28px;line-height:34px;letter-spacing:-.02em;margin:0 0 20px}
+ .texto{max-width:720px}
+
+ /* 2. Primera pantalla: titular, entradilla, tiendas y captura de Hoy */
+ .heroe{padding-top:24px;display:grid;gap:32px;align-items:center}
+ @media (min-width:880px){.heroe{grid-template-columns:1fr 300px;gap:56px;padding-top:48px}}
+ h1{font-size:32px;line-height:36px;letter-spacing:-.025em;margin:0 0 16px}
+ @media (min-width:520px){h1{font-size:40px;line-height:44px;letter-spacing:-.03em}}
+ h1 em{font-style:normal;color:var(--o)}
+ .entradilla{font-size:18px;color:var(--muted);margin:0 0 28px;max-width:600px}
+ #descarga{scroll-margin-top:16px}
+ .tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0}
+ .tiendas a{display:inline-block;line-height:0;border-radius:var(--r-s)}
+ .tiendas img{display:block;height:auto}
+ .captura{display:block;width:100%;max-width:280px;height:auto;border:1px solid var(--borde);border-radius:var(--r-m);background:var(--s1)}
+ .heroe .captura{margin:0 auto}
+ @media (min-width:880px){.heroe .captura{max-width:300px}}
+
+ /* 3. El problema: tres líneas, con su línea de separación */
+ .problema ul{list-style:none;padding:0;margin:0;display:grid;gap:0;max-width:720px}
+ .problema li{font-size:19px;line-height:1.45;border-top:1px solid var(--borde);padding:16px 0}
+ .problema li:last-child{border-bottom:1px solid var(--borde)}
+
+ /* 4. Qué hace Trenzia: captura y texto, alternando en pantalla ancha */
+ .bloques{display:grid;gap:40px;max-width:880px}
+ .bloque{display:grid;gap:16px}
+ .bloque h3{font-size:20px;line-height:26px;letter-spacing:-.01em;margin:0 0 8px}
+ .bloque p{margin:0;color:var(--muted)}
+ @media (min-width:720px){.bloque{grid-template-columns:280px 1fr;gap:48px;align-items:center}.bloque:nth-child(even){grid-template-columns:1fr 280px}.bloque:nth-child(even) .captura{order:2}}
+ .bloque.sin-captura{display:block;max-width:720px;border-left:3px solid var(--borde);padding-left:16px}
+
+ /* 5. Cómo funciona: tres pasos en tarjetas hueso, con la cifra grande */
+ .pasos{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ .pasos li{background:var(--hueso);color:var(--bg);border-radius:var(--r-m);padding:20px;display:flex;gap:16px;align-items:flex-start}
+ .pasos .num{flex:none;font-size:40px;line-height:1;font-weight:700;letter-spacing:-.03em}
+ .pasos strong{display:block;font-size:18px;line-height:1.3;margin:0 0 4px}
+ .pasos li div{color:var(--titanio)}
+ .pasos li div strong{color:var(--bg)}
+ @media (min-width:720px){.pasos{grid-template-columns:repeat(3,1fr)}.pasos li{flex-direction:column}}
+
+ /* 6. Cómo planifica Trenzia: el resumen y la frase que más protege */
+ .metodo ul{margin:0 0 20px;padding:0 0 0 20px;max-width:720px;display:grid;gap:8px}
+ .metodo li::marker{color:var(--o)}
+ .nadie{font-size:19px;font-weight:600;background:var(--s1);border:1px solid var(--borde);border-radius:var(--r);padding:16px 18px;margin:0 0 12px;max-width:720px}
+
+ /* 7. Para qué oposiciones */
+ .cuerpos{font-size:19px;line-height:1.5;margin:0 0 20px;max-width:720px}
+ .enlace-flecha{font-weight:700;font-size:17px;display:inline-flex;align-items:center;min-height:44px}
+
+ /* 9. Preguntas frecuentes: superficies oscuras con borde */
+ .faq{max-width:720px}
+ .faq details{background:var(--s1);border:1px solid var(--borde);border-radius:var(--r);padding:0 18px;margin:0 0 8px}
+ .faq summary{cursor:pointer;font-weight:600;font-size:17px;padding:14px 0;min-height:44px}
+ .faq details>p,.faq .resp{margin:0;padding:12px 0 16px;border-top:1px solid var(--borde);color:var(--muted)}
+ .faq .resp p{margin:0 0 10px}.faq .resp p:last-child{margin:0}
+ .faq details a{color:var(--txt);text-decoration:underline}
+
+ /* Cierre: el bloque destacado, naranja con las tres líneas de fondo muy tenues */
+ .cierre{position:relative;overflow:hidden;background:var(--o);color:var(--bg);border-radius:var(--r-l);padding:28px 20px;margin:56px 0 0}
+ .cierre::before{content:"";position:absolute;right:-40px;top:-20px;width:220px;height:200px;background:repeating-linear-gradient(90deg,rgba(11,12,14,.06) 0 22px,transparent 22px 40px);transform:skewX(-20deg);pointer-events:none}
+ .cierre>*{position:relative}
+ .cierre p{font-size:18px;margin:0 0 16px;max-width:560px}
+ .cierre p a{color:var(--bg);font-weight:700;text-decoration:underline}
+ .cierre .boton{background:var(--bg);color:var(--txt)}
+ .cierre a:focus-visible{outline:2px solid var(--bg);outline-offset:3px}
+
+ /* 10. Pie, igual que antes */
+ footer.ancho{border-top:1px solid var(--borde);margin-top:56px;padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--sutil)}
+ footer p{margin:0 0 8px}
+ footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:6px 0}
+ /* Página del método: texto largo a 720 px */
+ .articulo{max-width:720px}
+ .articulo section{padding-top:40px}
+ .articulo p,.articulo li{color:var(--muted)}
+ .articulo .entradilla{color:var(--muted)}
+ .articulo strong{color:var(--txt)}
+ .articulo em{font-style:italic;font-weight:600;color:var(--txt)}
+ .articulo ul{padding-left:20px;margin:0 0 16px;display:grid;gap:10px}
+ .articulo li::marker{color:var(--o)}
+ .articulo h1{margin-top:24px}
+</style>
+</head>
+<body>
+<header class="ancho cab">
+ <a class="logo" href="/" aria-label="Trenzia, portada">
+  <img class="simbolo" src="logo.svg" alt="" width="37" height="32">
+  <img class="completo" src="lockup.svg" alt="" width="161" height="32">
+ </a>
+ <nav aria-label="Principal">
+  <a class="enlace" href="/oposiciones/">Oposiciones</a>
+  <a class="boton" href="#descarga">Descarga Trenzia</a>
+ </nav>
+</header>
+
+<main class="ancho articulo">
+ <h1>Cómo planifica Trenzia</h1>
+  <p class="entradilla">Trenzia no te da una tabla genérica. Calcula tu plan con las marcas que tienes hoy, las pruebas de tu convocatoria y el tiempo que tú dices que tienes. Estas son las reglas que sigue.</p>
+  <p><strong>Cómo leer las etiquetas.</strong> <em>Con estudios</em> quiere decir que hay investigación detrás, casi siempre hecha con deportistas o reclutas, no con opositores. <em>Criterio de Trenzia</em> quiere decir que es nuestra propuesta y la vamos ajustando con los datos reales de la app.</p>
+ <section aria-labelledby="m1">
+  <h2 id="m1">1. Un calendario que depende de tu fecha</h2>
+  <ul>
+   <li><strong>Sin fecha o con más de 24 semanas:</strong> bloques de 4 semanas. En la cuarta te evalúas y cambian las pruebas a las que das prioridad. <em>Criterio de Trenzia.</em></li>
+   <li><strong>Con fecha:</strong> primero base, después desarrollo y, al final, una fase de examen con simulacros en el orden y con los descansos de tu convocatoria. <em>Criterio de Trenzia.</em></li>
+   <li><strong>Última semana:</strong> hacemos la mitad de series y mantenemos la intensidad, para que llegues fresco. Bajar la carga antes de competir: <em>con estudios</em> en deportistas. Que sea una sola semana para quien entrena pocas horas: <em>criterio de Trenzia</em>.</li>
+   <li><strong>Con menos de 6 semanas:</strong> solo fase de examen.</li>
+   <li><strong>Si paras o cambias la fecha,</strong> el plan se recalcula. <em>Criterio de Trenzia.</em></li>
+  </ul>
+ </section>
+ <section aria-labelledby="m2">
+  <h2 id="m2">2. Varias pruebas a la vez</h2>
+  <ul>
+   <li>Hasta 3 pruebas con prioridad a la vez, empezando por las que eliminan. Las demás avanzan más despacio o se mantienen, y mantener cuesta muy poco si conservas la intensidad. <em>Con estudios.</em></li>
+   <li>Las pruebas se agrupan según lo que piden: tirar (dominadas, trepa), empujar (flexiones, press), correr, saltar y esprintar, y nadar. Dos pruebas del mismo grupo comparten sesión.</li>
+   <li>Entrenar fuerza y resistencia a la vez interfiere sobre todo en saltos y esprints, y casi nada en brazos, pecho y espalda, así que ahí las combinamos con más libertad. <em>Con estudios</em> hechos con pesas. Aplicarlo a trepa, agilidad o course navette: <em>criterio de Trenzia</em>.</li>
+   <li>Si no caben todas, las que sobran avanzan más despacio y la prioridad va rotando cada bloque.</li>
+  </ul>
+ </section>
+ <section aria-labelledby="m3">
+  <h2 id="m3">3. Descansos</h2>
+  <ul>
+   <li>Al menos 48 horas entre dos sesiones que trabajan los mismos músculos de brazos, pecho y espalda, y entre 48 y 72 horas entre dos sesiones fuertes de piernas. <em>Con estudios.</em></li>
+   <li>Los saltos, los esprints y los lanzamientos van al principio de la sesión, con el cuerpo fresco. <em>Con estudios.</em></li>
+   <li>Nada de series hasta no poder más fuera de las evaluaciones: te guardas 2 o 3 repeticiones. <em>Con estudios.</em></li>
+   <li>Al menos un día libre completo a la semana. <em>Criterio de Trenzia.</em></li>
+   <li>La semana más suave no va fija en el calendario: solo entra si fallas dos sesiones seguidas, si hay dolor o si el esfuerzo es muy alto. <em>Criterio de Trenzia,</em> sin estudio directo.</li>
+   <li>Si algo duele, se quita lo que duele y se mantiene el resto. Si el dolor persiste, consúltalo con un médico o un fisioterapeuta.</li>
+  </ul>
+ </section>
+ <section aria-labelledby="m4">
+  <h2 id="m4">4. El plan hasta tu examen, la semana y cada sesión</h2>
+  <ul>
+   <li><strong>El plan hasta tu examen</strong> decide a qué pruebas das prioridad, cuáles avanzan más despacio y cuáles mantienes, y en qué fase estás.</li>
+   <li><strong>La semana</strong> coloca las sesiones en tus días, respetando los descansos de arriba.</li>
+   <li><strong>Cada sesión</strong> tiene un solo objetivo, dicho con un número. Por ejemplo: «26 repeticiones con 40 kg, guardándote 2».</li>
+   <li><strong>Tu nivel en cada prueba</strong> sale de comparar tu marca con el mínimo de tu convocatoria: sin base, lejos, a medio camino, cerca, apto justo o apto con margen. Dónde empieza cada nivel es <em>criterio de Trenzia</em>, salvo en velocidad y saltos, que tienen estudios detrás.</li>
+   <li>En las pruebas de carrera, el ritmo de las series sale de tu baremo, no se elige a ojo. En fuerza, la serie explosiva (una serie rápida de muchas repeticiones que se sube por ciclos) tiene muy poco estudio detrás: es <em>criterio de Trenzia</em>.</li>
+  </ul>
+ </section>
+ <section aria-labelledby="m5">
+  <h2 id="m5">5. Sin quitarte tiempo de estudio</h2>
+  <ul>
+   <li><strong>Tu tiempo manda.</strong> El plan se hace con los días y los minutos que tú dices tener, y ninguna sesión se pasa de ellos. <em>Decisión de producto,</em> no de un estudio.</li>
+   <li><strong>Lo mínimo que te hace avanzar.</strong> Empezamos por lo justo y solo subimos si una evaluación no mejora. El punto de partida tiene estudios; la forma de subir es <em>criterio de Trenzia</em>.</li>
+   <li><strong>Si no cabe todo,</strong> se recorta primero lo secundario y el plan te lo dice: «Con tu tiempo actual caben 2 pruebas con prioridad. Con un día más entraría la tercera».</li>
+  </ul>
+ </section>
+ <section aria-labelledby="m6">
+  <h2 id="m6">6. Llegar con todo apto, sin promesas</h2>
+  <ul>
+   <li>Si das tu fecha de examen, Trenzia te dice con honestidad si una prueba va holgada, justa o muy difícil de tiempo. Nunca la saca del plan ni te dice que no vas a llegar. <em>Criterio de Trenzia.</em></li>
+   <li>Nadie puede prometer el apto, y Trenzia tampoco. Lo que sí te da es un plan coherente con tus marcas, tu fecha y tu tiempo, que se corrige cada 4 semanas con tus resultados.</li>
+  </ul>
+ </section>
+ <section aria-labelledby="m7">
+  <h2 id="m7">Lo que Trenzia no hace y lo que todavía no sabemos</h2>
+  <ul>
+   <li>No sustituye a un preparador: no ve tu técnica.</li>
+   <li>No diagnostica lesiones ni da consejos de peso o nutrición.</li>
+   <li>Casi todos los estudios son con deportistas y reclutas, no con opositores. Cuánto mejora cada prueba en cada bloque son estimaciones nuestras y las revisaremos con los datos de la app.</li>
+   <li>Este método todavía no lo ha revisado un preparador.</li>
+   <li>Cada tribunal tiene sus reglas (agarres, salidas, recorridos, orden, intentos). Confírmalas siempre en las bases de tu convocatoria.</li>
+  </ul>
+ </section>
+ <section aria-labelledby="descarga-titulo">
+  <h2 id="descarga-titulo">Descarga Trenzia</h2>
+  <p class="tiendas" id="descarga">
+    <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="metodo"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="metodo"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
+   </p>
+ </section>
+</main>
+
+<footer class="ancho">
+ <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/como-planifica-trenzia.html">Cómo planifica Trenzia</a></p>
+ <p>
+  <a href="privacidad.html">Política de privacidad</a>
+  <a href="terminos.html">Términos de uso</a>
+  <a href="eliminar-cuenta.html">Eliminar cuenta</a>
+  <a href="aviso-legal.html">Aviso legal</a>
+  <a href="accesibilidad.html">Accesibilidad</a>
+ </p>
+ <p>Síguenos: <a href="https://www.instagram.com/trenzia.app/" rel="noopener me">Instagram</a> <a href="https://www.tiktok.com/@trenziaapp" rel="noopener me">TikTok</a> <a href="https://www.linkedin.com/company/trenzia/" rel="noopener me">LinkedIn</a></p>
+ <p>Contacto: <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a></p>
+ <p>Trenzia es independiente y no está vinculada a ningún cuerpo ni organismo convocante.</p>
+</footer>
+<script src="/oposiciones/ref.js"></script>
+<script src="/analitica.js" defer></script>
+</body>
+</html>
