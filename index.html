@@ -11,12 +11,12 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <title>Trenzia · Un plan para todas tus pruebas físicas</title>
 <link rel="canonical" href="https://trenzia.es/">
-<meta name="description" content="Trenzia reparte todas las pruebas físicas de tu oposición en un plan con el baremo de tu convocatoria y lo ajusta cada día según cómo llegas.">
+<meta name="description" content="Trenzia reparte carrera, natación, fuerza y técnica en tu semana, con el baremo de las bases de tu convocatoria y el tiempo que tú tienes.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trenzia">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Trenzia · Un plan para todas tus pruebas físicas">
-<meta property="og:description" content="Trenzia reparte todas las pruebas físicas de tu oposición en un plan con el baremo de tu convocatoria y lo ajusta cada día según cómo llegas.">
+<meta property="og:description" content="Trenzia reparte carrera, natación, fuerza y técnica en tu semana, con el baremo de las bases de tu convocatoria y el tiempo que tú tienes.">
 <meta property="og:url" content="https://trenzia.es/">
 <meta property="og:image" content="https://trenzia.es/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -62,7 +62,7 @@
    "name": "Trenzia",
    "applicationCategory": "HealthApplication",
    "operatingSystem": "iOS, Android",
-   "description": "Trenzia es una app para preparar las pruebas físicas de las oposiciones: bomberos, Ertzaintza, Policía Local, policía y ejército. Calcula cuánto te falta para el apto con el baremo oficial de tu convocatoria, junta todas las pruebas en un plan semanal que se adapta a cómo llegas cada día y permite hacer simulacros con nota. Hecha en Bilbao (España).",
+   "description": "Trenzia es una app para preparar las pruebas físicas de las oposiciones: bomberos, Ertzaintza, Policía Local, policía y ejército. Calcula cuánto te falta para el apto con el baremo de las bases de tu convocatoria, junta todas las pruebas en un plan semanal que se adapta a cómo llegas cada día y permite hacer simulacros con nota. Hecha en Bilbao (España).",
    "url": "https://trenzia.es/",
    "publisher": {
     "@id": "https://trenzia.es/#organizacion"
@@ -98,6 +98,14 @@
     },
     {
      "@type": "Question",
+     "name": "¿Qué hacéis con mis datos de salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tu plan se calcula con datos de salud: tus marcas, tus sesiones, cómo llegas cada mañana (sueño, estrés, agujetas) y, solo si quieres contarlo, tus lesiones. Solo los usamos con tu consentimiento explícito, que te pedimos en la app antes de empezar, y solo para preparar tu plan y ajustarlo. Lo que cuentas en «Salud y lesiones» es voluntario y puedes borrarlo cuando quieras desde esa pantalla. Para redactar tu plan y responder al entrenador con IA, enviamos parte de tus datos a Anthropic, nuestro proveedor de IA, que los procesa en Estados Unidos. No recibe tu nombre, ni tu correo, ni ningún identificador de tu cuenta, ni tus lesiones, y no usa tus datos para entrenar sus modelos. No vendemos tus datos ni los usamos para publicidad. Puedes retirar tu consentimiento cuando quieras desde Ajustes. Como la app no funciona sin estos datos, retirarlo supone eliminar tu cuenta y tus datos. Todo el detalle está en la política de privacidad (https://trenzia.es/privacidad.html)."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "¿Me asegura el apto?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -126,120 +134,172 @@
 }
 </script>
 <style>
- /* Paleta V2 (web-68): tinta, hueso y naranja. Ver ESTILO.md. */
- @font-face{font-family:Inter;src:url(/fuentes/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}@font-face{font-family:Poppins;src:url(/fuentes/poppins-latin-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-:root{color-scheme:dark;--o:#FF5A1F;--k:#0B0C0E;--txt:#FAFAFA;--muted:#9A9FA8;--line:#5B6068;--hueso:#EDE9E1;--titanio:#5B6068;--sep:#D6D1C7}
-h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:700}
+ /* Portal (encargo del 09/12/2026): tokens de T-170, los de la app. Ver ESTILO.md. */
+ @font-face{font-family:Inter;src:url(/fuentes/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+ :root{color-scheme:dark;--bg:#0B0C0E;--s1:#14161A;--s2:#1C1F24;--borde:#2A2E35;--txt:#FAFAFA;--muted:#B8BDC7;--sutil:#A3A8B2;--o:#FF5A1F;--hueso:#EDE9E1;--sep:#D6D1C7;--titanio:#5B6068;--r-s:6px;--r:12px;--r-m:16px;--r-l:20px}
  *{box-sizing:border-box}
- body{margin:0;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--k);color:var(--txt);line-height:1.6}
- main{max-width:720px;margin:0 auto;padding:72px 20px 48px}
- .brand{display:flex;align-items:center;gap:14px;margin-bottom:40px}
- .brand img{width:auto;height:48px}
-  h1{font-size:34px;line-height:1.2;margin:0 0 16px}
+ html{scroll-padding-top:16px}
+ @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+ body{margin:0;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;background:var(--bg);color:var(--txt);font-variant-numeric:tabular-nums}
+ h1,h2,h3{font-weight:700;margin:0}
+ a{color:var(--txt)}
+ a:focus-visible,summary:focus-visible{outline:2px solid var(--txt);outline-offset:3px;border-radius:4px}
+ .ancho{max-width:1040px;margin:0 auto;padding:0 16px}
+ @media (min-width:520px){.ancho{padding:0 24px}}
+
+ /* 1. Cabecera: logo, «Oposiciones» y el botón principal */
+ .cab{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+ .cab .logo{display:inline-flex;align-items:center;min-height:44px}
+ .cab .logo img{display:block;height:32px;width:auto}
+ .cab .logo .completo{display:none}
+ @media (min-width:480px){.cab .logo .simbolo{display:none}.cab .logo .completo{display:block}}
+ .cab nav{display:flex;align-items:center;gap:8px}
+ .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 8px;min-height:44px;display:inline-flex;align-items:center}
+ .cab nav a.enlace:hover{text-decoration:underline}
+
+ /* Botón principal: naranja con texto tinta (la única acción naranja de cada bloque) */
+ .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--o);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px;border-radius:var(--r);padding:10px 16px;white-space:nowrap}
+ .boton:focus-visible{outline:2px solid var(--txt);outline-offset:3px}
+ .boton.grande{font-size:18px;min-height:52px;padding:14px 24px}
+
+ /* Rótulo técnico: número de sección y las tres líneas del símbolo, en pequeño */
+ .rotulo{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--sutil);margin:0 0 12px}
+ .lineas{display:inline-flex;gap:3px}
+ .lineas i{display:block;width:4px;height:12px;background:var(--titanio);transform:skewX(-20deg);border-radius:1px}
+ .lineas i:first-child{background:var(--o)}
+
+ section{padding:56px 0 0}
+ h2{font-size:28px;line-height:34px;letter-spacing:-.02em;margin:0 0 20px}
+ .texto{max-width:720px}
+
+ /* 2. Primera pantalla: titular, entradilla, tiendas y captura de Hoy */
+ .heroe{padding-top:24px;display:grid;gap:32px;align-items:center}
+ @media (min-width:880px){.heroe{grid-template-columns:1fr 300px;gap:56px;padding-top:48px}}
+ h1{font-size:32px;line-height:36px;letter-spacing:-.025em;margin:0 0 16px}
+ @media (min-width:520px){h1{font-size:40px;line-height:44px;letter-spacing:-.03em}}
  h1 em{font-style:normal;color:var(--o)}
- p.lead{font-size:19px;color:var(--muted);margin:0 0 32px}
- ul{padding-left:20px;color:var(--txt);margin:0 0 40px}
- li{margin:6px 0}
- h2{font-size:26px;line-height:1.25;margin:0 0 20px}
- /* El problema (web-61): tres líneas, sin iconos */
- .problema{margin:0 0 48px}
- .problema ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
- .problema li{margin:0;font-size:18px;color:var(--txt);border-top:1px solid var(--line);padding-top:12px}
- /* Cómo lo resuelve: captura y texto; en pantalla ancha, a un lado y a otro, alternando */
- .resuelve{margin:0 0 40px}
- .bloque{margin:0 0 36px}
- .bloque img{display:block;width:100%;max-width:320px;height:auto;border:1px solid var(--line);border-radius:12px;margin:0 0 16px}
- .bloque h3{font-size:21px;line-height:1.3;margin:0 0 8px}
- .bloque p{margin:0;color:var(--muted)}
- @media (min-width:720px){.bloque{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center}.bloque img{margin:0}.bloque:nth-child(odd){grid-template-columns:1fr 280px}.bloque:nth-child(odd) img{order:2}}
- /* Línea de posición */
- .posicion{font-size:19px;color:var(--txt);border-left:3px solid var(--o);padding:4px 0 4px 16px;margin:0 0 48px}
- /* Preguntas frecuentes: tarjetas hueso con texto tinta; enlaces en tinta y subrayados (nunca naranja sobre hueso) */
- .faq{margin:0 0 48px}
- .faq details{background:var(--hueso);color:var(--k);border-radius:12px;padding:0 18px;margin:0 0 8px}
- .faq summary{cursor:pointer;font-weight:700;font-size:17px;padding:14px 0}
- .faq summary:focus-visible{outline:2px solid var(--k);outline-offset:3px}
- .faq details p{margin:0;padding:12px 0 16px;border-top:1px solid var(--sep);color:var(--k)}
- .faq a{color:var(--k);text-decoration:underline}
- .faq a:focus-visible{outline:2px solid var(--k);outline-offset:2px}
- /* Bloque destacado de la página (uno solo): relleno naranja, texto tinta y botón tinta */
- .cierre{background:var(--o);color:var(--k);border-radius:16px;padding:24px 20px 8px;margin:0 0 48px}
- .cierre .mas{color:var(--k);font-size:17px}
- .cierre .mas a{color:var(--k);font-weight:700;text-decoration:underline}
- .cierre .cta{background:var(--k);color:var(--txt)}
- .cierre a:focus-visible{outline:2px solid var(--k);outline-offset:3px}
- .tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0 0 40px}
- .tiendas a{display:inline-block;line-height:0}
+ .entradilla{font-size:18px;color:var(--muted);margin:0 0 28px;max-width:600px}
+ #descarga{scroll-margin-top:16px}
+ .tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0}
+ .tiendas a{display:inline-block;line-height:0;border-radius:var(--r-s)}
  .tiendas img{display:block;height:auto}
- .tiendas a:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
- /* Botón principal: relleno naranja y texto tinta */
- .cta{display:inline-block;background:var(--o);color:var(--k);text-decoration:none;font-weight:700;font-size:19px;border-radius:999px;padding:13px 26px;margin:0 12px 16px 0}
- .cta:focus-visible,.cta2:focus-visible{outline:2px solid var(--txt);outline-offset:3px}
- /* Primera pantalla (web-55): el botón principal y, al lado o debajo, el secundario con borde */
- .acciones{margin:0 0 4px}
- .cta2{display:inline-block;border:2px solid var(--txt);color:var(--txt);text-decoration:none;font-weight:700;font-size:17px;border-radius:999px;padding:11px 22px;margin:0 0 16px}
- @media (min-width:520px){.cta2{font-size:19px;padding:11px 24px}}
- /* Cómo funciona: tarjetas hueso uno debajo de otro; en pantalla ancha, tres columnas */
- .como{margin:0 0 48px}
- .pasos{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:14px;color:var(--titanio)}
- .pasos li{margin:0;display:flex;gap:14px;align-items:flex-start;background:var(--hueso);border-radius:12px;padding:18px}
- .pasos .num{flex:none;font-size:28px;font-weight:800;line-height:1.1;color:var(--k)}
- .pasos strong{color:var(--k)}
- .mas{font-size:15px;color:var(--muted);margin:0 0 24px}
- .mas a{color:var(--txt)}
- @media (min-width:720px){.pasos{grid-template-columns:repeat(3,1fr)}.pasos li{flex-direction:column;gap:10px}}
- footer{border-top:1px solid var(--line);padding-top:24px;font-size:14px;color:var(--muted)}
- footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:4px 0}
+ .captura{display:block;width:100%;max-width:280px;height:auto;border:1px solid var(--borde);border-radius:var(--r-m);background:var(--s1)}
+ .heroe .captura{margin:0 auto}
+ @media (min-width:880px){.heroe .captura{max-width:300px}}
+
+ /* 3. El problema: tres líneas, con su línea de separación */
+ .problema ul{list-style:none;padding:0;margin:0;display:grid;gap:0;max-width:720px}
+ .problema li{font-size:19px;line-height:1.45;border-top:1px solid var(--borde);padding:16px 0}
+ .problema li:last-child{border-bottom:1px solid var(--borde)}
+
+ /* 4. Qué hace Trenzia: captura y texto, alternando en pantalla ancha */
+ .bloques{display:grid;gap:40px;max-width:880px}
+ .bloque{display:grid;gap:16px}
+ .bloque h3{font-size:20px;line-height:26px;letter-spacing:-.01em;margin:0 0 8px}
+ .bloque p{margin:0;color:var(--muted)}
+ @media (min-width:720px){.bloque{grid-template-columns:280px 1fr;gap:48px;align-items:center}.bloque:nth-child(even){grid-template-columns:1fr 280px}.bloque:nth-child(even) .captura{order:2}}
+ .bloque.sin-captura{display:block;max-width:720px;border-left:3px solid var(--borde);padding-left:16px}
+
+ /* 5. Cómo funciona: tres pasos en tarjetas hueso, con la cifra grande */
+ .pasos{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ .pasos li{background:var(--hueso);color:var(--bg);border-radius:var(--r-m);padding:20px;display:flex;gap:16px;align-items:flex-start}
+ .pasos .num{flex:none;font-size:40px;line-height:1;font-weight:700;letter-spacing:-.03em}
+ .pasos strong{display:block;font-size:18px;line-height:1.3;margin:0 0 4px}
+ .pasos li div{color:var(--titanio)}
+ .pasos li div strong{color:var(--bg)}
+ @media (min-width:720px){.pasos{grid-template-columns:repeat(3,1fr)}.pasos li{flex-direction:column}}
+
+ /* 6. Cómo planifica Trenzia: el resumen y la frase que más protege */
+ .metodo ul{margin:0 0 20px;padding:0 0 0 20px;max-width:720px;display:grid;gap:8px}
+ .metodo li::marker{color:var(--o)}
+ .nadie{font-size:19px;font-weight:600;background:var(--s1);border:1px solid var(--borde);border-radius:var(--r);padding:16px 18px;margin:0 0 12px;max-width:720px}
+
+ /* 7. Para qué oposiciones */
+ .cuerpos{font-size:19px;line-height:1.5;margin:0 0 20px;max-width:720px}
+ .enlace-flecha{font-weight:700;font-size:17px;display:inline-flex;align-items:center;min-height:44px}
+
+ /* 9. Preguntas frecuentes: superficies oscuras con borde */
+ .faq{max-width:720px}
+ .faq details{background:var(--s1);border:1px solid var(--borde);border-radius:var(--r);padding:0 18px;margin:0 0 8px}
+ .faq summary{cursor:pointer;font-weight:600;font-size:17px;padding:14px 0;min-height:44px}
+ .faq details>p,.faq .resp{margin:0;padding:12px 0 16px;border-top:1px solid var(--borde);color:var(--muted)}
+ .faq .resp p{margin:0 0 10px}.faq .resp p:last-child{margin:0}
+ .faq details a{color:var(--txt);text-decoration:underline}
+
+ /* Cierre: el bloque destacado, naranja con las tres líneas de fondo muy tenues */
+ .cierre{position:relative;overflow:hidden;background:var(--o);color:var(--bg);border-radius:var(--r-l);padding:28px 20px;margin:56px 0 0}
+ .cierre::before{content:"";position:absolute;right:-40px;top:-20px;width:220px;height:200px;background:repeating-linear-gradient(90deg,rgba(11,12,14,.06) 0 22px,transparent 22px 40px);transform:skewX(-20deg);pointer-events:none}
+ .cierre>*{position:relative}
+ .cierre p{font-size:18px;margin:0 0 16px;max-width:560px}
+ .cierre p a{color:var(--bg);font-weight:700;text-decoration:underline}
+ .cierre .boton{background:var(--bg);color:var(--txt)}
+ .cierre a:focus-visible{outline:2px solid var(--bg);outline-offset:3px}
+
+ /* 10. Pie, igual que antes */
+ footer.ancho{border-top:1px solid var(--borde);margin-top:56px;padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--sutil)}
+ footer p{margin:0 0 8px}
+ footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:6px 0}
 </style>
 </head>
 <body>
-<main>
- <div class="brand">
-  <img src="lockup.svg" alt="Trenzia" width="241" height="48">
+<header class="ancho cab">
+ <a class="logo" href="/" aria-label="Trenzia, portada">
+  <img class="simbolo" src="logo.svg" alt="" width="37" height="32">
+  <img class="completo" src="lockup.svg" alt="" width="161" height="32">
+ </a>
+ <nav aria-label="Principal">
+  <a class="enlace" href="/oposiciones/" data-origen="portada_cabecera">Oposiciones</a>
+  <a class="boton" href="#descarga">Descarga Trenzia</a>
+ </nav>
+</header>
+
+<main class="ancho">
+ <div class="heroe">
+  <div>
+   <h1>Tus pruebas físicas en un plan que <em>se ajusta cada día a cómo llegas.</em></h1>
+   <p class="entradilla">Trenzia reparte carrera, natación, fuerza y técnica en tu semana, con el baremo de las bases de tu convocatoria y el tiempo que tú tienes.</p>
+   <p class="tiendas" id="descarga">
+    <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_arriba"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_arriba"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
+   </p>
+  </div>
+  <img class="captura" src="img/app-hoy-390.webp" srcset="img/app-hoy-390.webp 390w, img/app-hoy-780.webp 780w" sizes="(min-width:880px) 300px, 280px" width="390" height="765" decoding="async" fetchpriority="high" alt="Pantalla Hoy de la app: 118 días para el examen y cómo llegas hoy, 81, con la sesión al 100 %.">
  </div>
- <h1>Preparas varias pruebas físicas. <em>¿Qué entrenas hoy?</em></h1>
- <p class="lead">Carrera, natación, cuerda, press banca. Cada prueba pide algo distinto y la semana no da para todo. Trenzia las reparte en un plan con el baremo de tu convocatoria y lo ajusta cada día según cómo llegas.</p>
- <div class="acciones">
-  <a class="cta" href="probar.html" data-origen="portada_arriba">Descarga Trenzia</a>
-  <a class="cta2" href="/oposiciones/" data-origen="portada_arriba">Mira las pruebas de tu oposición</a>
- </div>
- <p class="tiendas">
-  <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_arriba"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_arriba"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
- </p>
 
  <section class="problema" aria-labelledby="problema-titulo">
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>01</p>
   <h2 id="problema-titulo">Lo que pasa cuando preparas varias pruebas a la vez</h2>
   <ul>
    <li>Entrenas mucho y no sabes si llegas.</li>
    <li>Acabas entrenando tu prueba favorita y la floja se queda atrás.</li>
-   <li>En muchas convocatorias, una sola prueba por debajo del mínimo te deja fuera.</li>
+   <li>En muchas convocatorias, una sola prueba por debajo del mínimo elimina.</li>
   </ul>
  </section>
 
  <section class="resuelve" aria-labelledby="resuelve-titulo">
-  <h2 id="resuelve-titulo">Cómo lo resuelve Trenzia</h2>
- <div class="bloque">
-  <img src="img/app-semana-390.webp" srcset="img/app-semana-390.webp 390w, img/app-semana-780.webp 780w" sizes="(min-width:720px) 280px, min(320px, calc(100vw - 40px))" width="390" height="750" loading="lazy" decoding="async" alt="Pantalla Semana de la app: el plan del 16 al 22 de noviembre, con carrera, dominadas y salto de altura en días distintos y uno de descanso.">
-  <div><h3>Un solo plan para todas tus pruebas</h3><p>Reparte carrera, natación, fuerza y técnica en tu semana, sin pasarte de carga ni dejar ninguna atrás.</p></div>
- </div>
- <div class="bloque">
-  <img src="img/app-hoy-390.webp" srcset="img/app-hoy-390.webp 390w, img/app-hoy-780.webp 780w" sizes="(min-width:720px) 280px, min(320px, calc(100vw - 40px))" width="390" height="765" loading="lazy" decoding="async" alt="Pantalla Hoy de la app: 118 días para el examen y cómo llegas hoy, 81, con la sesión al 100 %.">
-  <div><h3>Sabes qué toca hoy</h3><p>Abres la app y tienes la sesión del día, con sus series, ritmos y descansos.</p></div>
- </div>
- <div class="bloque">
-  <img src="img/app-checkin-390.webp" srcset="img/app-checkin-390.webp 390w, img/app-checkin-780.webp 780w" sizes="(min-width:720px) 280px, min(320px, calc(100vw - 40px))" width="390" height="799" loading="lazy" decoding="async" alt="Check-in de la mañana en la app: horas y calidad del sueño, estrés y agujetas, cada uno en su escala.">
-  <div><h3>Se ajusta cada mañana</h3><p>Cuentas cómo llegas. Si vienes cansado o con molestias, la sesión cambia.</p></div>
- </div>
- <div class="bloque">
-  <img src="img/app-progreso-390.webp" srcset="img/app-progreso-390.webp 390w, img/app-progreso-780.webp 780w" sizes="(min-width:720px) 280px, min(320px, calc(100vw - 40px))" width="390" height="562" loading="lazy" decoding="async" alt="Progreso en dominadas: 15 de 18 repeticiones, el 83 % del objetivo, con la línea del apto en 18.">
-  <div><h3>Cuánto te falta para el apto</h3><p>Apuntas tus marcas o haces un simulacro y ves cuánto te falta en cada prueba, con el baremo de tu convocatoria. Si tu convocatoria no está, subes las bases en PDF y la app las lee.</p></div>
- </div>
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>02</p>
+  <h2 id="resuelve-titulo">Qué hace Trenzia</h2>
+  <div class="bloques">
+   <div class="bloque">
+    <img class="captura" src="img/app-semana-390.webp" srcset="img/app-semana-390.webp 390w, img/app-semana-780.webp 780w" sizes="280px" width="390" height="750" loading="lazy" decoding="async" alt="Pantalla Semana de la app: el plan del 16 al 22 de noviembre, con carrera, dominadas y salto de altura en días distintos y uno de descanso.">
+    <div><h3>Un solo plan para todas tus pruebas</h3><p>Cada semana se reparten según tus días, tus instalaciones y el descanso que necesita cada grupo de músculos.</p></div>
+   </div>
+   <div class="bloque">
+    <img class="captura" src="img/app-checkin-390.webp" srcset="img/app-checkin-390.webp 390w, img/app-checkin-780.webp 780w" sizes="280px" width="390" height="799" loading="lazy" decoding="async" alt="Check-in de la mañana en la app: horas y calidad del sueño, estrés y agujetas, cada uno en su escala.">
+    <div><h3>Cada mañana, cómo llegas</h3><p>Antes de entrenar te pregunta cómo has dormido, el estrés y las agujetas, y ajusta la sesión de hoy.</p></div>
+   </div>
+   <div class="bloque">
+    <img class="captura" src="img/app-progreso-390.webp" srcset="img/app-progreso-390.webp 390w, img/app-progreso-780.webp 780w" sizes="280px" width="390" height="562" loading="lazy" decoding="async" alt="Progreso en dominadas: 15 de 18 repeticiones, el 83 % del objetivo, con la línea del apto en 18.">
+    <div><h3>Cuánto te falta, con el baremo de tu convocatoria</h3><p>Metes tus marcas y ves en qué nivel está cada prueba frente al mínimo de tu convocatoria.</p></div>
+   </div>
+   <div class="bloque sin-captura">
+    <div><h3>Tu tiempo manda</h3><p>El plan se hace con los días y los minutos que tú dices tener; si no cabe todo, te dice qué se queda fuera.</p></div>
+   </div>
+  </div>
  </section>
 
- <p class="posicion">Trenzia hace el plan. La técnica la corrige tu preparador.</p>
-
- <section class="como" id="como-funciona" aria-labelledby="como-titulo">
+ <section id="como-funciona" aria-labelledby="como-titulo">
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>03</p>
   <h2 id="como-titulo">Cómo funciona</h2>
   <ol class="pasos">
    <li><span class="num" aria-hidden="true">1</span><div><strong>Elige tu oposición.</strong> Busca tu convocatoria, sea de bomberos, policía local, Guardia Civil u otro cuerpo, y la app carga sus pruebas y su baremo. Si no está, sube las bases en PDF y las lee por ti.</div></li>
@@ -248,33 +308,58 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
   </ol>
  </section>
 
- <section class="faq" aria-labelledby="faq-titulo">
-  <h2 id="faq-titulo">Preguntas frecuentes</h2>
- <details data-faq="oposiciones"><summary>¿Para qué oposiciones sirve?</summary><p>Para las que tienen pruebas físicas: bomberos, policía local, Policía Nacional, Guardia Civil, Ertzaintza, Mossos, Policía Foral y Fuerzas Armadas. <a href="/oposiciones/">Mira si está la tuya</a>.</p></details>
- <details data-faq="no_esta"><summary>¿Y si mi convocatoria no está?</summary><p>Subes las bases en PDF y la app lee las pruebas y el baremo.</p></details>
- <details data-faq="preparador"><summary>¿Sustituye a mi preparador?</summary><p>Trenzia organiza tu plan y lo ajusta cada día a cómo llegas. El trabajo de un preparador es otro y muy valioso: corregir tu técnica y ver qué le conviene a tu cuerpo, algo que una app no ve. Si ya tienes uno, Trenzia ordena todas tus pruebas en un solo plan y tu preparador puede centrarse en lo que solo una persona puede ver.</p></details>
- <details data-faq="apto"><summary>¿Me asegura el apto?</summary><p>No. Ninguna app puede. Te dice cuánto te falta en cada prueba y qué entrenar para recortarlo.</p></details>
- <details data-faq="marcas"><summary>¿De dónde salen las marcas?</summary><p>De las bases oficiales de cada convocatoria. Cada ficha enlaza a su boletín. Manda siempre la convocatoria oficial.</p></details>
- <details data-faq="probar"><summary>¿Cómo la consigo?</summary><p>Está en <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_faq">App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_faq">Google Play</a>. Descárgala, elige tu oposición y la app te prepara el plan para tus pruebas físicas.</p></details>
+ <section class="metodo" aria-labelledby="metodo-titulo">
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>04</p>
+  <h2 id="metodo-titulo">Cómo planifica Trenzia</h2>
+  <ul>
+   <li>Primero las pruebas que eliminan, hasta tres con prioridad a la vez; las demás se mantienen.</li>
+   <li>Al menos un día libre a la semana y 48 horas entre sesiones fuertes de los mismos músculos.</li>
+   <li>La última semana, menos series y la misma intensidad, para llegar fresco.</li>
+   <li>Casi todos los estudios son con deportistas, no con opositores.</li>
+  </ul>
+  <p class="nadie">Nadie puede prometer el apto, y Trenzia tampoco. Te da un plan coherente con tus marcas, tu fecha y tu tiempo.</p>
+  <a class="enlace-flecha" href="/como-planifica-trenzia.html">Lee cómo planifica Trenzia&nbsp;›</a>
+ </section>
+
+ <section aria-labelledby="oposiciones-titulo">
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>05</p>
+  <h2 id="oposiciones-titulo">Para qué oposiciones</h2>
+  <p class="cuerpos">Bomberos, Policía Nacional, Guardia Civil, Ertzaintza, Mossos, policías locales, Fuerzas Armadas y más.</p>
+  <a class="enlace-flecha" href="/oposiciones/" data-origen="portada_oposiciones">Mira las pruebas de tu oposición&nbsp;›</a>
  </section>
 
  <div class="cierre">
-  <p class="mas">¿Quieres ver ya las pruebas de tu oposición? <a href="/oposiciones/" data-origen="portada_abajo">Mira sus marcas y calcula tu nota</a>.</p>
-  <a class="cta" href="probar.html" data-origen="portada_abajo">Descarga Trenzia</a>
+  <p>¿Quieres ver ya las pruebas de tu oposición? <a href="/oposiciones/" data-origen="portada_abajo">Mira sus marcas y calcula tu nota</a>.</p>
+  <a class="boton grande" href="#descarga">Descarga Trenzia</a>
  </div>
- <footer>
-  <p><a href="/oposiciones/">Pruebas físicas por oposición</a></p>
-  <p>
-   <a href="privacidad.html">Política de privacidad</a>
-   <a href="terminos.html">Términos de uso</a>
-   <a href="eliminar-cuenta.html">Eliminar cuenta</a>
-   <a href="aviso-legal.html">Aviso legal</a>
-   <a href="accesibilidad.html">Accesibilidad</a>
-  </p>
-  <p>Síguenos: <a href="https://www.instagram.com/trenzia.app/" rel="noopener me">Instagram</a> <a href="https://www.tiktok.com/@trenziaapp" rel="noopener me">TikTok</a> <a href="https://www.linkedin.com/company/trenzia/" rel="noopener me">LinkedIn</a></p>
-  <p>Contacto: <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a></p>
- </footer>
+
+ <section class="faq" aria-labelledby="faq-titulo">
+  <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>06</p>
+  <h2 id="faq-titulo">Preguntas frecuentes</h2>
+  <details data-faq="oposiciones"><summary>¿Para qué oposiciones sirve?</summary><p>Para las que tienen pruebas físicas: bomberos, policía local, Policía Nacional, Guardia Civil, Ertzaintza, Mossos, Policía Foral y Fuerzas Armadas. <a href="/oposiciones/">Mira si está la tuya</a>.</p></details>
+  <details data-faq="no_esta"><summary>¿Y si mi convocatoria no está?</summary><p>Subes las bases en PDF y la app lee las pruebas y el baremo.</p></details>
+  <details data-faq="preparador"><summary>¿Sustituye a mi preparador?</summary><p>Trenzia organiza tu plan y lo ajusta cada día a cómo llegas. El trabajo de un preparador es otro y muy valioso: corregir tu técnica y ver qué le conviene a tu cuerpo, algo que una app no ve. Si ya tienes uno, Trenzia ordena todas tus pruebas en un solo plan y tu preparador puede centrarse en lo que solo una persona puede ver.</p></details>
+  <details data-faq="datos_salud"><summary>¿Qué hacéis con mis datos de salud?</summary><div class="resp"><p>Tu plan se calcula con datos de salud: tus marcas, tus sesiones, cómo llegas cada mañana (sueño, estrés, agujetas) y, solo si quieres contarlo, tus lesiones. Solo los usamos con tu consentimiento explícito, que te pedimos en la app antes de empezar, y solo para preparar tu plan y ajustarlo.</p><p>Lo que cuentas en «Salud y lesiones» es voluntario y puedes borrarlo cuando quieras desde esa pantalla.</p><p>Para redactar tu plan y responder al entrenador con IA, enviamos parte de tus datos a Anthropic, nuestro proveedor de IA, que los procesa en Estados Unidos. No recibe tu nombre, ni tu correo, ni ningún identificador de tu cuenta, ni tus lesiones, y no usa tus datos para entrenar sus modelos.</p><p>No vendemos tus datos ni los usamos para publicidad. Puedes retirar tu consentimiento cuando quieras desde Ajustes. Como la app no funciona sin estos datos, retirarlo supone eliminar tu cuenta y tus datos. Todo el detalle está en la <a href="privacidad.html">política de privacidad</a>.</p></div></details>
+  <details data-faq="apto"><summary>¿Me asegura el apto?</summary><p>No. Ninguna app puede. Te dice cuánto te falta en cada prueba y qué entrenar para recortarlo.</p></details>
+  <details data-faq="marcas"><summary>¿De dónde salen las marcas?</summary><p>De las bases oficiales de cada convocatoria. Cada ficha enlaza a su boletín. Manda siempre la convocatoria oficial.</p></details>
+  <details data-faq="probar"><summary>¿Cómo la consigo?</summary><p>Está en <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_faq">App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_faq">Google Play</a>. Descárgala, elige tu oposición y la app te prepara el plan para tus pruebas físicas.</p></details>
+ </section>
+
 </main>
+
+<footer class="ancho">
+ <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/como-planifica-trenzia.html">Cómo planifica Trenzia</a></p>
+ <p>
+  <a href="privacidad.html">Política de privacidad</a>
+  <a href="terminos.html">Términos de uso</a>
+  <a href="eliminar-cuenta.html">Eliminar cuenta</a>
+  <a href="aviso-legal.html">Aviso legal</a>
+  <a href="accesibilidad.html">Accesibilidad</a>
+ </p>
+ <p>Síguenos: <a href="https://www.instagram.com/trenzia.app/" rel="noopener me">Instagram</a> <a href="https://www.tiktok.com/@trenziaapp" rel="noopener me">TikTok</a> <a href="https://www.linkedin.com/company/trenzia/" rel="noopener me">LinkedIn</a></p>
+ <p>Contacto: <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a></p>
+ <p>Trenzia es independiente y no está vinculada a ningún cuerpo ni organismo convocante.</p>
+</footer>
 <script src="/oposiciones/ref.js"></script>
 <script src="/analitica.js" defer></script>
 </body>
