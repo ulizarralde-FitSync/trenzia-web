@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0B0C0E">
+<script>
+ // Portal (09/12/2026): probar ya no es una página de destino. Lleva a la descarga de la
+ // portada con su ?ref= (si es válido, como en ref.js). Se queda aquí solo con #ya, el
+ // «¿Ya te apuntaste…?» que enlaza probar-gestionar: pedir el enlace de baja y borrado.
+ (function () {
+  if (location.hash === "#ya") return;
+  var r = new URLSearchParams(location.search).get("ref");
+  location.replace("/" + (r && /^[a-z0-9-]{1,40}$/.test(r) ? "?ref=" + r : "") + "#descarga");
+ })();
+</script>
+<meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
