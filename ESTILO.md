@@ -63,7 +63,6 @@ Fuente única: el kit del logo v3 (`tienda\trenzia-logo-v3\`, con cesión de der
 - **Chips de filtro:** píldora hueso con texto tinta y borde `#5B6068`. Seleccionado: relleno naranja y texto tinta en negrita.
 - **Capturas de la app** (portada, web-61): imagen de producto, no decoración. Pantallas reales de la app, recortadas por dentro del marco de la tienda (sin el rótulo ni el borde del marco). Sin marco de teléfono dibujado, sin sombras ni degradados: esquinas de 12 px y borde de 1 px `#5B6068`. En WebP, a 390 px y a 780 px (2x) en `img/`, con `width` y `height`, `loading="lazy"` y un `alt` que describe la pantalla. Como mucho 320 px de ancho en el móvil y 280 px en escritorio, donde van a un lado y el texto al otro, alternando.
 - **Bloque de captura:** título (h3) de 21 px y dos líneas de texto en `#9A9FA8`.
-- **Línea de posición:** una frase de 19 px en `#FAFAFA`, con borde naranja de 3 px a la izquierda y 16 px de separación.
 - **Preguntas frecuentes** (portada): desplegables (`<details>`), cada una en una tarjeta hueso con texto tinta, la pregunta en negrita a 17 px y la respuesta debajo de una línea `#D6D1C7`; los enlaces, en tinta y subrayados. Cada una lleva `data-faq` con un identificador corto (para el evento `faq_abierta`) y van también en el JSON-LD como `FAQPage`, con el mismo texto.
 - **Foco (accesibilidad):** contorno de 2 px: `#FAFAFA` sobre el fondo, tinta dentro de las tarjetas hueso y del bloque naranja, naranja en los campos. No se quita nunca.
 
@@ -119,7 +118,7 @@ Tokens de la app rediseñada (`producto/rediseno-T-170/`), en el `<style>` de `i
 - **Botón principal:** naranja con texto tinta, 12 px de radio y 44 px de alto como mínimo (52 el grande del cierre). Ya no va en píldora.
 - **Cabecera:** logo, enlace «Oposiciones» y botón «Descarga Trenzia» (a `#descarga`, las insignias de la primera pantalla). Por debajo de 480 px, el símbolo (`logo.svg`) en lugar del lockup para que quepa a 360 px.
 - **Rótulo de sección:** número de dos cifras a 12 px y las tres líneas del símbolo en pequeño (la primera naranja, las otras titanio). Es el único uso del motivo, junto con las líneas muy tenues de fondo del bloque de cierre.
-- **Preguntas frecuentes:** tarjetas `--s1` con borde `--borde`, ya no hueso.
+- **Preguntas frecuentes:** tarjetas `--s1` con borde `--borde`, ya no hueso. El bloque de cierre naranja va justo antes de ellas. La línea de posición salió con el portal.
 - **Bloques de «Qué hace Trenzia»:** captura de 280 px y texto al lado, alternando, en 880 px de ancho como mucho. Un bloque sin captura va con un borde `--borde` de 3 px a la izquierda.
 - **Ancho:** 1040 px como mucho, con 16 px de margen en el móvil y 24 desde 520 px; el texto corrido, a 720 px.
 - **Movimiento:** solo el desplazamiento suave a `#descarga`, y solo con `prefers-reduced-motion: no-preference`.
