@@ -2,6 +2,8 @@
 
 Lo que hay publicado hoy en la web. Si vas a cambiar o añadir algo, mantén esto para que todo se vea igual. Si propones cambiar algo de esta guía, coméntalo antes.
 
+**Portal (encargo del 09/12/2026):** la portada pasa a los tokens de T-170, los de la app rediseñada (ver «Portada (T-170)» al final). El resto de páginas sigue con la paleta V2 de abajo hasta que se rediseñen.
+
 ## Colores
 
 Paleta oficial V2 con icono (Urko, 04/12/2026): la misma en la app, la web y las redes. Muestra: `comercial/marca/anexos/Paleta-oficial-V2-con-icono-2026-12-04.png`. Tinta de fondo, hueso para lo que se lee de cerca y naranja para acciones y acento. Grises oficiales: `#5B6068`, `#868B93` y `#9A9FA8`.
@@ -77,7 +79,7 @@ Mismas medidas que las páginas de probadores (640 px, h1 de 30 px). Su estilo e
 - **Calculadora:** una tarjeta hueso por prueba con el campo de la marca (16 px, máximo 150 px de ancho), los puntos en grande (22 px, negrita), una barra de progreso naranja de 6 px sobre `#D6D1C7` y un mensaje de 14 px en verde `#16713F` (apto) o rojo `#B42318` (no apto). Debajo, la tarjeta hueso del total (30 px) con la regla de la convocatoria en una lista con ✓, ✕ u ○.
 - **Sexo:** control segmentado en píldora; el elegido, con relleno naranja y texto tinta.
 - **Frase de resultado** (web-61): encima de «Prepáralas con Trenzia», 17 px en tinta, los dos dentro del bloque destacado naranja. Sale del resultado de `nota.js` (te faltan X en una prueba, puntos para el total o la media, apto, o el número de pruebas); sin JavaScript, «Trenzia reparte estas pruebas en un plan y lo ajusta cada día.».
-- **Botón «Prepáralas con Trenzia»:** dentro del bloque destacado, en tinta con texto `#FAFAFA`; arriba de la ficha, el secundario. Lleva a `probar.html?oposicion=CODIGO`.
+- **Botón «Prepáralas con Trenzia»:** dentro del bloque destacado, en tinta con texto `#FAFAFA`; arriba de la ficha, el secundario. Lleva a `probar.html?oposicion=CODIGO`, que desde el portal redirige a la descarga de la portada (`/#descarga`, con su `?ref=`).
 
 ## Maquetación
 
@@ -94,6 +96,34 @@ Mismas medidas que las páginas de probadores (640 px, h1 de 30 px). Su estilo e
 - Las páginas de probadores comparten `probar.css`. La portada lleva su estilo dentro del propio HTML.
 - **`oposiciones/` no se edita a mano:** la genera el generador de la web a partir del archivo de la app (`oposiciones.json` y `nota.js`, que es el cálculo de la app y no se toca). También escribe su bloque de `sitemap.xml`. Para cambiar textos o estilo, se cambia el generador y se vuelve a generar. La calculadora funciona en el navegador: no se conecta a nada ni guarda nada.
 - Las páginas legales (privacidad, términos, aviso legal, accesibilidad, eliminar cuenta) van oscuras como el resto desde el web-68 (decisión de Urko, 02/12): fondo tinta, texto `#FAFAFA` y 760 px de ancho máximo. El naranja va en la línea bajo el título, en el borde izquierdo de las citas y en los enlaces (6,3:1 sobre tinta). Las tablas, cajas y citas van en hueso con texto tinta, y dentro los enlaces en tinta y subrayados. El contenido va en `<main>` y el pie de enlaces en `<footer>`; las tablas, dentro de `<div class="tabla" role="region">` con su propio scroll horizontal.
+
+## Portada (T-170)
+
+Tokens de la app rediseñada (`producto/rediseno-T-170/`), en el `<style>` de `index.html`:
+
+| Uso | Variable | Color |
+|---|---|---|
+| Fondo | `--bg` | `#0B0C0E` |
+| Superficie (preguntas, caja «Nadie puede prometer…», fondo de capturas) | `--s1` | `#14161A` |
+| Superficie elevada | `--s2` | `#1C1F24` |
+| Bordes y líneas | `--borde` | `#2A2E35` |
+| Texto | `--txt` | `#FAFAFA` |
+| Texto secundario (entradilla, bloques, respuestas) | `--muted` | `#B8BDC7` |
+| Texto terciario (rótulos, pie) | `--sutil` | `#A3A8B2` |
+| Titanio (las dos líneas grises del rótulo; texto en tarjetas hueso) | `--titanio` | `#5B6068` |
+| Naranja (botón principal, `<em>` del titular, bloque de cierre) | `--o` | `#FF5A1F`, con texto tinta |
+| Hueso (tarjetas de «Cómo funciona») | `--hueso` | `#EDE9E1`, con texto tinta |
+
+- **Tipografía:** Inter en todo, titulares incluidos, con cifras tabulares (`font-variant-numeric: tabular-nums`). Poppins queda solo en el logo, que ya va trazado. h1 de 32/36 px en el móvil y 40/44 desde 520 px, con `letter-spacing` de -0,025 a -0,03 em; h2 de 28/34; h3 de 20/26.
+- **Radios:** 6 (insignias), 12 (botones y preguntas), 16 (capturas y tarjetas) y 20 px (bloque de cierre). Plano: sin sombras, degradados ni desenfoques.
+- **Botón principal:** naranja con texto tinta, 12 px de radio y 44 px de alto como mínimo (52 el grande del cierre). Ya no va en píldora.
+- **Cabecera:** logo, enlace «Oposiciones» y botón «Descarga Trenzia» (a `#descarga`, las insignias de la primera pantalla). Por debajo de 480 px, el símbolo (`logo.svg`) en lugar del lockup para que quepa a 360 px.
+- **Rótulo de sección:** número de dos cifras a 12 px y las tres líneas del símbolo en pequeño (la primera naranja, las otras titanio). Es el único uso del motivo, junto con las líneas muy tenues de fondo del bloque de cierre.
+- **Preguntas frecuentes:** tarjetas `--s1` con borde `--borde`, ya no hueso.
+- **Bloques de «Qué hace Trenzia»:** captura de 280 px y texto al lado, alternando, en 880 px de ancho como mucho. Un bloque sin captura va con un borde `--borde` de 3 px a la izquierda.
+- **Ancho:** 1040 px como mucho, con 16 px de margen en el móvil y 24 desde 520 px; el texto corrido, a 720 px.
+- **Movimiento:** solo el desplazamiento suave a `#descarga`, y solo con `prefers-reduced-motion: no-preference`.
+- **Medición:** cabecera `data-origen="portada_cabecera"`, sección 7 `portada_oposiciones` y cierre `portada_abajo` (`clic_oposiciones`); insignias `portada_arriba` y `portada_faq` (`clic_tienda`).
 
 ## Reglas para colaborar
 
