@@ -6,7 +6,7 @@ var TrenziaTextos = (function () {
   const ESTADO = {
     inscripcion_abierta: "Inscripción abierta",
     pruebas_pendientes: "Pruebas pendientes",
-    proximamente: "Próximamente",
+    proximamente: "Sin fecha todavía",
     cerrada: "Cerrada",
     anulada: "Anulada",
     suspendida: "Suspendida",
@@ -17,7 +17,7 @@ var TrenziaTextos = (function () {
   // El estado se pinta tal cual llega del archivo, sin calcular nada (A-08).
   // Con `aviso` (A-20), el aviso sustituye al texto del estado donde se le enseña a
   // una persona (web-18); el estado del archivo sigue sirviendo para filtrar.
-  const estadoCompleto = (c) => c.aviso ? String(c.aviso).trim().replace(/\.$/, "") : `${estado(c.estado)}${c.estado_sin_fecha ? ", sin fecha" : ""}`;
+  const estadoCompleto = (c) => c.aviso ? String(c.aviso).trim().replace(/\.$/, "") : `${estado(c.estado)}${c.estado_sin_fecha && c.estado !== "proximamente" ? ", sin fecha" : ""}`;
   /** La clase de la etiqueta de estado: la del estado o, con aviso, «aviso». */
   const claseEstado = (c) => (c.aviso ? "aviso" : c.estado);
   const TIPO = { bomberos: "Bomberos", policia: "Policía", policia_local: "Policía local", ejercito: "Ejército" };
@@ -278,8 +278,9 @@ var TrenziaTextos = (function () {
     if (sinEliminar && !b.solo_apto && b.puntos_min != null) {
       return `${que}, ${mejor}. Puntúa: ${puntos(b.puntos_min)} ${hasta}; ${b.sentido === "Up" ? "por debajo" : b.metrica === "Time" ? "con más tiempo" : "por encima"}, 0 puntos, pero no elimina.`;
     }
-    const apto = `apto ${hasta}`;
-    return `${que}, ${mejor}. ${b.solo_apto ? "Solo apto o no apto" : "Puntúa"}: ${apto}.`;
+    // «Apto: 52 s o menos» / «Apto: 22 repeticiones o más» (encargo de textos, 12/12).
+    const apto = `Apto: ${marca(Number(b.marca_apto), b.metrica, unidad, mmss)} ${b.sentido === "Up" ? "o más" : "o menos"}`;
+    return `${que}, ${mejor}. ${b.solo_apto ? "Solo apto o no apto. " : ""}${apto}.`;
   }
 
   /**
@@ -291,7 +292,7 @@ var TrenziaTextos = (function () {
   function avisos(conv, convocatorias, opciones) {
     const out = [];
     const nombreDe = (clave) => (convocatorias.find((c) => c.clave === clave) || {}).nombre_oficial || clave;
-    if (conv.estado_sin_fecha && !conv.aviso) out.push({ tipo: "fecha", texto: `${estado(conv.estado)}, sin fecha.` });
+    if (conv.estado_sin_fecha && !conv.aviso) out.push({ tipo: "fecha", texto: conv.estado === "proximamente" ? `${estado(conv.estado)}.` : `${estado(conv.estado)}, sin fecha.` });
     // El aviso de la app sobre la convocatoria (A-20), tal cual, con su punto final.
     if (conv.aviso) out.push({ tipo: "aviso", texto: conPunto(conv.aviso) });
     // Con aviso de la app, el genérico de referencia sobra: la app ya explica de dónde
@@ -431,7 +432,7 @@ var TrenziaTextos = (function () {
     if (nota.apto === false) return "Con estas marcas no aprobarías las pruebas físicas.";
     if (nota.sinCargar && nota.sinCargar.length) return faltanPruebas(nota.sinCargar);
     if (nota.sinBaremo > 0) return "No podemos decirte si apruebas: alguna prueba no tiene marca para tu sexo o tu edad.";
-    return `Escribe tus marcas en las ${nota.total} pruebas para saber si apruebas.`;
+    return "Escribe tus marcas y mira tu nota de hoy.";
   }
 
   /** «Faltan 2 pruebas oficiales que aún no calculamos: circuito de bombero y vértigo.» (nombres del archivo). */

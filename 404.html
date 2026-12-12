@@ -20,9 +20,7 @@
 h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:700}
  *{box-sizing:border-box}
  body{margin:0;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--k);color:var(--txt);line-height:1.6}
- main{max-width:720px;margin:0 auto;padding:72px 20px 48px}
- .brand{display:flex;align-items:center;gap:14px;margin-bottom:40px;color:var(--txt);text-decoration:none}
- .brand img{width:auto;height:48px}
+ main{max-width:720px;margin:0 auto;padding:24px 20px 48px}
   h1{font-size:34px;line-height:1.2;margin:0 0 16px}
  p.lead{font-size:19px;color:var(--muted);margin:0 0 32px}
  /* Botón principal: relleno naranja y texto tinta */
@@ -33,10 +31,18 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
  footer{border-top:1px solid var(--line);padding-top:24px;margin-top:48px;font-size:14px;color:var(--muted)}
  footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:4px 0}
 </style>
+<link rel="stylesheet" href="/cabecera.css">
 </head>
 <body>
 <main>
- <a class="brand" href="/"><img src="/lockup.svg" alt="Trenzia" width="241" height="48"></a>
+ <header class="cab">
+ <a class="logo" href="/" aria-label="Trenzia, portada"><img class="simbolo" src="/logo.svg" alt="" width="37" height="32"><img class="completo" src="/lockup.svg" alt="" width="161" height="32"></a>
+ <nav aria-label="Principal">
+ <a class="enlace" href="/">Inicio</a>
+ <a class="enlace" href="/oposiciones/">Oposiciones</a>
+ <a class="boton" href="/#descarga">Descarga<span class="largo"> Trenzia</span></a>
+ </nav>
+ </header>
  <h1>Esta página no existe</h1>
  <p class="lead">Puede que el enlace esté mal escrito o que la página se haya movido.</p>
  <a class="cta" href="/">Ir a la portada</a>
