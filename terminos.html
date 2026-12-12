@@ -21,7 +21,8 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
  a:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
  .tabla{overflow-x:auto;margin:18px 0;border-radius:10px} .tabla:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
  table{border-collapse:collapse;width:100%;margin:0;font-size:14px;background:var(--hueso);color:var(--k)}
- th,td{border:1px solid var(--sep);padding:8px 10px;text-align:left;vertical-align:top} th{background:var(--sep)}
+ th,td{border:1px solid var(--sep);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere} th{background:var(--sep)}
+ @media (max-width:480px){th,td{padding:8px 6px}}
  blockquote{border-left:4px solid var(--o);margin:18px 0;padding:6px 16px;background:var(--hueso);color:var(--k)}
  hr{border:0;border-top:1px solid var(--line);margin:32px 0}
  .box{border-radius:10px;padding:18px 20px;background:var(--hueso);color:var(--k);margin:20px 0}
