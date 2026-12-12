@@ -17,7 +17,7 @@ var TrenziaTextos = (function () {
   // El estado se pinta tal cual llega del archivo, sin calcular nada (A-08).
   // Con `aviso` (A-20), el aviso sustituye al texto del estado donde se le enseña a
   // una persona (web-18); el estado del archivo sigue sirviendo para filtrar.
-  const estadoCompleto = (c) => c.aviso ? String(c.aviso).trim().replace(/\.$/, "") : `${estado(c.estado)}${c.estado_sin_fecha && c.estado !== "proximamente" ? ", sin fecha" : ""}`;
+  const estadoCompleto = (c) => c.aviso ? String(c.aviso).trim().replace(/\.$/, "") : c.estado === "proximamente" ? (c.estado_sin_fecha ? estado(c.estado) : "Próxima convocatoria") : `${estado(c.estado)}${c.estado_sin_fecha ? ", sin fecha" : ""}`;
   /** La clase de la etiqueta de estado: la del estado o, con aviso, «aviso». */
   const claseEstado = (c) => (c.aviso ? "aviso" : c.estado);
   const TIPO = { bomberos: "Bomberos", policia: "Policía", policia_local: "Policía local", ejercito: "Ejército" };
