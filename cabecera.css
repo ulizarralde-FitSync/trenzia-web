@@ -1,0 +1,15 @@
+/* Cabecera común (encargo de textos y navegación, 12/12/2026): la de la portada, en todas las páginas.
+   Logo a la portada, «Inicio», «Oposiciones» y «Descarga». En móvil se ve entera, sin desplegar nada. */
+.cab,.cab *{box-sizing:border-box}
+.cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 0 16px;margin:0 0 8px;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.cab .logo{display:inline-flex;align-items:center;min-height:44px;flex:none}
+.cab .logo img,.cab .logo svg{display:block;height:32px;width:auto}
+.cab .logo .completo{display:none}
+@media (min-width:480px){.cab .logo .simbolo{display:none}.cab .logo .completo{display:block}}
+.cab nav{display:flex;align-items:center;gap:2px}
+.cab nav a.enlace{color:#FAFAFA;font-size:15px;font-weight:600;line-height:1.2;text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}
+.cab nav a.enlace:hover{text-decoration:underline}
+.cab nav .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:4px;background:#FF5A1F;color:#0B0C0E;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;border-radius:12px;padding:10px 12px;white-space:nowrap}
+.cab .largo{display:none}
+@media (min-width:480px){.cab .largo{display:inline}}
+.cab a:focus-visible{outline:2px solid #FAFAFA;outline-offset:3px;border-radius:4px}

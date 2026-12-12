@@ -9,14 +9,14 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<title>Cómo planifica Trenzia</title>
+<title>Así se hace tu plan · Trenzia</title>
 <link rel="canonical" href="https://trenzia.es/como-planifica-trenzia.html">
-<meta name="description" content="Trenzia no te da una tabla genérica. Calcula tu plan con las marcas que tienes hoy, las pruebas de tu convocatoria y el tiempo que tú dices que tienes.">
+<meta name="description" content="Así hace Trenzia tu plan: por fases hasta tu fecha, con todas tus pruebas en la misma semana, descansos medidos y sin quitarte horas de estudio.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trenzia">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Cómo planifica Trenzia">
-<meta property="og:description" content="Trenzia no te da una tabla genérica. Calcula tu plan con las marcas que tienes hoy, las pruebas de tu convocatoria y el tiempo que tú dices que tienes.">
+<meta property="og:title" content="Así se hace tu plan · Trenzia">
+<meta property="og:description" content="Así hace Trenzia tu plan: por fases hasta tu fecha, con todas tus pruebas en la misma semana, descansos medidos y sin quitarte horas de estudio.">
 <meta property="og:url" content="https://trenzia.es/como-planifica-trenzia.html">
 <meta property="og:image" content="https://trenzia.es/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -38,13 +38,16 @@
  @media (min-width:520px){.ancho{padding:0 24px}}
 
  /* 1. Cabecera: logo, «Oposiciones» y el botón principal */
- .cab{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+ .cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:16px;padding-bottom:16px}
  .cab .logo{display:inline-flex;align-items:center;min-height:44px}
  .cab .logo img{display:block;height:32px;width:auto}
  .cab .logo .completo{display:none}
  @media (min-width:480px){.cab .logo .simbolo{display:none}.cab .logo .completo{display:block}}
- .cab nav{display:flex;align-items:center;gap:8px}
- .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 8px;min-height:44px;display:inline-flex;align-items:center}
+ .cab nav{display:flex;align-items:center;gap:2px}
+ .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}
+ .cab nav .boton{margin-left:4px;padding:10px 12px}
+ .cab .largo{display:none}
+ @media (min-width:480px){.cab .largo{display:inline}}
  .cab nav a.enlace:hover{text-decoration:underline}
 
  /* Botón principal: naranja con texto tinta (la única acción naranja de cada bloque) */
@@ -135,10 +138,13 @@
  .articulo p,.articulo li{color:var(--muted)}
  .articulo .entradilla{color:var(--muted)}
  .articulo strong{color:var(--txt)}
- .articulo em{font-style:italic;font-weight:600;color:var(--txt)}
  .articulo ul{padding-left:20px;margin:0 0 16px;display:grid;gap:10px}
  .articulo li::marker{color:var(--o)}
  .articulo h1{margin-top:24px}
+ .articulo .cierre{margin-top:48px}
+ .articulo .cierre h2{font-size:24px;line-height:30px;margin:0 0 16px;color:var(--bg)}
+ .articulo .cierre .tiendas{margin:0 0 16px}
+ .articulo .cierre .nota{font-size:14px;line-height:1.5;margin:0;color:var(--bg)}
 </style>
 </head>
 <body>
@@ -148,91 +154,77 @@
   <img class="completo" src="lockup.svg" alt="" width="161" height="32">
  </a>
  <nav aria-label="Principal">
+  <a class="enlace" href="/">Inicio</a>
   <a class="enlace" href="/oposiciones/">Oposiciones</a>
-  <a class="boton" href="#descarga">Descarga Trenzia</a>
+  <a class="boton" href="#descarga">Descarga<span class="largo"> Trenzia</span></a>
  </nav>
 </header>
 
 <main class="ancho articulo">
- <h1>Cómo planifica Trenzia</h1>
-  <p class="entradilla">Trenzia no te da una tabla genérica. Calcula tu plan con las marcas que tienes hoy, las pruebas de tu convocatoria y el tiempo que tú dices que tienes. Estas son las reglas que sigue.</p>
-  <p><strong>Cómo leer las etiquetas.</strong> <em>Con estudios</em> quiere decir que hay investigación detrás, casi siempre hecha con deportistas o reclutas, no con opositores. <em>Criterio de Trenzia</em> quiere decir que es nuestra propuesta y la vamos ajustando con los datos reales de la app.</p>
+ <h1>Así se hace tu plan</h1>
+ <p class="entradilla">Tus marcas de hoy, las pruebas de tu convocatoria y el tiempo que tienes. Con eso, Trenzia monta tu plan hasta el examen y lo ajusta cada día.</p>
  <section aria-labelledby="m1">
-  <h2 id="m1">1. Un calendario que depende de tu fecha</h2>
+  <h2 id="m1">1. Un plan hasta tu fecha</h2>
   <ul>
-   <li><strong>Sin fecha o con más de 24 semanas:</strong> bloques de 4 semanas. En la cuarta te evalúas y cambian las pruebas a las que das prioridad. <em>Criterio de Trenzia.</em></li>
-   <li><strong>Con fecha:</strong> primero base, después desarrollo y, al final, una fase de examen con simulacros en el orden y con los descansos de tu convocatoria. <em>Criterio de Trenzia.</em></li>
-   <li><strong>Última semana:</strong> hacemos la mitad de series y mantenemos la intensidad, para que llegues fresco. Bajar la carga antes de competir: <em>con estudios</em> en deportistas. Que sea una sola semana para quien entrena pocas horas: <em>criterio de Trenzia</em>.</li>
-   <li><strong>Con menos de 6 semanas:</strong> solo fase de examen.</li>
-   <li><strong>Si paras o cambias la fecha,</strong> el plan se recalcula. <em>Criterio de Trenzia.</em></li>
+   <li>Con fecha de examen, el plan va por fases: primero base, después desarrollo y al final simulacros en el orden y con los descansos de tu convocatoria.</li>
+   <li>Sin fecha todavía, entrenas en bloques de cuatro semanas. En la cuarta te mides y el plan decide dónde apretar.</li>
+   <li>La última semana bajas series y mantienes la intensidad, para llegar fresco.</li>
+   <li>Si paras unos días o cambia la fecha, el plan se rehace solo.</li>
   </ul>
  </section>
  <section aria-labelledby="m2">
-  <h2 id="m2">2. Varias pruebas a la vez</h2>
+  <h2 id="m2">2. Todas tus pruebas, en la misma semana</h2>
   <ul>
-   <li>Hasta 3 pruebas con prioridad a la vez, empezando por las que eliminan. Las demás avanzan más despacio o se mantienen, y mantener cuesta muy poco si conservas la intensidad. <em>Con estudios.</em></li>
-   <li>Las pruebas se agrupan según lo que piden: tirar (dominadas, trepa), empujar (flexiones, press), correr, saltar y esprintar, y nadar. Dos pruebas del mismo grupo comparten sesión.</li>
-   <li>Entrenar fuerza y resistencia a la vez interfiere sobre todo en saltos y esprints, y casi nada en brazos, pecho y espalda, así que ahí las combinamos con más libertad. <em>Con estudios</em> hechos con pesas. Aplicarlo a trepa, agilidad o course navette: <em>criterio de Trenzia</em>.</li>
-   <li>Si no caben todas, las que sobran avanzan más despacio y la prioridad va rotando cada bloque.</li>
+   <li>Primero las que te pueden eliminar. Hasta tres con prioridad a la vez; el resto se mantiene sin perder nivel.</li>
+   <li>Las pruebas que se parecen comparten sesión: tirar (dominadas, trepa), empujar (flexiones, press), correr, saltar y esprintar, nadar.</li>
+   <li>La prioridad va rotando por bloques, para que ninguna se quede atrás.</li>
   </ul>
  </section>
  <section aria-labelledby="m3">
-  <h2 id="m3">3. Descansos</h2>
+  <h2 id="m3">3. Descansar también es entrenar</h2>
   <ul>
-   <li>Al menos 48 horas entre dos sesiones que trabajan los mismos músculos de brazos, pecho y espalda, y entre 48 y 72 horas entre dos sesiones fuertes de piernas. <em>Con estudios.</em></li>
-   <li>Los saltos, los esprints y los lanzamientos van al principio de la sesión, con el cuerpo fresco. <em>Con estudios.</em></li>
-   <li>Nada de series hasta no poder más fuera de las evaluaciones: te guardas 2 o 3 repeticiones. <em>Con estudios.</em></li>
-   <li>Al menos un día libre completo a la semana. <em>Criterio de Trenzia.</em></li>
-   <li>La semana más suave no va fija en el calendario: solo entra si fallas dos sesiones seguidas, si hay dolor o si el esfuerzo es muy alto. <em>Criterio de Trenzia,</em> sin estudio directo.</li>
-   <li>Si algo duele, se quita lo que duele y se mantiene el resto. Si el dolor persiste, consúltalo con un médico o un fisioterapeuta.</li>
+   <li>Normalmente, 48 horas entre sesiones fuertes de los mismos músculos, y algo más para las piernas.</li>
+   <li>Saltos, esprints y lanzamientos, al principio de la sesión, con el cuerpo fresco.</li>
+   <li>Normalmente te guardas dos o tres repeticiones: llegas descansado a la siguiente sesión.</li>
+   <li>Un día libre a la semana como mínimo.</li>
+   <li>Si algo duele, ese ejercicio sale del plan y el resto sigue. Si el dolor no se va, consúltalo con un médico o fisioterapeuta.</li>
   </ul>
  </section>
  <section aria-labelledby="m4">
-  <h2 id="m4">4. El plan hasta tu examen, la semana y cada sesión</h2>
+  <h2 id="m4">4. Cada sesión con un objetivo claro</h2>
   <ul>
-   <li><strong>El plan hasta tu examen</strong> decide a qué pruebas das prioridad, cuáles avanzan más despacio y cuáles mantienes, y en qué fase estás.</li>
-   <li><strong>La semana</strong> coloca las sesiones en tus días, respetando los descansos de arriba.</li>
-   <li><strong>Cada sesión</strong> tiene un solo objetivo, dicho con un número. Por ejemplo: «26 repeticiones con 40 kg, guardándote 2».</li>
-   <li><strong>Tu nivel en cada prueba</strong> sale de comparar tu marca con el mínimo de tu convocatoria: sin base, lejos, a medio camino, cerca, apto justo o apto con margen. Dónde empieza cada nivel es <em>criterio de Trenzia</em>, salvo en velocidad y saltos, que tienen estudios detrás.</li>
-   <li>En las pruebas de carrera, el ritmo de las series sale de tu baremo, no se elige a ojo. En fuerza, la serie explosiva (una serie rápida de muchas repeticiones que se sube por ciclos) tiene muy poco estudio detrás: es <em>criterio de Trenzia</em>.</li>
+   <li>Cada sesión tiene un solo objetivo, con número. Por ejemplo: «26 repeticiones con 40 kg, guardándote 2».</li>
+   <li>En carrera, el ritmo de tus series sale del baremo de tu convocatoria, no a ojo.</li>
+   <li>En cada prueba ves dónde estás frente al mínimo: lejos, a medio camino, cerca o por encima del mínimo.</li>
   </ul>
  </section>
  <section aria-labelledby="m5">
-  <h2 id="m5">5. Sin quitarte tiempo de estudio</h2>
+  <h2 id="m5">5. Sin quitarte horas de estudio</h2>
   <ul>
-   <li><strong>Tu tiempo manda.</strong> El plan se hace con los días y los minutos que tú dices tener, y ninguna sesión se pasa de ellos. <em>Decisión de producto,</em> no de un estudio.</li>
-   <li><strong>Lo mínimo que te hace avanzar.</strong> Empezamos por lo justo y solo subimos si una evaluación no mejora. El punto de partida tiene estudios; la forma de subir es <em>criterio de Trenzia</em>.</li>
-   <li><strong>Si no cabe todo,</strong> se recorta primero lo secundario y el plan te lo dice: «Con tu tiempo actual caben 2 pruebas con prioridad. Con un día más entraría la tercera».</li>
+   <li>Tú dices qué días y cuántos minutos tienes. El plan se ajusta a los minutos que indicas.</li>
+   <li>Se empieza por lo justo y solo se sube cuando hace falta.</li>
+   <li>Si no cabe todo, el plan te lo dice claro: «Con tu tiempo caben 2 pruebas con prioridad. Con un día más entraría la tercera».</li>
   </ul>
  </section>
  <section aria-labelledby="m6">
-  <h2 id="m6">6. Llegar con todo apto, sin promesas</h2>
+  <h2 id="m6">6. Siempre sabes cómo vas</h2>
   <ul>
-   <li>Si das tu fecha de examen, Trenzia te dice con honestidad si una prueba va holgada, justa o muy difícil de tiempo. Nunca la saca del plan ni te dice que no vas a llegar. <em>Criterio de Trenzia.</em></li>
-   <li>Nadie puede prometer el apto, y Trenzia tampoco. Lo que sí te da es un plan coherente con tus marcas, tu fecha y tu tiempo, que se corrige cada 4 semanas con tus resultados.</li>
+   <li>Con tu fecha, Trenzia te dice si cada prueba va holgada, justa o apretada según tus marcas. Ninguna sale del plan.</li>
+   <li>Cada cuatro semanas te mides y el plan se corrige con tus resultados.</li>
   </ul>
  </section>
- <section aria-labelledby="m7">
-  <h2 id="m7">Lo que Trenzia no hace y lo que todavía no sabemos</h2>
-  <ul>
-   <li>No sustituye a un preparador: no ve tu técnica.</li>
-   <li>No diagnostica lesiones ni da consejos de peso o nutrición.</li>
-   <li>Casi todos los estudios son con deportistas y reclutas, no con opositores. Cuánto mejora cada prueba en cada bloque son estimaciones nuestras y las revisaremos con los datos de la app.</li>
-   <li>Este método todavía no lo ha revisado un preparador.</li>
-   <li>Cada tribunal tiene sus reglas (agarres, salidas, recorridos, orden, intentos). Confírmalas siempre en las bases de tu convocatoria.</li>
-  </ul>
- </section>
- <section aria-labelledby="descarga-titulo">
-  <h2 id="descarga-titulo">Descarga Trenzia</h2>
+ <div class="cierre" role="region" aria-labelledby="descarga-titulo">
+  <h2 id="descarga-titulo">Tu plan, hecho para tu convocatoria.</h2>
   <p class="tiendas" id="descarga">
     <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="metodo"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
     <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="metodo"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
-   </p>
- </section>
+  </p>
+  <p class="nota">Las reglas de cada prueba (agarres, salidas, intentos) son las de tus bases: confírmalas siempre en la convocatoria oficial. Trenzia no sustituye el consejo médico: si tienes una lesión o dudas de salud, consúltalo antes.</p>
+ </div>
 </main>
 
 <footer class="ancho">
- <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/como-planifica-trenzia.html">Cómo planifica Trenzia</a></p>
+ <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/como-planifica-trenzia.html">Así se hace tu plan</a></p>
  <p>
   <a href="privacidad.html">Política de privacidad</a>
   <a href="terminos.html">Términos de uso</a>
