@@ -1,7 +1,7 @@
 {
   "oposiciones/": {
-    "hash": "ef3529f11f7380df",
-    "fecha": "2026-12-12"
+    "hash": "d0ccaca8e843b0b4",
+    "fecha": "2026-12-13"
   },
   "oposiciones/bomberos-auton-cantabria.html": {
     "hash": "43d082e330abcdbe",
@@ -27,6 +27,10 @@
     "hash": "33b81c93e3d295cb",
     "fecha": "2026-12-12"
   },
+  "oposiciones/bomberos-ceis-rioja.html": {
+    "hash": "31924a328c451b78",
+    "fecha": "2026-12-13"
+  },
   "oposiciones/bomberos-mun-madrid.html": {
     "hash": "0743295cba10c8ce",
     "fecha": "2026-12-12"
@@ -50,6 +54,10 @@
   "oposiciones/bomberos-mun-la-oliva.html": {
     "hash": "c03aa4863369feba",
     "fecha": "2026-12-12"
+  },
+  "oposiciones/bomberos-mun-motril.html": {
+    "hash": "98dd58b55da8863b",
+    "fecha": "2026-12-13"
   },
   "oposiciones/bomberos-mun-sevilla.html": {
     "hash": "edb20a326b7a6727",
@@ -135,6 +143,10 @@
     "hash": "a3041048f62557f5",
     "fecha": "2026-12-12"
   },
+  "oposiciones/pl-santona.html": {
+    "hash": "94dd8d4812b1c498",
+    "fecha": "2026-12-13"
+  },
   "oposiciones/pl-torello.html": {
     "hash": "2b0f165a0ee2032a",
     "fecha": "2026-12-12"
@@ -160,8 +172,8 @@
     "fecha": "2026-12-12"
   },
   "oposiciones/policia-local-comunitat-valenciana.html": {
-    "hash": "8ce0b374922bf7b0",
-    "fecha": "2026-12-12"
+    "hash": "74d801b40f558f99",
+    "fecha": "2026-12-13"
   },
   "oposiciones/policia-local-extremadura.html": {
     "hash": "65b63cbae1dd80ed",

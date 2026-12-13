@@ -13,12 +13,14 @@ Las marcas y tablas de cada convocatoria se transcriben de las bases oficiales (
 - [Bomberos de la Comunidad de Madrid](https://trenzia.es/oposiciones/bomberos-auton-madrid.html): 6 pruebas, BOCM n.º 82, de 8 de abril de 2026
 - [Bomberos del CEIS Región de Murcia](https://trenzia.es/oposiciones/bomberos-auton-murcia.html): 6 pruebas, BORM n.º 268, de 19 de noviembre de 2026
 - [Bomberos de Navarra](https://trenzia.es/oposiciones/bomberos-auton-navarra.html): 8 pruebas, BON n.º 59, de 24 de marzo de 2026
+- [Bomberos del CEIS-Rioja](https://trenzia.es/oposiciones/bomberos-ceis-rioja.html): 6 pruebas, BOR n.º 233, de 2 de diciembre de 2026
 - [Bomberos del Ayto. de Madrid](https://trenzia.es/oposiciones/bomberos-mun-madrid.html): 12 pruebas, BOAM n.º 9.982, de 10 de octubre de 2025
 - [Bomberos del Ayto. de Madrid (Conductor/a)](https://trenzia.es/oposiciones/bomberos-mun-madrid-conductor.html): 7 pruebas, BOAM n.º 9.919, de 11 de julio de 2025
 - [Bomberos del Ayto. de Alicante](https://trenzia.es/oposiciones/bomberos-mun-alicante.html): 6 pruebas, BOP de Alicante n.º 167, de 3 de septiembre de 2025
 - [Bomberos del Ayto. de Bilbao](https://trenzia.es/oposiciones/bomberos-mun-bilbao.html): 6 pruebas, BOB n.º 19, de 28 de enero de 2022 (marcas de referencia de la convocatoria de 2022)
 - [Bomberos del Ayto. de Córdoba](https://trenzia.es/oposiciones/bomberos-mun-cordoba.html): 4 pruebas, BOP de Córdoba n.º 152, de 7 de agosto de 2026
 - [Bomberos del Ayto. de La Oliva](https://trenzia.es/oposiciones/bomberos-mun-la-oliva.html): 7 pruebas, BOP de Las Palmas n.º 138, de 18 de noviembre de 2026
+- [Bomberos del Ayto. de Motril](https://trenzia.es/oposiciones/bomberos-mun-motril.html): 4 pruebas, BOP de Granada n.º 206, de 23 de octubre de 2026
 - [Bomberos del Ayto. de Sevilla](https://trenzia.es/oposiciones/bomberos-mun-sevilla.html): 7 pruebas, BOP de Sevilla n.º 257, de 7 de noviembre de 2023
 - [Bomberos del Ayto. de Toledo](https://trenzia.es/oposiciones/bomberos-mun-toledo.html): 5 pruebas, BOP de Toledo n.º 225, de 24 de noviembre de 2025
 - [Bomberos del Ayto. de Torrelavega](https://trenzia.es/oposiciones/bomberos-mun-torrelavega.html): 8 pruebas, BOC (Cantabria) n.º 144, de 29 de julio de 2026
@@ -40,6 +42,7 @@ Las marcas y tablas de cada convocatoria se transcriben de las bases oficiales (
 - [Policía Local de Murcia](https://trenzia.es/oposiciones/policia-local-murcia.html): 3 pruebas por persona, BORM n.º 82, de 11 de abril de 2026
 - [Policía Local de Roses](https://trenzia.es/oposiciones/pl-roses.html): 5 pruebas, BOP de Girona n.º 224, de 20 de noviembre de 2026
 - [Policía Local de Sant Esteve Sesrovires](https://trenzia.es/oposiciones/pl-sant-esteve-sesrovires.html): 4 pruebas, BOP de Barcelona, de 20 de noviembre de 2026
+- [Policía Local de Santoña](https://trenzia.es/oposiciones/pl-santona.html): 6 pruebas, BOC núm. 234 · 2026-12-04 · https://boc.cantabria.es (CVE-2026-9560); extracto en el BOE núm. 306 de 10/12/2026 (BOE-A-2026-25956)
 - [Policía Local de Torelló](https://trenzia.es/oposiciones/pl-torello.html): 3 pruebas, BOP de Barcelona, de 17 de noviembre de 2026
 - [Policía Local de Zaragoza](https://trenzia.es/oposiciones/policia-local-zaragoza.html): 6 pruebas, BOPZ n.º 170, de 27 de julio de 2026
 - [Policía Canaria](https://trenzia.es/oposiciones/policia-canaria.html): 4 pruebas por persona, BOC (Canarias) n.º 25, de 6 de febrero de 2026
