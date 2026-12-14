@@ -27,7 +27,7 @@ a{color:var(--txt)}
 .cab nav a.enlace:hover{text-decoration:underline}
 .cab nav .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:4px;background:#FF5A1F;color:#0B0C0E;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;border-radius:12px;padding:10px 12px;white-space:nowrap}
 .cab .largo{display:none}
-@media (min-width:480px){.cab .largo{display:inline}}
+@media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
 .cab a:focus-visible{outline:2px solid #FAFAFA;outline-offset:3px;border-radius:4px}
 .volver{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:0 0 12px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}
