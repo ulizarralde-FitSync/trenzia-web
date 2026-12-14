@@ -17,7 +17,7 @@ a{color:var(--txt)}
 /* Cabecera común (encargo de textos y navegación, 12/12/2026): la de la portada, en todas las páginas.
    Logo a la portada, «Inicio», «Oposiciones» y «Descarga». En móvil se ve entera, sin desplegar nada. */
 .cab,.cab *{box-sizing:border-box}
-.cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 0 16px;margin:0 0 8px;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;margin:0 0 16px;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 .cab .logo{display:inline-flex;align-items:center;min-height:44px;flex:none}
 .cab .logo img,.cab .logo svg{display:block;height:32px;width:auto}
 .cab .logo .completo{display:none}
@@ -27,8 +27,15 @@ a{color:var(--txt)}
 .cab nav a.enlace:hover{text-decoration:underline}
 .cab nav .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:4px;background:#FF5A1F;color:#0B0C0E;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;border-radius:12px;padding:10px 12px;white-space:nowrap}
 .cab .largo{display:none}
-@media (min-width:480px){.cab .largo{display:inline}}
+@media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
 .cab a:focus-visible{outline:2px solid #FAFAFA;outline-offset:3px;border-radius:4px}
+/* Cabecera fija (Urko, 14/12): siempre a la vista, también en el móvil. El fondo sale a todo el ancho. */
+.cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
+html{scroll-padding-top:84px}
+/* Enlaces del pie de 44 px de alto, para el dedo (prueba de uso, 14/12) */
+footer a{display:inline-flex;align-items:center;min-height:44px}
+/* Por debajo de 640 px la cabecera va en una línea (prueba de uso, 14/12): sin «Inicio» (lo hace el logo) y sin «Preparadores», que está en el pie de todas las páginas. */
+@media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
 .volver{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:0 0 12px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}
 h1 em{font-style:normal;color:var(--o)}
@@ -52,6 +59,7 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(-
 ::placeholder{color:var(--titanio);opacity:1}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
 .chip{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;color:var(--k);background:var(--hueso);font-family:inherit;cursor:pointer}
+.chips button.chip{min-height:44px;padding:10px 16px}
 .chip[aria-pressed=true]{border-color:var(--o);color:var(--k);background:var(--o);font-weight:700}
 .grupo{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:28px 0 8px}
 .subgrupo{font-size:14px;font-weight:400;color:var(--soft);margin:16px 0 8px}
@@ -140,6 +148,13 @@ tr.aqui td{background:var(--o);color:var(--k);font-weight:700}
 .btn{display:inline-block;background:var(--o);color:var(--k);font-weight:700;font-size:19px;border-radius:999px;padding:13px 24px;text-decoration:none}
 /* Botón secundario de arriba en las fichas largas (web-62): borde y texto #FAFAFA, como el de la portada */
 .arriba{margin:16px 0 8px}
+/* Embudo (14/12): los botones de las tiendas, arriba en la ficha y el índice y al final */
+.descarga-bloque{margin:16px 0 8px;padding:14px 16px;border:1px solid var(--borde,#2A2E35);border-radius:12px}
+.descarga-bloque p{margin:0 0 10px;font-weight:600}
+.tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0}
+.tiendas a{display:inline-block;line-height:0;border-radius:6px}
+.tiendas img{display:block;height:auto}
+.descarga-texto{margin:0 0 10px;font-weight:600}
 .btn2{display:inline-block;border:2px solid var(--txt);color:var(--txt);font-weight:700;font-size:17px;border-radius:999px;padding:10px 22px;text-decoration:none}
 .fuente{font-size:14px;color:var(--muted);margin-top:24px}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:14px;color:var(--muted)}
@@ -173,7 +188,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-si
 .nota-edad{font-size:14px;color:var(--muted);margin:8px 0 0}
 .lineal{font-size:14px;color:var(--muted);margin:4px 0 0}
 footer a{color:var(--txt)}
-/* Enlaces del pie separados: en móvil se parten en varias líneas y tienen que poder tocarse (24 px). */
-.pie-enlaces{display:flex;flex-wrap:wrap;gap:6px 18px}
-.pie-enlaces a{display:inline-block;min-height:24px;line-height:24px}
+/* Enlaces del pie separados y de 44 px de alto: en móvil se parten en varias líneas y tienen que poder tocarse (prueba de uso, 14/12). */
+.pie-enlaces{display:flex;flex-wrap:wrap;gap:0 18px}
+.pie-enlaces a{display:inline-flex;align-items:center;min-height:44px}
 footer p:not(.pie-enlaces) a+a{margin-left:14px}

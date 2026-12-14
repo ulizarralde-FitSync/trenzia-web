@@ -146,7 +146,6 @@
  @font-face{font-family:Inter;src:url(/fuentes/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
  :root{color-scheme:dark;--bg:#0B0C0E;--s1:#14161A;--s2:#1C1F24;--borde:#2A2E35;--txt:#FAFAFA;--muted:#B8BDC7;--sutil:#A3A8B2;--o:#FF5A1F;--hueso:#EDE9E1;--sep:#D6D1C7;--titanio:#5B6068;--r-s:6px;--r:12px;--r-m:16px;--r-l:20px}
  *{box-sizing:border-box}
- html{scroll-padding-top:16px}
  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
  body{margin:0;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;background:var(--bg);color:var(--txt);font-variant-numeric:tabular-nums}
  h1,h2,h3{font-weight:700;margin:0}
@@ -162,10 +161,15 @@
  .cab .logo .completo{display:none}
  @media (min-width:480px){.cab .logo .simbolo{display:none}.cab .logo .completo{display:block}}
  .cab nav{display:flex;align-items:center;gap:2px}
+ /* Cabecera fija (Urko, 14/12): siempre a la vista, también en el móvil. El fondo sale a todo el ancho. */
+ .cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
+ html{scroll-padding-top:84px}
+ /* Por debajo de 640 px la cabecera va en una línea (prueba de uso, 14/12): sin «Inicio» (lo hace el logo) y sin «Preparadores», que está en el pie de todas las páginas. */
+ @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
  .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}
  .cab nav .boton{margin-left:4px;padding:10px 12px}
  .cab .largo{display:none}
- @media (min-width:480px){.cab .largo{display:inline}}
+ @media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
  .cab nav a.enlace:hover{text-decoration:underline}
 
  /* Botón principal: naranja con texto tinta (la única acción naranja de cada bloque) */
@@ -202,7 +206,6 @@
  @media (min-width:520px){h1{font-size:40px;line-height:44px;letter-spacing:-.03em}}
  h1 em{font-style:normal;color:var(--o)}
  .entradilla{font-size:18px;color:var(--muted);margin:0 0 28px;max-width:600px}
- #descarga{scroll-margin-top:16px}
  .tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0}
  .tiendas a{display:inline-block;line-height:0;border-radius:var(--r-s)}
  .tiendas img{display:block;height:auto}
@@ -239,6 +242,7 @@
  /* 7. Para qué oposiciones */
  .cuerpos{font-size:19px;line-height:1.5;margin:0 0 20px;max-width:720px}
  .enlace-flecha{font-weight:700;font-size:17px;display:inline-flex;align-items:center;min-height:44px}
+ .preparadores-linea{margin:40px 0 0}
 
  /* 9. Preguntas frecuentes: superficies oscuras con borde */
  .faq{max-width:720px}
@@ -249,18 +253,13 @@
  .faq details a{color:var(--txt);text-decoration:underline}
 
  /* Cierre: el bloque destacado, naranja con las tres líneas de fondo muy tenues */
- .cierre{position:relative;overflow:hidden;background:var(--o);color:var(--bg);border-radius:var(--r-l);padding:28px 20px;margin:56px 0 0}
- .cierre::before{content:"";position:absolute;right:-40px;top:-20px;width:220px;height:200px;background:repeating-linear-gradient(90deg,rgba(11,12,14,.06) 0 22px,transparent 22px 40px);transform:skewX(-20deg);pointer-events:none}
- .cierre>*{position:relative}
- .cierre p{font-size:18px;margin:0 0 16px;max-width:560px}
- .cierre p a{color:var(--bg);font-weight:700;text-decoration:underline}
- .cierre .boton{background:var(--bg);color:var(--txt)}
- .cierre a:focus-visible{outline:2px solid var(--bg);outline-offset:3px}
+ /* La llamada a la calculadora va dentro de 05 como enlace normal: la única llamada en naranja es la descarga (prueba de uso, 14/12) */
+ .calcula{font-size:17px;line-height:1.5;margin:0 0 8px;max-width:720px}
 
  /* 10. Pie, igual que antes */
  footer.ancho{border-top:1px solid var(--borde);margin-top:56px;padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--sutil)}
  footer p{margin:0 0 8px}
- footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:6px 0}
+ footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:12px 0}
 </style>
 </head>
 <body>
@@ -272,7 +271,8 @@
  <nav aria-label="Principal">
   <a class="enlace" href="/" aria-current="page">Inicio</a>
   <a class="enlace" href="/oposiciones/" data-origen="portada_cabecera">Oposiciones</a>
-  <a class="boton" href="#descarga">Descarga<span class="largo"> Trenzia</span></a>
+  <a class="enlace" href="/preparadores.html">Preparadores</a>
+  <a class="boton" href="#descarga">Descarga</a>
  </nav>
 </header>
 
@@ -281,10 +281,6 @@
   <div>
    <h1>Tus pruebas físicas en un plan que <em>se ajusta cada día a cómo llegas.</em></h1>
    <p class="entradilla">Carrera, natación y fuerza repartidas en tu semana, con el baremo de tu convocatoria y el tiempo que tienes.</p>
-   <p class="tiendas" id="descarga">
-    <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_arriba"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
-    <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_arriba"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
-   </p>
   </div>
   <img class="captura" src="img/app-hoy-r-390.webp" srcset="img/app-hoy-r-390.webp 390w, img/app-hoy-r-780.webp 780w" sizes="(min-width:880px) 300px, 280px" width="390" height="402" decoding="async" fetchpriority="high" alt="Pantalla Hoy de la app: la sesión del viernes 11, course navette de 61 minutos con rodaje base y técnica de pivote, y el botón Empezar sesión.">
  </div>
@@ -346,6 +342,7 @@
   <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>05</p>
   <h2 id="oposiciones-titulo">Para qué oposiciones</h2>
   <p class="cuerpos">Bomberos, Policía Nacional, Guardia Civil, Ertzaintza, Mossos, policías locales, Fuerzas Armadas y más.</p>
+  <p class="calcula"><a href="/oposiciones/" data-origen="portada_abajo">Mira las marcas de tu oposición y calcula tu nota</a> en un minuto.</p>
   <a class="enlace-flecha" href="/oposiciones/" data-origen="portada_oposiciones">Mira las pruebas de tu oposición&nbsp;›</a>
  </section>
 
@@ -377,10 +374,14 @@
   <p><a class="boton" href="#descarga">Descarga Trenzia</a></p>
  </section>
 
- <div class="cierre">
-  <p><a href="/oposiciones/" data-origen="portada_abajo">Mira las marcas de tu oposición y calcula tu nota</a> en un minuto.</p>
-  <a class="boton grande" href="#descarga">Descarga Trenzia</a>
- </div>
+ <section class="descarga" id="descarga" aria-labelledby="descarga-titulo">
+  <h2 id="descarga-titulo">Empieza hoy, gratis</h2>
+  <p class="entradilla">Elige tu oposición, mide dónde estás y ten tu plan en 2 minutos.</p>
+  <p class="tiendas">
+   <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_descarga"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
+   <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_descarga"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
+  </p>
+ </section>
 
  <section class="faq" aria-labelledby="faq-titulo">
   <p class="rotulo" aria-hidden="true"><span class="lineas"><i></i><i></i><i></i></span>07</p>
@@ -395,10 +396,11 @@
   <details data-faq="probar"><summary>¿Cómo la consigo?</summary><p>Está en <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_faq">App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_faq">Google Play</a>. Descárgala, elige tu oposición y la app te prepara el plan para tus pruebas físicas.</p></details>
  </section>
 
+ <p class="preparadores-linea"><a class="enlace-flecha" href="/preparadores.html">¿Eres preparador? Conoce el panel de Trenzia&nbsp;→</a></p>
 </main>
 
 <footer class="ancho">
- <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/como-planifica-trenzia.html">Así se hace tu plan</a></p>
+ <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/preparadores.html">Preparadores</a> <a href="/como-planifica-trenzia.html">Así se hace tu plan</a></p>
  <p>
   <a href="privacidad.html">Política de privacidad</a>
   <a href="terminos.html">Términos de uso</a>
@@ -411,6 +413,7 @@
  <p>Trenzia es independiente y no está vinculada a ningún cuerpo ni organismo convocante.</p>
 </footer>
 <script src="/oposiciones/ref.js"></script>
+<script src="/oposiciones/tienda.js"></script>
 <script src="/analitica.js" defer></script>
 </body>
 </html>
