@@ -70,11 +70,11 @@
     var u;
     try { u = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
     // A una tienda (web-66): tienda app_store o google_play, y origen portada_arriba,
-    // portada_faq, probar u otro. Solo códigos.
+    // portada_faq, metodo (página «Cómo planifica Trenzia»), probar u otro. Solo códigos.
     var tienda = u.hostname === "apps.apple.com" ? "app_store" : u.hostname === "play.google.com" ? "google_play" : null;
     if (tienda) {
       var origen = a.dataset.origen;
-      if (!/^(portada_arriba|portada_faq|probar)$/.test(origen || "")) origen = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
+      if (!/^(portada_arriba|portada_faq|metodo|probar)$/.test(origen || "")) origen = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
       cola.push(["clic_tienda", { tienda: tienda, origen: origen }]);
       return;
     }

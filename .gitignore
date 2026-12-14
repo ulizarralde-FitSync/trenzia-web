@@ -1,0 +1,23 @@
+# T-168 (auditoría de seguridad, 09/12/2026). Pages publica todo lo que hay en el repo:
+# que nada local ni secreto entre por un «git add -A» desde otra copia.
+
+# Configuración local de Claude Code (permisos, sesiones)
+.claude/
+
+# Claves y variables de entorno
+.env
+.env.*
+*.pem
+*.p8
+*.p12
+*.key
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Herramientas
+node_modules/

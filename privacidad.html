@@ -21,16 +21,27 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
  a:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
  .tabla{overflow-x:auto;margin:18px 0;border-radius:10px} .tabla:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
  table{border-collapse:collapse;width:100%;margin:0;font-size:14px;background:var(--hueso);color:var(--k)}
- th,td{border:1px solid var(--sep);padding:8px 10px;text-align:left;vertical-align:top} th{background:var(--sep)}
+ th,td{border:1px solid var(--sep);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere} th{background:var(--sep)}
+ @media (max-width:480px){th,td{padding:8px 6px}}
  blockquote{border-left:4px solid var(--o);margin:18px 0;padding:6px 16px;background:var(--hueso);color:var(--k)}
  hr{border:0;border-top:1px solid var(--line);margin:32px 0}
  .box{border-radius:10px;padding:18px 20px;background:var(--hueso);color:var(--k);margin:20px 0}
  table a,blockquote a,.box a{color:var(--k);text-decoration:underline}
  table a:focus-visible,blockquote a:focus-visible,.box a:focus-visible{outline-color:var(--k)}
  table code,blockquote code,.box code{background:var(--sep)}
-</style></head><body><main>
+</style><link rel="stylesheet" href="/cabecera.css">
+</head><body>
+<header class="cab">
+<a class="logo" href="/" aria-label="Trenzia, portada"><img class="simbolo" src="/logo.svg" alt="" width="37" height="32"><img class="completo" src="/lockup.svg" alt="" width="161" height="32"></a>
+<nav aria-label="Principal">
+<a class="enlace" href="/">Inicio</a>
+<a class="enlace" href="/oposiciones/">Oposiciones</a>
+<a class="boton" href="/#descarga">Descarga<span class="largo"> Trenzia</span></a>
+</nav>
+</header>
+<main>
 <h1>Política de Privacidad de Trenzia</h1>
-<p><strong>Última actualización: [FECHA DE PUBLICACIÓN] · Versión 1.15</strong></p>
+<p><strong>Última actualización: [FECHA DE PUBLICACIÓN] · Versión 1.16</strong></p>
 <h2 id="responsable-del-tratamiento">1. Responsable del tratamiento</h2>
 <div class="tabla" role="region" aria-label="1. Responsable del tratamiento" tabindex="0">
 <table>
@@ -86,6 +97,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <p>A todas las personas usuarias de la aplicación Trenzia en iOS y Android, incluidas las que participan en las fases de prueba (TestFlight y pruebas cerradas de Google Play). Las condiciones de uso del servicio están en los <a href="https://trenzia.es/terminos.html">Términos de uso</a>.</p>
 <p>También se aplica a quienes se apuntaron en <a href="https://trenzia.es/probar.html">trenzia.es/probar.html</a> para probar la versión beta, hasta que terminó la prueba cerrada el 27 de noviembre de 2026, aunque no hayan creado una cuenta en la app. Lo que es propio de esa lista está en los apartados 3.8, 3.9, 4 (finalidades 11 y 12), 5 y 6.</p>
 <p>También se aplica a quien visita trenzia.es, para las estadísticas de la web que explica el apartado 3.5.</p>
+<p>También se aplica a los preparadores físicos que usan el panel de Trenzia para subir sus planes (apartados 3.11, 4 finalidad 15, 5 y 6) y a quienes se vinculan con un preparador desde la app (apartados 3.10, 4 finalidad 14, 5 y 6).</p>
 <hr />
 <h2 id="datos-que-tratamos">3. Datos que tratamos</h2>
 <p>Trenzia no recoge datos de forma oculta ni en segundo plano: todos los datos proceden de lo que el usuario introduce en la aplicación o de lo que la aplicación calcula a partir de esa información. La app <strong>no accede a la ubicación, a la cámara, al micrófono, a la agenda de contactos ni al calendario del dispositivo</strong>.</p>
@@ -320,6 +332,12 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Si tienes activadas las notificaciones, podemos recordarte los días en que todavía no has usado la app.</li>
 <li>Te enviamos a los 3, 7 y 14 días una encuesta breve y voluntaria, y guardamos tus respuestas. Puedes pedirnos que no te enviemos más encuestas, sin dejar la prueba, escribiendo a privacidad@trenzia.es.</li>
 </ul>
+<h3 id="si-te-vinculas-con-un-preparador">3.10 Si te vinculas con un preparador</h3>
+<p>Solo si te vinculas con un preparador y según lo que actives en «Mi preparador», tu preparador ve: tus marcas, sesiones y simulacros; si lo activas, tu registro diario (cansancio, sueño, molestias y dolor, con la zona del cuerpo); y si lo activas, un aviso cuando paras una sesión por dolor (que paraste por dolor, la sesión, la fecha y la zona de una lista). No ve tus conversaciones con el coach, tu correo ni tu suscripción.</p>
+<p>Si tu preparador te asigna un plan, es su plan y no el del sistema de Trenzia. Trenzia no revisa el contenido de los planes de los preparadores. Puedes volver al plan automático cuando quieras desde «Mi preparador». Tu historial de sesiones es tuyo y se conserva.</p>
+<p>Los avisos que recibe tu preparador por correo o notificación no incluyen tus datos: solo le dicen que tiene algo nuevo en su panel.</p>
+<h3 id="si-eres-preparador-y-subes-un-plan">3.11 Si eres preparador y subes un plan</h3>
+<p>Si usas «Mis planes» en el panel de preparadores, tratamos el archivo que subes (PDF o Excel), el plan que sale de leerlo y un registro de cada lectura (quién la pidió, cuándo, qué coste tuvo y si salió bien; sin el contenido del plan). Te pedimos que subas el plan sin nombres ni datos de salud de tus alumnos. Si el archivo los trae por error, no los usamos para nada más que para convertir el plan, no los guardamos en el plan convertido y los borramos con el archivo. Trenzia no usa tu plan para mejorar su método ni su catálogo, ni para entrenar modelos de IA, ni lo enseña a otros preparadores.</p>
 <hr />
 <h2 id="finalidades-y-bases-jurídicas">4. Finalidades y bases jurídicas</h2>
 <div class="tabla" role="region" aria-label="4. Finalidades y bases jurídicas" tabindex="0">
@@ -419,18 +437,30 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="even">
 <td>14</td>
+<td>Que el preparador que elijas siga tu entrenamiento</td>
+<td>Marcas, sesiones, simulacros y, si los activas, registro diario (cansancio, sueño, molestias y dolor, con la zona del cuerpo, que son datos de salud) y avisos de que paraste una sesión por dolor; nombre de pila o número de alumno (3.10)</td>
+<td>Tu consentimiento explícito (art. 6.1.a y, para los datos de salud, art. 9.2.a del RGPD), por cada tipo de dato. Puedes retirarlo cuando quieras desde «Mi preparador»; retirarlo no afecta a lo ya hecho antes</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>Leer el plan que sube un preparador y convertirlo al formato de la app, para que lo revise y lo asigne a sus alumnos</td>
+<td>El archivo, el plan convertido y el registro de lecturas (3.11)</td>
+<td>Ejecución del contrato con el preparador (art. 6.1.b del RGPD)</td>
+</tr>
+<tr class="even">
+<td>16</td>
 <td>Publicar tu testimonio con tu nombre de pila y tu oposición en trenzia.es y en los perfiles de Trenzia en redes sociales. No se usa en anuncios</td>
 <td>Comentario tras el examen (3.9), nombre de pila y oposición</td>
 <td>Consentimiento (art. 6.1.a), con una casilla aparte sin marcar. Si el texto incluye datos de salud, consentimiento explícito (art. 9.2.a) sobre el texto exacto antes de publicarlo. Puedes retirarlo en cualquier momento (apartado 8)</td>
 </tr>
 <tr class="odd">
-<td>15</td>
+<td>17</td>
 <td>Enviarte por correo novedades de Trenzia: funciones nuevas, cambios de precio u ofertas de nuestros planes de suscripción</td>
 <td>Correo electrónico y nombre de pila</td>
 <td>Interés legítimo (art. 6.1.f del RGPD): ya tienes una cuenta con nosotros y solo te escribimos sobre productos nuestros parecidos a los que usas, como permite el art. 21.2 de la LSSI. Puedes decir que no al crear tu cuenta, en Ajustes de la app, con el enlace de baja de cada correo o escribiendo a <a href="mailto:privacidad@trenzia.es">privacidad@trenzia.es</a>, y dejarás de recibirlas sin que afecte a tu cuenta. Los avisos de tu cuenta y de tu suscripción los seguirás recibiendo</td>
 </tr>
 <tr class="even">
-<td>16</td>
+<td>18</td>
 <td>Llamarte por tu nombre en la app, en los mensajes del entrenador, en los avisos y en los correos</td>
 <td>Nombre de pila (3.1)</td>
 <td>Consentimiento (art. 6.1.a): es opcional y lo retiras borrándolo en Perfil</td>
@@ -474,14 +504,14 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tbody>
 <tr class="odd">
 <td>Supabase Inc.</td>
-<td>Base de datos, autenticación, almacenamiento de archivos y funciones de servidor. Es donde reside tu información; la app solo guarda en tu móvil lo descrito en el apartado 7 para poder usarse sin conexión</td>
-<td>Todos los datos de los apartados 3.1–3.6</td>
+<td>Base de datos, autenticación, almacenamiento de archivos y funciones de servidor. Es donde reside tu información; la app solo guarda en tu móvil lo descrito en el apartado 7 para poder usarse sin conexión. Los archivos de plan que suben los preparadores se guardan en un almacén privado, sin acceso público</td>
+<td>Todos los datos de los apartados 3.1–3.6, 3.10 y 3.11</td>
 <td>Servidores en la Unión Europea (AWS, región eu-central-1, Fráncfort, Alemania). El soporte técnico del proveedor, con sede en EE. UU., puede acceder puntualmente</td>
 </tr>
 <tr class="even">
 <td>Anthropic Ireland, Limited (Dublín, Irlanda), con quien contratamos el servicio, y su matriz Anthropic, PBC</td>
-<td>Modelos de IA (Claude) que generan los planes de entrenamiento, las respuestas del entrenador, la revisión semanal y la extracción de baremos desde PDF</td>
-<td>Lo que escribes al entrenador y el contexto necesario para tu plan: perfil, oposición y fecha del examen, marcas, sesiones, plan, check-in, calendario, instalaciones, el estilo de comunicación que sale del cuestionario de personalidad si lo haces, y los PDF de baremos que subas. No se envía tu email, el nombre de tu perfil ni ningún identificador de tu cuenta. Tu nombre se añade a los mensajes del entrenador en tu móvil, después de que la IA los escriba. No recibe tus lesiones ni las respuestas de la pantalla «Salud y lesiones», solo las instrucciones de entrenamiento que salen de ellas</td>
+<td>Modelos de IA (Claude) que generan los planes de entrenamiento, las respuestas del entrenador, la revisión semanal, la extracción de baremos desde PDF y la lectura de los planes que suben los preparadores</td>
+<td>Lo que escribes al entrenador y el contexto necesario para tu plan: perfil, oposición y fecha del examen, marcas, sesiones, plan, check-in, calendario, instalaciones, el estilo de comunicación que sale del cuestionario de personalidad si lo haces, y los PDF de baremos que subas. No se envía tu email, el nombre de tu perfil ni ningún identificador de tu cuenta. Tu nombre se añade a los mensajes del entrenador en tu móvil, después de que la IA los escriba. No recibe tus lesiones ni las respuestas de la pantalla «Salud y lesiones», solo las instrucciones de entrenamiento que salen de ellas. Si eres preparador y subes un plan, recibe también el contenido de ese archivo</td>
 <td>Estados Unidos (infraestructura de Anthropic)</td>
 </tr>
 <tr class="odd">
@@ -548,6 +578,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </table>
 </div>
 <p>Lo publicado en la web y en redes es visible para cualquier persona, también fuera de la Unión Europea.</p>
+<p>Tu preparador. Cuando te vinculas con él, ve los datos del apartado 3.10. Una vez los ve, los usa por su cuenta como profesional para entrenarte y corregirte, y es responsable de ese uso. Trenzia no elige ni supervisa a los preparadores. Trenzia le exige por contrato que los use solo para eso, que no los descargue, los comparta ni se quede copias, y que guarde confidencialidad. No cobramos comisión por lo que él cobre por corregirte.</p>
 <h3 id="transferencias-internacionales">5.1 Transferencias internacionales</h3>
 <p>Los datos se almacenan en la Unión Europea. Sin embargo, algunas de las operaciones descritas implican transferir datos a Estados Unidos:</p>
 <ul>
@@ -671,8 +702,40 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Mientras dure la suscripción y 3 años más, como prueba de que se avisó</td>
 </tr>
 <tr class="even">
-<td>Novedades de Trenzia (finalidad 15)</td>
+<td>Novedades de Trenzia (finalidad 17)</td>
 <td>Hasta que te des de baja de las novedades o borres tu cuenta. Si te das de baja, guardamos solo tu correo en una lista de exclusión para no volver a escribirte</td>
+</tr>
+<tr class="odd">
+<td>Avisos de que paraste una sesión por dolor</td>
+<td>90 días desde cada aviso o 30 días después de retirar el permiso, lo que ocurra antes</td>
+</tr>
+<tr class="even">
+<td>Datos compartidos con el preparador (marcas, sesiones, registro diario)</td>
+<td>Se comparten mientras dure el vínculo. Al retirar el permiso, el preparador deja de verlos al momento</td>
+</tr>
+<tr class="odd">
+<td>Constancia del consentimiento para el preparador (versión, fecha, preparador, cada permiso y su retirada)</td>
+<td>Mientras dure la cuenta y 3 años más, como prueba de que lo diste</td>
+</tr>
+<tr class="even">
+<td>Archivo de plan que sube el preparador</td>
+<td>Se borra al confirmar el plan convertido. Si no se confirma, a los 30 días de subirlo</td>
+</tr>
+<tr class="odd">
+<td>Plan convertido sin confirmar (borrador)</td>
+<td>30 días</td>
+</tr>
+<tr class="even">
+<td>Plan convertido y confirmado</td>
+<td>Mientras el preparador lo mantenga y su cuenta esté activa; si lo borra o cierra la cuenta, máximo 30 días</td>
+</tr>
+<tr class="odd">
+<td>Registro de lecturas de planes (sin contenido)</td>
+<td>12 meses</td>
+</tr>
+<tr class="even">
+<td>Constancia de la confirmación del plan (preparador, fecha, versión)</td>
+<td>Mientras dure la cuenta del preparador y 3 años más</td>
 </tr>
 </tbody>
 </table>
@@ -750,6 +813,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </ul>
 <p>Responderemos en el plazo de un mes desde la recepción de la solicitud, prorrogable dos meses más en casos complejos, informándote de la prórroga.</p>
 <h3 id="reclamación-ante-la-autoridad-de-control">Reclamación ante la autoridad de control</h3>
+<p>Puedes retirar el permiso de tu preparador cuando quieras desde la pantalla «Mi preparador». Su acceso termina al momento.</p>
 <p>Si consideras que no hemos atendido correctamente tu solicitud, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD):</p>
 <ul>
 <li>C/ Jorge Juan, 6 — 28001 Madrid</li>
@@ -786,7 +850,8 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Versión 1.14 (24 de noviembre de 2026): se añade la pantalla voluntaria «Salud y lesiones», con su propio consentimiento, y el aviso general de salud (apartados 3.3, 4.1 y 6); se explica que el consentimiento del alta es necesario para generar el plan y que retirarlo supone eliminar la cuenta (4.1); se indica que contratamos el servicio de IA con Anthropic Ireland, Limited, que procesa los datos en Estados Unidos, y que no recibe tus lesiones (5 y 5.1); y se aclara que de la pantalla «Salud y lesiones» no se registra analítica (3.5). Te pediremos de nuevo el consentimiento del alta en la app.</li>
 <li>Corrección (24 de noviembre de 2026): en el apartado 5 se detalla qué contexto recibe el proveedor de IA y se indica que no recibe ningún identificador de tu cuenta. No es una versión nueva.</li>
 <li>Corrección (25 de noviembre de 2026): en el apartado 8 se actualizan las rutas de la app para descargar tus datos y eliminar tu cuenta, que en la versión 1.0.3 están en Perfil → Ajustes → Cuenta. No es una versión nueva.</li>
-<li>Versión 1.15 ([FECHA DE PUBLICACIÓN]): algunas funciones pasan a requerir una suscripción de pago, que se gestiona a través de Apple, Google y RevenueCat (apartados 3.6 y 5); la prueba cerrada terminó el 27 de noviembre de 2026 y la lista de probadores, incluida la lista de espera, ya no admite altas nuevas (apartados 2, 3.8, 4 y 6); se añade el comentario voluntario tras tu examen y, si das permiso, la publicación de tu testimonio con tu nombre de pila y tu oposición en la web y en redes, sin anuncios (apartados 3.9, 4, 5, 5.1, 6 y 8); se detallan los correos de aviso de renovación y de cambios en las funciones de pago, y se añade el envío de novedades de Trenzia con baja en cada correo (apartados 3.6, 4, 5 y 6); se añade el nombre de pila opcional, con su finalidad, su conservación y su exportación (apartados 3.1, 4, 5, 6 y 8).</li>
+<li>Versión 1.15 (14 de diciembre de 2026): se añade la vinculación voluntaria con un preparador: ve solo lo que actives, con un consentimiento aparte para cada tipo de dato, y se detallan los plazos de borrado (apartados 2, 3.10, 4, 5, 6 y 8); se añade «Mis planes» para preparadores: lectura con IA del plan que suben, con la finalidad 15 y sus plazos de borrado (apartados 2, 3.11, 4, 5 y 6).</li>
+<li>Versión 1.16 ([FECHA DE PUBLICACIÓN]): algunas funciones pasan a requerir una suscripción de pago, que se gestiona a través de Apple, Google y RevenueCat (apartados 3.6 y 5); la prueba cerrada terminó el 27 de noviembre de 2026 y la lista de probadores, incluida la lista de espera, ya no admite altas nuevas (apartados 2, 3.8, 4 y 6); se añade el comentario voluntario tras tu examen y, si das permiso, la publicación de tu testimonio con tu nombre de pila y tu oposición en la web y en redes, sin anuncios (apartados 3.9, 4, 5, 5.1, 6 y 8); se detallan los correos de aviso de renovación y de cambios en las funciones de pago, y se añade el envío de novedades de Trenzia con baja en cada correo (apartados 3.6, 4, 5 y 6); se añade el nombre de pila opcional, con su finalidad, su conservación y su exportación (apartados 3.1, 4, 5, 6 y 8).</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contacto</h2>
