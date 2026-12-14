@@ -465,6 +465,12 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Nombre de pila (3.1)</td>
 <td>Consentimiento (art. 6.1.a): es opcional y lo retiras borrándolo en Perfil</td>
 </tr>
+<tr class="odd">
+<td>19</td>
+<td>Enviarte un correo de bienvenida y, si todavía no has empezado, un correo y un aviso en el móvil para ayudarte a hacer tu primera sesión. Solo se envía una vez</td>
+<td>Tu correo, tu nombre de pila (si lo has dado), tu convocatoria principal y si has guardado ya una sesión</td>
+<td>Interés legítimo (art. 6.1.f del RGPD y art. 21.2 de la LSSI): ya tienes una cuenta y solo te escribimos sobre el propio servicio. Puedes darte de baja con el enlace del correo o en Ajustes. El aviso en el móvil solo llega si has activado las notificaciones (art. 6.1.a)</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -534,7 +540,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="even">
 <td>Resend y el proveedor de correo SMTP que se configure</td>
-<td>Envío de los correos del servicio (alta, recuperación de contraseña, avisos técnicos y avisos de tu suscripción y de tu acceso a las funciones), de las novedades de Trenzia y de los correos de la lista de probadores</td>
+<td>Envío de los correos del servicio (alta, recuperación de contraseña, avisos técnicos y avisos de tu suscripción y de tu acceso a las funciones), de las novedades de Trenzia, de los correos para ayudarte a empezar y de los correos de la lista de probadores</td>
 <td>Dirección de correo y contenido del mensaje (que puede incluir tu nombre de pila)</td>
 <td>Estados Unidos y Unión Europea</td>
 </tr>
@@ -706,34 +712,38 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Hasta que te des de baja de las novedades o borres tu cuenta. Si te das de baja, guardamos solo tu correo en una lista de exclusión para no volver a escribirte</td>
 </tr>
 <tr class="odd">
+<td>Correos para ayudarte a empezar (finalidad 19)</td>
+<td>Hasta que te des de baja o borres tu cuenta. Si te das de baja, solo guardamos tu correo en la lista de exclusión (como en las novedades)</td>
+</tr>
+<tr class="even">
 <td>Avisos de que paraste una sesión por dolor</td>
 <td>90 días desde cada aviso o 30 días después de retirar el permiso, lo que ocurra antes</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Datos compartidos con el preparador (marcas, sesiones, registro diario)</td>
 <td>Se comparten mientras dure el vínculo. Al retirar el permiso, el preparador deja de verlos al momento</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Constancia del consentimiento para el preparador (versión, fecha, preparador, cada permiso y su retirada)</td>
 <td>Mientras dure la cuenta y 3 años más, como prueba de que lo diste</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Archivo de plan que sube el preparador</td>
 <td>Se borra al confirmar el plan convertido. Si no se confirma, a los 30 días de subirlo</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Plan convertido sin confirmar (borrador)</td>
 <td>30 días</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Plan convertido y confirmado</td>
 <td>Mientras el preparador lo mantenga y su cuenta esté activa; si lo borra o cierra la cuenta, máximo 30 días</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Registro de lecturas de planes (sin contenido)</td>
 <td>12 meses</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Constancia de la confirmación del plan (preparador, fecha, versión)</td>
 <td>Mientras dure la cuenta del preparador y 3 años más</td>
 </tr>
@@ -851,7 +861,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Corrección (24 de noviembre de 2026): en el apartado 5 se detalla qué contexto recibe el proveedor de IA y se indica que no recibe ningún identificador de tu cuenta. No es una versión nueva.</li>
 <li>Corrección (25 de noviembre de 2026): en el apartado 8 se actualizan las rutas de la app para descargar tus datos y eliminar tu cuenta, que en la versión 1.0.3 están en Perfil → Ajustes → Cuenta. No es una versión nueva.</li>
 <li>Versión 1.15 (14 de diciembre de 2026): se añade la vinculación voluntaria con un preparador: ve solo lo que actives, con un consentimiento aparte para cada tipo de dato, y se detallan los plazos de borrado (apartados 2, 3.10, 4, 5, 6 y 8); se añade «Mis planes» para preparadores: lectura con IA del plan que suben, con la finalidad 15 y sus plazos de borrado (apartados 2, 3.11, 4, 5 y 6).</li>
-<li>Versión 1.16 ([FECHA DE PUBLICACIÓN]): algunas funciones pasan a requerir una suscripción de pago, que se gestiona a través de Apple, Google y RevenueCat (apartados 3.6 y 5); la prueba cerrada terminó el 27 de noviembre de 2026 y la lista de probadores, incluida la lista de espera, ya no admite altas nuevas (apartados 2, 3.8, 4 y 6); se añade el comentario voluntario tras tu examen y, si das permiso, la publicación de tu testimonio con tu nombre de pila y tu oposición en la web y en redes, sin anuncios (apartados 3.9, 4, 5, 5.1, 6 y 8); se detallan los correos de aviso de renovación y de cambios en las funciones de pago, y se añade el envío de novedades de Trenzia con baja en cada correo (apartados 3.6, 4, 5 y 6); se añade el nombre de pila opcional, con su finalidad, su conservación y su exportación (apartados 3.1, 4, 5, 6 y 8).</li>
+<li>Versión 1.16 ([FECHA DE PUBLICACIÓN]): algunas funciones pasan a requerir una suscripción de pago, que se gestiona a través de Apple, Google y RevenueCat (apartados 3.6 y 5); la prueba cerrada terminó el 27 de noviembre de 2026 y la lista de probadores, incluida la lista de espera, ya no admite altas nuevas (apartados 2, 3.8, 4 y 6); se añade el comentario voluntario tras tu examen y, si das permiso, la publicación de tu testimonio con tu nombre de pila y tu oposición en la web y en redes, sin anuncios (apartados 3.9, 4, 5, 5.1, 6 y 8); se detallan los correos de aviso de renovación y de cambios en las funciones de pago, y se añade el envío de novedades de Trenzia con baja en cada correo (apartados 3.6, 4, 5 y 6); se añade el nombre de pila opcional, con su finalidad, su conservación y su exportación (apartados 3.1, 4, 5, 6 y 8); se añaden los correos para ayudarte a empezar (apartados 4, 5 y 6).</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contacto</h2>
