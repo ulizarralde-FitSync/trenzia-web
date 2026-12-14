@@ -71,7 +71,8 @@
     barra.setAttribute("aria-label", "Descargar la app");
     var a = document.createElement("a");
     a.textContent = "Descargar gratis";
-    a.setAttribute("href", ios ? APPLE : android ? GOOGLE : "/#descarga");
+    // Sin saber el sistema, a las insignias de la portada, con el ref de la visita (ref.js ya pasó).
+    a.setAttribute("href", ios ? APPLE : android ? GOOGLE : ref ? "/?ref=" + ref + "#descarga" : "/#descarga");
     a.setAttribute("data-campana", "web_fijo");
     a.setAttribute("data-origen", "web_fijo");
     if (ios || android) a.setAttribute("rel", "noopener");
