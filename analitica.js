@@ -18,14 +18,17 @@
  * tienda y origen; web-66). faq_abierta: al abrir una pregunta frecuente de la portada. Un clic antes de que cargue posthog-js (tras load, cuando
  * el navegador queda ocioso, 3 s como mucho) se queda en la cola y se pierde al cambiar de página.
  *
- * Lo cargan la portada, probar y /oposiciones/. Las páginas con token
+ * Lo cargan la portada, probar, /oposiciones/ y /descarga. Las páginas con token
  * (probar-confirmar, probar-gestionar, opinion), la 404 y los legales, no.
  */
 (function () {
   "use strict";
   var cola = (window.trz = window.trz || []);
-  if (location.hostname !== "trenzia.es") return;
-  if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true) return;
+  // La página /descarga espera a que salga su evento para ir a la tienda (embudo, 14/12): si no
+  // va a salir nada, que no espere.
+  function listo() { if (typeof window.trzListo === "function") window.trzListo(); }
+  if (location.hostname !== "trenzia.es") return listo();
+  if (navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true) return listo();
 
   // La clave del proyecto de PostHog es pública por diseño (la misma que la app).
   var CLAVE = "phc_yRTtga2LAWvUN36LqptvYWZK4M4sUm7QMctCectn5o5i";
@@ -69,13 +72,17 @@
     if (!a) return;
     var u;
     try { u = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
-    // A una tienda (web-66): tienda app_store o google_play, y origen portada_arriba,
-    // portada_faq, metodo (página «Cómo planifica Trenzia»), probar u otro. Solo códigos.
+    // A una tienda (web-66; embudo, 14/12): tienda app_store o google_play; origen, el ref de la
+    // visita o, sin él, web_portada, web_ficha, web_indice, web_fijo o descarga (lo mismo que va
+    // en la campaña de la tienda); oposicion, el código de la ficha o general; pagina, el tipo de
+    // página; y boton, el data-origen de siempre (portada_arriba, portada_faq, metodo…). Solo códigos.
     var tienda = u.hostname === "apps.apple.com" ? "app_store" : u.hostname === "play.google.com" ? "google_play" : null;
     if (tienda) {
-      var origen = a.dataset.origen;
-      if (!/^(portada_arriba|portada_faq|metodo|probar)$/.test(origen || "")) origen = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
-      cola.push(["clic_tienda", { tienda: tienda, origen: origen }]);
+      var t = window.trzTienda || {};
+      var boton = a.dataset.origen;
+      if (!/^(portada_arriba|portada_faq|metodo|probar|web_ficha|web_indice|web_fijo|descarga)$/.test(boton || "")) boton = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
+      var origen = ref || (a.dataset.campana === "web_fijo" ? "web_fijo" : t.pagina) || "otro";
+      cola.push(["clic_tienda", { tienda: tienda, origen: origen, oposicion: t.oposicion || "general", pagina: t.pagina || "otro", boton: boton }]);
       return;
     }
     if (u.origin !== location.origin) return;
@@ -132,10 +139,11 @@
           for (var i = 0; i < cola.length; i++) enviar(ph, cola[i]);
           cola.length = 0;
           cola.push = function (e) { enviar(ph, e); return 0; };
+          listo();
         },
       });
     };
-    s.onerror = function () { /* bloqueado o sin red: la web sigue igual */ };
+    s.onerror = function () { listo(); /* bloqueado o sin red: la web sigue igual */ };
     document.head.appendChild(s);
   }
   // Después de load y, si el navegador lo permite, cuando quede ocioso: no compite con la página.
@@ -143,6 +151,8 @@
     if (window.requestIdleCallback) window.requestIdleCallback(cargar, { timeout: 3000 });
     else setTimeout(cargar, 0);
   }
-  if (document.readyState === "complete") cuandoOcioso();
+  // La página /descarga, al momento: se va enseguida a la tienda.
+  if (typeof window.trzListo === "function") cargar();
+  else if (document.readyState === "complete") cuandoOcioso();
   else window.addEventListener("load", cuandoOcioso);
 })();

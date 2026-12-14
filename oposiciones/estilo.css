@@ -140,6 +140,13 @@ tr.aqui td{background:var(--o);color:var(--k);font-weight:700}
 .btn{display:inline-block;background:var(--o);color:var(--k);font-weight:700;font-size:19px;border-radius:999px;padding:13px 24px;text-decoration:none}
 /* Botón secundario de arriba en las fichas largas (web-62): borde y texto #FAFAFA, como el de la portada */
 .arriba{margin:16px 0 8px}
+/* Embudo (14/12): los botones de las tiendas, arriba en la ficha y el índice y al final */
+.descarga-bloque{margin:16px 0 8px;padding:14px 16px;border:1px solid var(--borde,#2A2E35);border-radius:12px}
+.descarga-bloque p{margin:0 0 10px;font-weight:600}
+.tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0}
+.tiendas a{display:inline-block;line-height:0;border-radius:6px}
+.tiendas img{display:block;height:auto}
+.descarga-texto{margin:0 0 10px;font-weight:600}
 .btn2{display:inline-block;border:2px solid var(--txt);color:var(--txt);font-weight:700;font-size:17px;border-radius:999px;padding:10px 22px;text-decoration:none}
 .fuente{font-size:14px;color:var(--muted);margin-top:24px}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:14px;color:var(--muted)}
