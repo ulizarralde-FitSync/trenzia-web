@@ -1,7 +1,7 @@
 /* Cabecera común (encargo de textos y navegación, 12/12/2026): la de la portada, en todas las páginas.
    Logo a la portada, «Inicio», «Oposiciones» y «Descarga». En móvil se ve entera, sin desplegar nada. */
 .cab,.cab *{box-sizing:border-box}
-.cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 0 16px;margin:0 0 8px;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;margin:0 0 16px;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 .cab .logo{display:inline-flex;align-items:center;min-height:44px;flex:none}
 .cab .logo img,.cab .logo svg{display:block;height:32px;width:auto}
 .cab .logo .completo{display:none}
@@ -13,3 +13,10 @@
 .cab .largo{display:none}
 @media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
 .cab a:focus-visible{outline:2px solid #FAFAFA;outline-offset:3px;border-radius:4px}
+/* Cabecera fija (Urko, 14/12): siempre a la vista, también en el móvil. El fondo sale a todo el ancho. */
+.cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
+html{scroll-padding-top:84px}
+/* Enlaces del pie de 44 px de alto, para el dedo (prueba de uso, 14/12) */
+footer a{display:inline-flex;align-items:center;min-height:44px}
+/* Por debajo de 640 px la cabecera va en una línea (prueba de uso, 14/12): sin «Inicio» (lo hace el logo) y sin «Preparadores», que está en el pie de todas las páginas. */
+@media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
