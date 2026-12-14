@@ -73,15 +73,15 @@
     var u;
     try { u = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
     // A una tienda (web-66; embudo, 14/12): tienda app_store o google_play; origen, el ref de la
-    // visita o, sin él, web_portada, web_ficha, web_indice, web_fijo o descarga (lo mismo que va
+    // visita o, sin él, web_portada, web_ficha, web_indice o descarga (lo mismo que va
     // en la campaña de la tienda); oposicion, el código de la ficha o general; pagina, el tipo de
-    // página; y boton, el data-origen de siempre (portada_arriba, portada_faq, metodo…). Solo códigos.
+    // página; y boton, el data-origen del botón (portada_descarga, portada_faq, metodo…). Solo códigos.
     var tienda = u.hostname === "apps.apple.com" ? "app_store" : u.hostname === "play.google.com" ? "google_play" : null;
     if (tienda) {
       var t = window.trzTienda || {};
       var boton = a.dataset.origen;
-      if (!/^(portada_arriba|portada_faq|metodo|probar|web_ficha|web_indice|web_fijo|descarga)$/.test(boton || "")) boton = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
-      var origen = ref || (a.dataset.campana === "web_fijo" ? "web_fijo" : t.pagina) || "otro";
+      if (!/^(portada_arriba|portada_descarga|portada_faq|metodo|probar|web_ficha|web_indice|descarga)$/.test(boton || "")) boton = /^\/probar(\.html)?$/.test(location.pathname) ? "probar" : "otro";
+      var origen = (ref || t.pagina || "otro").slice(0, 30);
       cola.push(["clic_tienda", { tienda: tienda, origen: origen, oposicion: t.oposicion || "general", pagina: t.pagina || "otro", boton: boton }]);
       return;
     }
