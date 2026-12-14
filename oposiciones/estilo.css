@@ -17,7 +17,7 @@ a{color:var(--txt)}
 /* Cabecera común (encargo de textos y navegación, 12/12/2026): la de la portada, en todas las páginas.
    Logo a la portada, «Inicio», «Oposiciones» y «Descarga». En móvil se ve entera, sin desplegar nada. */
 .cab,.cab *{box-sizing:border-box}
-.cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 0 16px;margin:0 0 8px;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;margin:0 0 16px;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 .cab .logo{display:inline-flex;align-items:center;min-height:44px;flex:none}
 .cab .logo img,.cab .logo svg{display:block;height:32px;width:auto}
 .cab .logo .completo{display:none}
@@ -29,8 +29,11 @@ a{color:var(--txt)}
 .cab .largo{display:none}
 @media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
 .cab a:focus-visible{outline:2px solid #FAFAFA;outline-offset:3px;border-radius:4px}
-/* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. */
-@media (max-width:639px){.cab nav{display:grid;grid-template-columns:repeat(3,auto);align-items:center;column-gap:2px}.cab nav a.enlace[href$="preparadores.html"]{grid-row:2;grid-column:1/-1;justify-self:end}}
+/* Cabecera fija (Urko, 14/12): siempre a la vista, también en el móvil. El fondo sale a todo el ancho. */
+.cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
+html{scroll-padding-top:84px}
+/* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. Con la cabecera fija, las anclas dejan sitio a las dos líneas. */
+@media (max-width:639px){.cab nav{display:grid;grid-template-columns:repeat(3,auto);align-items:center;column-gap:2px}.cab nav a.enlace[href$="preparadores.html"]{grid-row:2;grid-column:1/-1;justify-self:end}html{scroll-padding-top:136px}}
 .volver{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:0 0 12px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}
 h1 em{font-style:normal;color:var(--o)}
@@ -142,6 +145,13 @@ tr.aqui td{background:var(--o);color:var(--k);font-weight:700}
 .btn{display:inline-block;background:var(--o);color:var(--k);font-weight:700;font-size:19px;border-radius:999px;padding:13px 24px;text-decoration:none}
 /* Botón secundario de arriba en las fichas largas (web-62): borde y texto #FAFAFA, como el de la portada */
 .arriba{margin:16px 0 8px}
+/* Embudo (14/12): los botones de las tiendas, arriba en la ficha y el índice y al final */
+.descarga-bloque{margin:16px 0 8px;padding:14px 16px;border:1px solid var(--borde,#2A2E35);border-radius:12px}
+.descarga-bloque p{margin:0 0 10px;font-weight:600}
+.tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0}
+.tiendas a{display:inline-block;line-height:0;border-radius:6px}
+.tiendas img{display:block;height:auto}
+.descarga-texto{margin:0 0 10px;font-weight:600}
 .btn2{display:inline-block;border:2px solid var(--txt);color:var(--txt);font-weight:700;font-size:17px;border-radius:999px;padding:10px 22px;text-decoration:none}
 .fuente{font-size:14px;color:var(--muted);margin-top:24px}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:14px;color:var(--muted)}
