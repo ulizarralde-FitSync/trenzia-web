@@ -52,7 +52,7 @@
  @media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
  .cab nav a.enlace:hover{text-decoration:underline}
  /* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. */
- @media (max-width:639px){.cab nav{display:grid;grid-template-columns:repeat(3,auto);align-items:center;column-gap:2px}.cab nav a.enlace[href$="preparadores.html"]{grid-row:2;grid-column:1/-1;justify-self:end}html{scroll-padding-top:136px}}
+ @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
 
  /* Botón principal: naranja con texto tinta (la única acción naranja de cada bloque) */
  .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--o);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px;border-radius:var(--r);padding:10px 16px;white-space:nowrap}
@@ -134,7 +134,7 @@
  /* 10. Pie, igual que antes */
  footer.ancho{border-top:1px solid var(--borde);margin-top:56px;padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--sutil)}
  footer p{margin:0 0 8px}
- footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:6px 0}
+ footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:12px 0}
  /* Página del método: texto largo a 720 px */
  .articulo{max-width:720px}
  .articulo section{padding-top:40px}
@@ -218,7 +218,7 @@
  </div>
 </main>
 <footer class="ancho">
- <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/como-planifica-trenzia.html">Así se hace tu plan</a></p>
+ <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/preparadores.html">Preparadores</a> <a href="/como-planifica-trenzia.html">Así se hace tu plan</a></p>
  <p>
   <a href="privacidad.html">Política de privacidad</a>
   <a href="terminos.html">Términos de uso</a>

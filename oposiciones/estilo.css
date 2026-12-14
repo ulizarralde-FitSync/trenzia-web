@@ -32,8 +32,10 @@ a{color:var(--txt)}
 /* Cabecera fija (Urko, 14/12): siempre a la vista, también en el móvil. El fondo sale a todo el ancho. */
 .cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
 html{scroll-padding-top:84px}
-/* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. Con la cabecera fija, las anclas dejan sitio a las dos líneas. */
-@media (max-width:639px){.cab nav{display:grid;grid-template-columns:repeat(3,auto);align-items:center;column-gap:2px}.cab nav a.enlace[href$="preparadores.html"]{grid-row:2;grid-column:1/-1;justify-self:end}html{scroll-padding-top:136px}}
+/* Enlaces del pie de 44 px de alto, para el dedo (prueba de uso, 14/12) */
+footer a{display:inline-flex;align-items:center;min-height:44px}
+/* Por debajo de 640 px la cabecera va en una línea (prueba de uso, 14/12): sin «Inicio» (lo hace el logo) y sin «Preparadores», que está en el pie de todas las páginas. */
+@media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
 .volver{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:0 0 12px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}
 h1 em{font-style:normal;color:var(--o)}
@@ -57,6 +59,7 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(-
 ::placeholder{color:var(--titanio);opacity:1}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
 .chip{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;color:var(--k);background:var(--hueso);font-family:inherit;cursor:pointer}
+.chips button.chip{min-height:44px;padding:10px 16px}
 .chip[aria-pressed=true]{border-color:var(--o);color:var(--k);background:var(--o);font-weight:700}
 .grupo{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:28px 0 8px}
 .subgrupo{font-size:14px;font-weight:400;color:var(--soft);margin:16px 0 8px}
@@ -185,7 +188,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-si
 .nota-edad{font-size:14px;color:var(--muted);margin:8px 0 0}
 .lineal{font-size:14px;color:var(--muted);margin:4px 0 0}
 footer a{color:var(--txt)}
-/* Enlaces del pie separados: en móvil se parten en varias líneas y tienen que poder tocarse (24 px). */
-.pie-enlaces{display:flex;flex-wrap:wrap;gap:6px 18px}
-.pie-enlaces a{display:inline-block;min-height:24px;line-height:24px}
+/* Enlaces del pie separados y de 44 px de alto: en móvil se parten en varias líneas y tienen que poder tocarse (prueba de uso, 14/12). */
+.pie-enlaces{display:flex;flex-wrap:wrap;gap:0 18px}
+.pie-enlaces a{display:inline-flex;align-items:center;min-height:44px}
 footer p:not(.pie-enlaces) a+a{margin-left:14px}
