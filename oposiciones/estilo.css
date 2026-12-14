@@ -32,6 +32,8 @@ a{color:var(--txt)}
 /* Cabecera fija (Urko, 14/12): siempre a la vista, también en el móvil. El fondo sale a todo el ancho. */
 .cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
 html{scroll-padding-top:84px}
+/* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. Con la cabecera fija, las anclas dejan sitio a las dos líneas. */
+@media (max-width:639px){.cab nav{display:grid;grid-template-columns:repeat(3,auto);align-items:center;column-gap:2px}.cab nav a.enlace[href$="preparadores.html"]{grid-row:2;grid-column:1/-1;justify-self:end}html{scroll-padding-top:136px}}
 .volver{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:0 0 12px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}
 h1 em{font-style:normal;color:var(--o)}

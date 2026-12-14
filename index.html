@@ -156,6 +156,8 @@
  /* Cabecera fija (Urko, 14/12): siempre a la vista, también en el móvil. El fondo sale a todo el ancho. */
  .cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
  html{scroll-padding-top:84px}
+ /* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. Con la cabecera fija, las anclas dejan sitio a las dos líneas. */
+ @media (max-width:639px){.cab nav{display:grid;grid-template-columns:repeat(3,auto);align-items:center;column-gap:2px}.cab nav a.enlace[href$="preparadores.html"]{grid-row:2;grid-column:1/-1;justify-self:end}html{scroll-padding-top:136px}}
  .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}
  .cab nav .boton{margin-left:4px;padding:10px 12px}
  .cab .largo{display:none}
@@ -220,6 +222,7 @@
  /* 7. Para qué oposiciones */
  .cuerpos{font-size:19px;line-height:1.5;margin:0 0 20px;max-width:720px}
  .enlace-flecha{font-weight:700;font-size:17px;display:inline-flex;align-items:center;min-height:44px}
+ .preparadores-linea{margin:40px 0 0}
 
  /* 9. Preguntas frecuentes: superficies oscuras con borde */
  .faq{max-width:720px}
@@ -253,6 +256,7 @@
  <nav aria-label="Principal">
   <a class="enlace" href="/" aria-current="page">Inicio</a>
   <a class="enlace" href="/oposiciones/" data-origen="portada_cabecera">Oposiciones</a>
+  <a class="enlace" href="/preparadores.html">Preparadores</a>
   <a class="boton" href="#descarga">Descarga</a>
  </nav>
 </header>
@@ -351,6 +355,7 @@
   <details data-faq="probar"><summary>¿Cómo la consigo?</summary><p>Está en <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_faq">App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_faq">Google Play</a>. Descárgala, elige tu oposición y la app te prepara el plan para tus pruebas físicas.</p></details>
  </section>
 
+ <p class="preparadores-linea"><a class="enlace-flecha" href="/preparadores.html">¿Eres preparador? Conoce el panel de Trenzia&nbsp;→</a></p>
 </main>
 
 <footer class="ancho">
