@@ -7,6 +7,7 @@ Las marcas y tablas de cada convocatoria se transcriben de las bases oficiales (
 ## Pruebas físicas por oposición
 
 - [Índice de oposiciones](https://trenzia.es/oposiciones/): buscador y calculadora de nota
+- [Bomberos del Principado de Asturias (SEPA)](https://trenzia.es/oposiciones/bomberos-auton-asturias.html): 6 pruebas, BOPA n.º 238, de 11 de diciembre de 2026
 - [Bomberos del Gobierno de Cantabria](https://trenzia.es/oposiciones/bomberos-auton-cantabria.html): 6 pruebas, BOC (Cantabria) n.º 189, de 1 de octubre de 2026
 - [Bombers de la Generalitat](https://trenzia.es/oposiciones/bomberos-auton-cataluna.html): 3 pruebas, DOGC n.º 9751, de 15 de septiembre de 2026
 - [Bomberos de la Comunitat Valenciana](https://trenzia.es/oposiciones/bomberos-auton-comunitat-valenciana.html): 6 pruebas, DOGV n.º 8602, de 30 de julio de 2019
