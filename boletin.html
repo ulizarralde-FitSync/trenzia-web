@@ -92,8 +92,8 @@
   // BORRADOR (17/12/2026): sin publicar. El alta la recibe una función de Code servidor
   // que guarda el correo en una Audience de Resend (separada de los usuarios de la app)
   // con doble confirmación, registra el consentimiento y borra lo no confirmado a los 7 días.
-  // El nombre de la función y el contrato (accion, email, consentimiento, mayor_18,
-  // version_texto, origen, web, ms) son una propuesta: Code servidor los fija.
+  // Contrato de boletin-alta: PR #1906 de FitSync (Code servidor). Respuestas: {ok:true}
+  // o {ok:false, error: email | consentimiento | mayor_18 | version_texto | limite}.
   const API = "https://zbmtqhipmnsztplraeqk.supabase.co/functions/v1/boletin-alta";
   const VERSION_TEXTO = "boletin-2026-12-17";
   const abierto = Date.now();
@@ -130,7 +130,8 @@
         $("hecho").hidden = false;
         $("hecho").focus();
       } else {
-        $("err-general").textContent = (d.errores && d.errores.email) || d.message || "Algo ha fallado. Inténtalo de nuevo.";
+        const E = { email: "Escribe un correo válido.", consentimiento: "Marca la casilla para que podamos escribirte.", mayor_18: "Tienes que tener 18 años o más.", limite: "Hay demasiados intentos. Prueba de nuevo en un rato." };
+        $("err-general").textContent = E[d.error] || "Algo ha fallado. Inténtalo de nuevo.";
       }
     } catch {
       $("err-general").textContent = "No hemos podido conectar. Inténtalo de nuevo.";
