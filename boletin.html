@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0C0E">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<title>Boletín Trenzia: convocatorias con pruebas físicas en tu correo</title>
+<link rel="canonical" href="https://trenzia.es/boletin.html">
+<meta name="description" content="Cada convocatoria nueva, con las pruebas y las marcas mínimas que piden, en tu correo. Con baja de un clic.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trenzia">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Boletín Trenzia: convocatorias con pruebas físicas en tu correo">
+<meta property="og:description" content="Cada convocatoria nueva, con las pruebas y las marcas mínimas que piden, en tu correo. Con baja de un clic.">
+<meta property="og:url" content="https://trenzia.es/boletin.html">
+<meta property="og:image" content="https://trenzia.es/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de Trenzia">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="probar.css">
+<link rel="stylesheet" href="/cabecera.css">
+<style>
+.casilla{display:flex;gap:12px;align-items:flex-start;margin:0 0 14px;font-size:16px}
+.casilla input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:var(--o)}
+.legal-pequena{font-size:14px;color:var(--muted);margin:18px 0 0}
+.legal-pequena a{color:var(--txt)}
+</style>
+</head>
+<body>
+<main>
+ <header class="cab">
+ <a class="logo" href="/" aria-label="Trenzia, portada"><img class="simbolo" src="/logo.svg" alt="" width="37" height="32"><img class="completo" src="/lockup.svg" alt="" width="161" height="32"></a>
+ <nav aria-label="Principal">
+ <a class="enlace" href="/">Inicio</a>
+ <a class="enlace" href="/oposiciones/">Oposiciones</a>
+ <a class="enlace" href="/preparadores.html">Preparadores</a>
+ <a class="boton" href="/#descarga">Descarga</a>
+ </nav>
+ </header>
+
+ <h1>Boletín Trenzia</h1>
+ <p class="lead">Te avisamos cuando salga una convocatoria con pruebas físicas. Cada convocatoria nueva, con las pruebas y las marcas mínimas que piden, en tu correo.</p>
+
+ <form id="form-boletin" novalidate>
+  <div class="field">
+   <label for="email">Tu correo</label>
+   <input id="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+   <span class="err" id="err-email"></span>
+  </div>
+  <div class="casilla">
+   <input id="consentimiento" type="checkbox">
+   <label for="consentimiento">Quiero recibir por correo avisos de convocatorias nuevas y novedades de Trenzia. Puedo darme de baja cuando quiera.</label>
+  </div>
+  <span class="err" id="err-consentimiento"></span>
+  <div class="casilla">
+   <input id="mayor" type="checkbox">
+   <label for="mayor">Tengo 18 años o más.</label>
+  </div>
+  <span class="err" id="err-mayor"></span>
+  <div class="hp" aria-hidden="true"><input id="web" type="text" tabindex="-1" autocomplete="off"></div>
+  <button class="primary" type="submit" id="enviar">Avísame</button>
+  <span class="err" id="err-general"></span>
+  <p class="legal-pequena">Responsable: Urko Lizarralde Suárez (Trenzia), <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a>. Finalidad: enviarte avisos de convocatorias y novedades de Trenzia. Base: tu consentimiento. Usamos Resend para enviar los correos. Guardamos tu correo hasta que te des de baja. Puedes acceder, rectificar, suprimir y darte de baja en cualquier momento. Más información en la <a href="/privacidad.html#boletin-de-trenzia">política de privacidad</a> y el <a href="/aviso-legal.html">aviso legal</a>.</p>
+ </form>
+ <div id="hecho" class="msg ok" role="status" aria-live="polite" hidden>
+  <strong>Revisa tu correo.</strong> Te hemos mandado un enlace para confirmar. Hasta que lo pulses no te escribiremos nada más. Si no lo ves en unos minutos, mira en correo no deseado.
+ </div>
+
+ <footer>
+  <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/preparadores.html">Preparadores</a></p>
+  <p>
+   <a href="privacidad.html">Política de privacidad</a>
+   <a href="terminos.html">Términos de uso</a>
+   <a href="aviso-legal.html">Aviso legal</a>
+   <a href="accesibilidad.html">Accesibilidad</a>
+  </p>
+  <p>Síguenos: <a href="https://www.instagram.com/trenzia.app/" rel="noopener me">Instagram</a> <a href="https://www.tiktok.com/@trenziaapp" rel="noopener me">TikTok</a> <a href="https://www.linkedin.com/company/trenzia/" rel="noopener me">LinkedIn</a></p>
+  <p>Contacto: <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a></p>
+ </footer>
+</main>
+
+<script>
+(() => {
+  "use strict";
+  // BORRADOR (17/12/2026): sin publicar. El alta la recibe una función de Code servidor
+  // que guarda el correo en una Audience de Resend (separada de los usuarios de la app)
+  // con doble confirmación, registra el consentimiento y borra lo no confirmado a los 7 días.
+  // Contrato de boletin-alta: PR #1906 de FitSync (Code servidor). Respuestas: {ok:true}
+  // o {ok:false, error: email | consentimiento | mayor_18 | version_texto | limite}.
+  const API = "https://zbmtqhipmnsztplraeqk.supabase.co/functions/v1/boletin-alta";
+  const VERSION_TEXTO = "boletin-2026-12-17";
+  const abierto = Date.now();
+  const $ = (id) => document.getElementById(id);
+  const origen = new URLSearchParams(location.search).get("origen");
+  $("form-boletin").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    ["email", "consentimiento", "mayor", "general"].forEach((k) => ($("err-" + k).textContent = ""));
+    let ok = true;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("email").value.trim())) { $("err-email").textContent = "Escribe un correo válido."; ok = false; }
+    if (!$("consentimiento").checked) { $("err-consentimiento").textContent = "Marca la casilla para que podamos escribirte."; ok = false; }
+    if (!$("mayor").checked) { $("err-mayor").textContent = "Tienes que tener 18 años o más."; ok = false; }
+    if (!ok) return;
+    const boton = $("enviar");
+    boton.disabled = true;
+    try {
+      const r = await fetch(API, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          accion: "alta",
+          email: $("email").value.trim(),
+          consentimiento: true,
+          mayor_18: true,
+          version_texto: VERSION_TEXTO,
+          origen: /^[a-z0-9-]{1,40}$/.test(origen || "") ? origen : "boletin",
+          web: $("web").value,
+          ms: Date.now() - abierto,
+        }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok) {
+        $("form-boletin").hidden = true;
+        $("hecho").hidden = false;
+        $("hecho").focus();
+      } else {
+        const E = { email: "Escribe un correo válido.", consentimiento: "Marca la casilla para que podamos escribirte.", mayor_18: "Tienes que tener 18 años o más.", limite: "Hay demasiados intentos. Prueba de nuevo en un rato." };
+        $("err-general").textContent = E[d.error] || "Algo ha fallado. Inténtalo de nuevo.";
+      }
+    } catch {
+      $("err-general").textContent = "No hemos podido conectar. Inténtalo de nuevo.";
+    } finally {
+      boton.disabled = false;
+    }
+  });
+})();
+</script>
+<script src="/oposiciones/ref.js"></script>
+<script src="/analitica.js" defer></script>
+</body>
+</html>
