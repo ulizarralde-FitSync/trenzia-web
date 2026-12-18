@@ -61,6 +61,7 @@ Las marcas y tablas de cada convocatoria se transcriben de las bases oficiales (
 - [Descarga Trenzia](https://trenzia.es/#descarga): la app en App Store y Google Play
 - [Así se hace tu plan](https://trenzia.es/como-planifica-trenzia.html): cómo monta Trenzia el plan hasta el examen
 - [Panel para preparadores](https://trenzia.es/preparadores.html): qué es el panel de Trenzia para preparadores físicos y cómo pedir acceso
+- [Ayuda: cómo usar Trenzia](https://trenzia.es/ayuda): el manual de uso, del alta a tu día a día, pantalla a pantalla
 - [Privacidad](https://trenzia.es/privacidad.html)
 - [Trenzia in English](https://trenzia.es/en/): the app and how your plan is built, in English
 - [Trenzia in italiano](https://trenzia.es/it/): l'app e come nasce il tuo piano, in italiano
