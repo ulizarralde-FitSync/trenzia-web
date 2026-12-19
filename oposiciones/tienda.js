@@ -5,8 +5,8 @@
  *    - Google Play: referrer=utm_source=<origen>&utm_campaign=<oposición>.
  *    - App Store: apps.apple.com/app/apple-store/id…?pt=<proveedor>&ct=<origen>&mt=8, el
  *      formato del enlace de campaña de App Store Connect (Urko, 14/12).
- *    <origen> es el ?ref= de la URL si viene (ig, tt…) y, si no, web_portada,
- *    web_ficha, web_indice o descarga, según la página. Como mucho 30 caracteres.
+ *    <origen> es el ?ref= de la URL si viene (ig, tt…) y, si no, «ayuda» en la ayuda y
+ *    «web» en el resto (códigos de C2, 19/12). Como mucho 30 caracteres.
  *    <oposición> es el código de la ficha, o «general» fuera de las fichas.
  * 2. Dice a /descarga si es un iPhone, un iPad o un Android (window.trzTienda).
  *    El botón fijo del móvil se quitó (Urko, 14/12): lo sustituye la cabecera fija.
@@ -28,6 +28,9 @@
     : /^\/descarga(\.html)?$/.test(ruta) ? "descarga"
     : "web_otra";
 
+  // Código de origen sin ?ref= (C2, crecimiento 19/12): «ayuda» en las páginas de ayuda y «web» en el resto.
+  var defecto = /^\/((en|it|fr)\/)?ayuda(\.html)?$/.test(ruta) ? "ayuda" : "web";
+
   var oposicion = "general";
   var datos = document.getElementById("datos");
   if (datos) { try { oposicion = JSON.parse(datos.textContent).organismo.codigo || "general"; } catch (e) { /* sin organismo */ } }
@@ -36,7 +39,7 @@
   function campana(a) {
     var u;
     try { u = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
-    var origen = (ref || pagina).slice(0, 30);
+    var origen = (ref || defecto).slice(0, 30);
     if (u.hostname === "play.google.com") {
       u.searchParams.set("referrer", "utm_source=" + origen + "&utm_campaign=" + oposicion);
       a.setAttribute("href", u.toString());
@@ -53,5 +56,5 @@
   for (var i = 0; i < enlaces.length; i++) campana(enlaces[i]);
 
   // Para la página /descarga y para analitica.js.
-  window.trzTienda = { ios: ios, android: android, pagina: pagina, oposicion: oposicion, origen: (ref || pagina).slice(0, 30) };
+  window.trzTienda = { ios: ios, android: android, pagina: pagina, oposicion: oposicion, origen: (ref || defecto).slice(0, 30) };
 })();
