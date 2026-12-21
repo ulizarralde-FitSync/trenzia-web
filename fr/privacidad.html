@@ -203,7 +203,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Les performances et résultats aux épreuves physiques (P1–P8) : valeur obtenue à chaque épreuve, conditions de réalisation, protocole suivi, historique des évaluations et simulations complètes de concours. Tables : user_tests, user_test_state, user_test_evaluations, simulacros.</li>
 <li>Les enregistrements des séances d'entraînement : exercices réalisés, séries, répétitions, charges, RIR, effort ressenti (RPE), durée, incidents et notes libres écrites par l'utilisateur. Table : session_logs.</li>
 <li>Dans l'enregistrement de chaque séance, nous conservons aussi la zone du corps où tu signales une gêne ou une douleur, à partir d'une liste fixe. Nous l'utilisons pendant 7 jours pour ne pas augmenter la charge sur cette zone, et elle est conservée avec la séance tant que tu as ton compte.</li>
-<li>Le check-in quotidien de bien-être : heures et qualité du sommeil, stress ressenti, niveau et zones de courbatures/douleurs musculaires, score de nutrition, variabilité de la fréquence cardiaque (VFC/RMSSD), fréquence cardiaque au repos et score de forme calculé. Table : user_daily_readiness.</li>
+<li>Le suivi quotidien de bien-être : heures et qualité du sommeil, stress ressenti, niveau et zones de courbatures/douleurs musculaires, score de nutrition, variabilité de la fréquence cardiaque (VFC/RMSSD), fréquence cardiaque au repos et score de forme calculé. Table : user_daily_readiness.</li>
 <li>La phase du cycle menstruel, si l'utilisatrice décide de la fournir, pour ajuster la charge d'entraînement. C'est un champ facultatif : le laisser vide ne limite pas l'utilisation de l'app. (champ non affiché dans la version publiée de l'app ; il est documenté parce qu'il existe dans le modèle de données) Champ : user_daily_readiness.menstrual_phase.</li>
 <li>La charge et la fatigue physiologiques calculées : ATL (charge aiguë), CTL (charge chronique), TSB (équilibre de stress), indice de fatigue par groupe musculaire, charge neurale hebdomadaire. Table : user_physiological_load.</li>
 <li>Santé et blessures, seulement si tu décides de répondre à cet écran de l'app et donnes ton consentement à part (voir l'article 4.1) : la zone du corps de chaque blessure actuelle ou passée (dans une liste fixe, sans texte libre), si elle te gêne en ce moment ou si c'est passé, si tu veux que le plan continue à la travailler avec prudence, et si un médecin t'a demandé d'éviter un effort et dans quelle zone. Nous conservons aussi la date et la version du consentement que tu as donné. Table : user_lesiones.</li>
@@ -248,7 +248,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="odd">
 <td>Séries, badges et scores</td>
-<td>Régularité des check-in et des séances, badges obtenus</td>
+<td>Régularité des suivis quotidiens et des séances, badges obtenus</td>
 <td>user_streaks, user_badges, user_score_snapshots</td>
 </tr>
 <tr class="even">
@@ -258,7 +258,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="odd">
 <td>Documents PDF de barèmes</td>
-<td>Avis de concours officiels que l'utilisateur envoie pour que l'IA en extraie les tableaux de points. Ce sont des documents publics, non personnels</td>
+<td>Appels à candidatures officiels que l'utilisateur envoie pour que l'IA en extraie les tableaux de points. Ce sont des documents publics, non personnels</td>
 <td>Bucket bareme_pdfs + bareme_extraction_jobs</td>
 </tr>
 </tbody>
@@ -342,7 +342,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <p>Après ton examen, nous te demandons, de façon facultative, un commentaire sur la façon dont il s'est passé. Nous conservons ce que tu écris, la date et, si tu la coches, ton autorisation de le publier (date et version du texte que tu as accepté). Si tu donnes cette autorisation, une personne de Trenzia lit ton commentaire et décide de le publier, en entier ou en partie, uniquement avec ton prénom et le concours que tu as préparé, jamais avec ton nom de famille, ton e-mail ou tes performances. Le prénom que nous publions est celui de ton profil ; s'il est vide, nous te le demandons à ce moment-là. S'il parle de ta santé, nous retirons cette partie ou nous t'envoyons le texte exact pour que tu le confirmes avant de le publier. Nous ne l'utilisons pas dans des publicités. Le commentaire n'est pas envoyé au fournisseur d'IA, à l'analyse ni aux rapports d'erreurs.</p>
 <p>Si tu participes au test fermé, en plus :</p>
 <ul>
-<li>Nous comptons les jours où tu utilises l'app (les jours avec une séance d'entraînement ou un check-in enregistrés) pour connaître l'utilisation de l'app pendant le test et, pendant l'accès gratuit jusqu'au 28 mai 2027, vérifier que tu maintiens l'utilisation minimale de 3 jours par semaine qui le conserve (conditions d'utilisation, article 9.2). Pour cela, nous relions ton compte de l'app à ton inscription sur la liste des testeurs grâce à l'e-mail.</li>
+<li>Nous comptons les jours où tu utilises l'app (les jours avec une séance d'entraînement ou un suivi quotidien enregistrés) pour connaître l'utilisation de l'app pendant le test et, pendant l'accès gratuit jusqu'au 28 mai 2027, vérifier que tu maintiens l'utilisation minimale de 3 jours par semaine qui le conserve (conditions d'utilisation, article 9.2). Pour cela, nous relions ton compte de l'app à ton inscription sur la liste des testeurs grâce à l'e-mail.</li>
 <li>Si tu as activé les notifications, nous pouvons te rappeler les jours où tu n'as pas encore utilisé l'app.</li>
 <li>Nous t'envoyons à 3, 7 et 14 jours un court questionnaire facultatif, et nous conservons tes réponses. Tu peux nous demander de ne plus t'envoyer de questionnaires, sans quitter le test, en écrivant à <a href="mailto:privacidad@trenzia.es.">privacidad@trenzia.es.</a></li>
 </ul>
@@ -407,7 +407,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="even">
 <td>6</td>
-<td>T'envoyer des rappels et des notifications (check-in, séance, changements de barème, compte à rebours de l'épreuve)</td>
+<td>T'envoyer des rappels et des notifications (suivi quotidien, séance, changements de barème, compte à rebours de l'épreuve)</td>
 <td>Jeton push et préférences (3.5)</td>
 <td>Consentement, art. 6.1.a (autorisation du système d'exploitation, révocable à tout moment)</td>
 </tr>
@@ -507,14 +507,14 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <h3 id="sobre-el-consentimiento-para-los-datos-de-salud">4.1 Sur le consentement pour les données de santé</h3>
 <p>Les données décrites à l'article 3.3 relèvent d'une catégorie particulière au sens de l'article 9 du RGPD. Nous ne les traitons qu'avec ton consentement explicite (art. 9.2.a du RGPD), que nous demandons à deux moments distincts :</p>
 <ul>
-<li>À l'inscription, sur l'écran « Tes données de santé » : il couvre les données de profil, check-in, performances, séances, la charge et la fatigue calculées et ce que tu dis au coach, y compris leur envoi au fournisseur d'IA (article 5). Sans ce consentement, l'app ne peut pas générer ton plan. Tu peux le retirer quand tu veux depuis Réglages ; comme l'app ne peut pas fonctionner sans ces données, le retirer implique de supprimer ton compte et toutes tes données.</li>
+<li>À l'inscription, sur l'écran « Tes données de santé » : il couvre les données de profil, suivi quotidien, performances, séances, la charge et la fatigue calculées et ce que tu dis au coach, y compris leur envoi au fournisseur d'IA (article 5). Sans ce consentement, l'app ne peut pas générer ton plan. Tu peux le retirer quand tu veux depuis Réglages ; comme l'app ne peut pas fonctionner sans ces données, le retirer implique de supprimer ton compte et toutes tes données.</li>
 <li>Sur l'écran « Santé et blessures », si tu décides d'y répondre : c'est un consentement distinct, avec sa propre case non cochée. C'est facultatif : tu peux utiliser Trenzia sans y répondre. Tu peux le retirer avec « Effacer mes réponses » sur ce même écran, sans perdre ton compte.</li>
 </ul>
 <p>Les blessures et les indications de ton médecin ne servent qu'à adapter ton plan (par exemple, ne pas programmer une épreuve tant qu'elle te gêne ou augmenter la charge plus lentement). Le système d'IA qui rédige ton plan ne reçoit pas tes blessures : il reçoit seulement des consignes d'entraînement, comme « ne pas programmer cette épreuve cette semaine ». Si tu effaces tes réponses, ton plan n'en tient plus compte dès qu'il est refait, et au plus tard à partir de la semaine suivante.</p>
-<p>Remplir le check-in quotidien ou le questionnaire de personnalité est aussi facultatif. Le retrait de l'un de ces consentements n'affecte pas la licéité du traitement antérieur.</p>
+<p>Remplir le suivi quotidien ou le questionnaire de personnalité est aussi facultatif. Le retrait de l'un de ces consentements n'affecte pas la licéité du traitement antérieur.</p>
 <p>Nous conservons la date et la version du texte que tu as accepté. Si nous modifions ce texte de façon substantielle, nous te demanderons de l'accepter à nouveau.</p>
 <h3 id="decisiones-automatizadas-y-elaboración-de-perfiles">4.2 Décisions automatisées et profilage</h3>
-<p>Trenzia établit des profils : à partir de tes performances, de ton check-in quotidien et de ta charge accumulée, le système calcule automatiquement ta forme du jour, ta charge physiologique et tes projections de performance, et génère des plans d'entraînement personnalisés.</p>
+<p>Trenzia établit des profils : à partir de tes performances, de ton suivi quotidien et de ta charge accumulée, le système calcule automatiquement ta forme du jour, ta charge physiologique et tes projections de performance, et génère des plans d'entraînement personnalisés.</p>
 <p>Ces décisions <strong>ne produisent pas d'effets juridiques et ne t'affectent pas de manière significative de façon similaire</strong> au sens de l'article 22 du RGPD : ce sont des recommandations sportives que tu peux ignorer, modifier ou remplacer à tout moment. L'app te permet de modifier manuellement toute séance proposée.</p>
 <p><strong>Trenzia n'est pas un dispositif médical et ne remplace pas l'avis d'un médecin, d'un kinésithérapeute ou d'un préparateur physique diplômé.</strong> Consulte un professionnel avant de commencer un programme d'entraînement intense.</p>
 <hr />
@@ -547,7 +547,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tr class="even">
 <td>Anthropic Ireland, Limited (Dublin, Irlande), avec qui nous avons conclu le service, et sa société mère Anthropic, PBC</td>
 <td>Modèles d'IA (Claude) qui génèrent les plans d'entraînement, les réponses du coach, le bilan hebdomadaire, l'extraction des barèmes depuis des PDF et la lecture des plans envoyés par les préparateurs</td>
-<td>Ce que tu écris au coach et le contexte nécessaire à ton plan : profil, concours et date de l'épreuve, performances, séances, plan, check-in, calendrier, installations, le style de communication issu du questionnaire de personnalité si tu le fais, et les PDF de barèmes que tu envoies. Ni ton e-mail, ni le prénom de ton profil, ni aucun identifiant de ton compte ne sont envoyés. Ton prénom est ajouté aux messages du coach sur ton téléphone, après que l'IA les a écrits. Il ne reçoit ni tes blessures ni les réponses de l'écran « Santé et blessures », seulement les consignes d'entraînement qui en découlent. Si tu es préparateur et que tu envoies un plan, il reçoit aussi le contenu de ce fichier</td>
+<td>Ce que tu écris au coach et le contexte nécessaire à ton plan : profil, concours et date de l'épreuve, performances, séances, plan, suivi quotidien, calendrier, installations, le style de communication issu du questionnaire de personnalité si tu le fais, et les PDF de barèmes que tu envoies. Ni ton e-mail, ni le prénom de ton profil, ni aucun identifiant de ton compte ne sont envoyés. Ton prénom est ajouté aux messages du coach sur ton téléphone, après que l'IA les a écrits. Il ne reçoit ni tes blessures ni les réponses de l'écran « Santé et blessures », seulement les consignes d'entraînement qui en découlent. Si tu es préparateur et que tu envoies un plan, il reçoit aussi le contenu de ce fichier</td>
 <td>États-Unis (infrastructure d'Anthropic)</td>
 </tr>
 <tr class="odd">
@@ -646,7 +646,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </thead>
 <tbody>
 <tr class="odd">
-<td>Compte, profil, performances, plans, check-in et conversations avec le coach</td>
+<td>Compte, profil, performances, plans, suivis quotidiens et conversations avec le coach</td>
 <td>Tant que le compte reste actif</td>
 </tr>
 <tr class="even">
@@ -815,7 +815,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Mots de passe stockés par hachage, jamais en clair.</li>
 <li>Clés de service à privilèges élevés conservées exclusivement dans l'environnement serveur et jamais incluses dans l'application distribuée.</li>
 <li>Accès aux données limité au responsable du traitement.</li>
-<li>Pour que tu puisses t'entraîner hors connexion, l'app conserve sur ton téléphone une copie de ton plan de la semaine, des épreuves que tu suis (objectif, unité et performance actuelle), des repos et d'un résumé de tes séances de la semaine (date, épreuve, part réalisée et heure). Elle conserve aussi, jusqu'à leur arrivée sur nos serveurs, ce que tu enregistres hors connexion ou laisses en cours : les séances d'entraînement, la performance d'une évaluation, les réponses du questionnaire de personnalité et le brouillon d'un commentaire. Elle garde aussi ta session ouverte (les identifiants d'accès et ton e-mail), pour que tu n'aies pas à te reconnecter à chaque ouverture de l'app. Elle ne conserve ni les réponses de ton check-in (seulement la date du dernier que tu as fait, pour ne pas te le redemander sans connexion), ni ton poids, ton âge, ton sexe, ni les conversations avec le coach. Tout cela se trouve uniquement sur ton téléphone et ne sert qu'au fonctionnement de l'app sans réseau. C'est effacé quand tu te déconnectes ou quand tu supprimes ton compte depuis l'app. Si la session se ferme autrement, par exemple parce que tu supprimes ton compte depuis le site, la copie du plan est effacée dès que l'app le détecte (à l'ouverture ou, si elle est ouverte, en moins d'une heure), et ce qui n'avait pas encore été envoyé est conservé 7 jours au maximum au cas où tu te reconnecterais avec le même compte ; passé ce délai, ou si un autre compte se connecte sur le téléphone, c'est effacé.</li>
+<li>Pour que tu puisses t'entraîner hors connexion, l'app conserve sur ton téléphone une copie de ton plan de la semaine, des épreuves que tu suis (objectif, unité et performance actuelle), des repos et d'un résumé de tes séances de la semaine (date, épreuve, part réalisée et heure). Elle conserve aussi, jusqu'à leur arrivée sur nos serveurs, ce que tu enregistres hors connexion ou laisses en cours : les séances d'entraînement, la performance d'une évaluation, les réponses du questionnaire de personnalité et le brouillon d'un commentaire. Elle garde aussi ta session ouverte (les identifiants d'accès et ton e-mail), pour que tu n'aies pas à te reconnecter à chaque ouverture de l'app. Elle ne conserve ni les réponses de ton suivi quotidien (seulement la date du dernier que tu as fait, pour ne pas te le redemander sans connexion), ni ton poids, ton âge, ton sexe, ni les conversations avec le coach. Tout cela se trouve uniquement sur ton téléphone et ne sert qu'au fonctionnement de l'app sans réseau. C'est effacé quand tu te déconnectes ou quand tu supprimes ton compte depuis l'app. Si la session se ferme autrement, par exemple parce que tu supprimes ton compte depuis le site, la copie du plan est effacée dès que l'app le détecte (à l'ouverture ou, si elle est ouverte, en moins d'une heure), et ce qui n'avait pas encore été envoyé est conservé 7 jours au maximum au cas où tu te reconnecterais avec le même compte ; passé ce délai, ou si un autre compte se connecte sur le téléphone, c'est effacé.</li>
 </ul>
 <p>Aucun système n'est infaillible. En cas de violation de sécurité entraînant un risque élevé pour tes droits, nous te le communiquerons et nous le notifierons à l'Agence espagnole de protection des données dans un délai de 72 heures, conformément aux articles 33 et 34 du RGPD.</p>
 <hr />
@@ -871,7 +871,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </div>
 <h3 id="cómo-ejercerlos">Comment les exercer</h3>
 <ul>
-<li>Depuis l'application : tu peux modifier ton profil (y compris ton prénom), désactiver les notifications, réinitialiser ou supprimer ton profil de personnalité, télécharger une copie de tes données depuis Profil → Réglages → Compte → Télécharger mes données et supprimer ton compte et toutes tes données depuis Profil → Réglages → Compte → Supprimer mon compte (dans les versions antérieures à la 1.0.3, les deux se trouvent dans Profil). Le téléchargement comprend ton profil (avec ton prénom), tes performances, tes séances, tes plans, tes check-in et tes conversations avec le coach, dans un seul fichier JSON ou dans des tableurs CSV. Le fichier est préparé sur ton téléphone et tu choisis où l'enregistrer ou avec qui le partager.</li>
+<li>Depuis l'application : tu peux modifier ton profil (y compris ton prénom), désactiver les notifications, réinitialiser ou supprimer ton profil de personnalité, télécharger une copie de tes données depuis Profil → Réglages → Compte → Télécharger mes données et supprimer ton compte et toutes tes données depuis Profil → Réglages → Compte → Supprimer mon compte (dans les versions antérieures à la 1.0.3, les deux se trouvent dans Profil). Le téléchargement comprend ton profil (avec ton prénom), tes performances, tes séances, tes plans, tes suivis quotidiens et tes conversations avec le coach, dans un seul fichier JSON ou dans des tableurs CSV. Le fichier est préparé sur ton téléphone et tu choisis où l'enregistrer ou avec qui le partager.</li>
 <li>Par e-mail : écris à <a href="mailto:privacidad@trenzia.es">privacidad@trenzia.es</a> en indiquant le droit que tu veux exercer et l'e-mail avec lequel tu t'es inscrit. Nous pourrons te demander de justifier ton identité.</li>
 <li>Depuis le site : https://trenzia.es/eliminar-cuenta.html.</li>
 </ul>
