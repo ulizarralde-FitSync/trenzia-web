@@ -3,14 +3,31 @@
      añadirla o subir su lastmod. Las de enlace personal (probar-confirmar,
      probar-gestionar, opinion) y probar (lleva a la portada) no van: llevan noindex. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://trenzia.es/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://trenzia.es/preparadores.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://trenzia.es/como-planifica-trenzia.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://trenzia.es/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/preparadores.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/ayuda</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://trenzia.es/como-planifica-trenzia.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://trenzia.es/privacidad.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://trenzia.es/terminos.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://trenzia.es/eliminar-cuenta.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://trenzia.es/eliminar-cuenta.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://trenzia.es/aviso-legal.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://trenzia.es/accesibilidad.html</loc><lastmod>2026-12-02</lastmod></url>
+  <!-- versiones en otros idiomas -->
+  <url><loc>https://trenzia.es/en/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/en/como-planifica-trenzia.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/en/preparadores.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/en/ayuda</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://trenzia.es/en/eliminar-cuenta.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/it/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/it/como-planifica-trenzia.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/it/preparadores.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/it/ayuda</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://trenzia.es/it/eliminar-cuenta.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/fr/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/fr/como-planifica-trenzia.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/fr/preparadores.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://trenzia.es/fr/ayuda</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://trenzia.es/fr/eliminar-cuenta.html</loc><lastmod>2026-12-17</lastmod></url>
   <!-- oposiciones: lo escribe el generador de /oposiciones/ -->
   <url><loc>https://trenzia.es/oposiciones/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://trenzia.es/oposiciones/bomberos-auton-asturias.html</loc><lastmod>2026-12-15</lastmod></url>
