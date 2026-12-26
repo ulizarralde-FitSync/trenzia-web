@@ -253,8 +253,13 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="even">
 <td>Questionnaire de personnalité (BFI-2)</td>
-<td>60 réponses de type Likert et les scores qui en découlent, utilisés pour adapter le ton du coach IA. Facultatif et soumis à un consentement spécifique (la date est enregistrée dans consent_given_at)</td>
+<td>Questionnaire de personnalité de 120 questions, avec des réponses de 1 à 5, et les scores qui en découlent (traits et facettes), pour adapter le ton du coach IA. Facultatif et soumis à un consentement spécifique (la date est enregistrée dans consent_given_at).</td>
 <td>user_personality_profile (+ historique)</td>
+</tr>
+<tr class="odd">
+<td>Évaluation du coach IA</td>
+<td>Si tu touches « Ça t'a aidé ? » sur une réponse du coach ou sur ton bilan hebdomadaire, nous conservons ta réponse (oui ou non), le message ou le bilan auquel elle se rapporte et le ton du coach que tu avais choisi. Nous l'utilisons pour te proposer un autre ton si l'un d'eux ne te convient pas. Nous ne conservons pas le texte du message et elle n'est pas envoyée à l'IA.</td>
+<td>coach_feedback</td>
 </tr>
 <tr class="odd">
 <td>Documents PDF de barèmes</td>
@@ -404,8 +409,8 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tr class="odd">
 <td>5</td>
 <td>Adapter le ton et le style du coach à ton profil de personnalité</td>
-<td>Questionnaire BFI-2 (3.4)</td>
-<td>Consentement spécifique, art. 6.1.a. Fonction entièrement facultative et révocable</td>
+<td>Questionnaire BFI-2 (3.4) et tes évaluations « Ça t'a aidé ? » (3.4)</td>
+<td>Consentement spécifique, art. 6.1.a. Fonction entièrement facultative et révocable. Les évaluations sont facultatives et reposent sur notre intérêt légitime à ce que le coach te soit utile (art. 6.1.f).</td>
 </tr>
 <tr class="even">
 <td>6</td>
@@ -669,6 +674,10 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Profil de personnalité (BFI-2)</td>
 <td>Supprimé immédiatement, avec son historique, quand tu le demandes depuis l'app</td>
 </tr>
+<tr class="even">
+<td>Évaluations du coach IA</td>
+<td>Jusqu'à la suppression de ton compte</td>
+</tr>
 <tr class="odd">
 <td>Santé et blessures (réponses et consentement)</td>
 <td>Jusqu'à ce que tu les effaces depuis cet écran ou que tu supprimes ton compte. Incluses dans le téléchargement de tes données</td>
@@ -931,7 +940,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Version 1.15.1 (14 décembre 2026) : ajout des vidéos que tu décides d'envoyer à ton préparateur pour qu'il corrige ta technique, avec leur autorisation distincte, l'alerte au préparateur et leurs délais de suppression (articles 3.7, 3.10, 4, 5 et 6).</li>
 <li>Version 1.15.2 (15 décembre 2026) : il est expliqué que ton préparateur voit une évaluation automatique de ta progression, calculée par Trenzia à partir de tes performances, et qu'il peut noter des remarques privées sur ton entraînement, effacées au plus tard 30 jours après que tu arrêtes de partager tes performances avec lui (article 3.10).</li>
 <li>Version 1.15.3 (25 décembre 2026) : si tu demandes publiquement de l'aide pour tes épreuves sportives sur un réseau social, nous pouvons te répondre là-bas ; nous gardons le lien et une phrase, 7 jours au maximum, avec l'aide d'un assistant d'IA pour trouver les publications (articles 3.12, 4, 5 et 6).</li>
-<li>Version 1.16 ([DATE DE PUBLICATION]) : certaines fonctions nécessitent désormais un abonnement payant, géré via Apple, Google et RevenueCat (articles 3.6 et 5) ; le test fermé a pris fin le 27 novembre 2026 et la liste des testeurs, y compris la liste d'attente, n'accepte plus de nouvelles inscriptions (articles 2, 3.8, 4 et 6) ; ajout du commentaire facultatif après ton examen et, si tu donnes ton autorisation, de la publication de ton témoignage avec ton prénom et ton concours sur le site et les réseaux, sans publicité (articles 3.9, 4, 5, 5.1, 6 et 8) ; précisions sur les e-mails d'avis de renouvellement et de changements dans les fonctions payantes, et ajout de l'envoi des nouveautés de Trenzia avec désinscription dans chaque e-mail (articles 3.6, 4, 5 et 6) ; ajout du prénom facultatif, avec sa finalité, sa conservation et son export (articles 3.1, 4, 5, 6 et 8) ; ajout des e-mails pour t'aider à démarrer (articles 4, 5 et 6) ; ajout de la copie temporaire des données que nous utilisons pour préparer ton plan, supprimée quand il est appliqué et, en tout état de cause, au bout de 3 semaines (article 6) ; ajout de la newsletter de Trenzia, à laquelle tu peux t'inscrire sur le site, avec sa base (ton consentement), sa conservation et son fournisseur (Resend) (articles 3.12, 4, 5 et 6) ; il est précisé que, si tu fais le test de personnalité et ne choisis pas le ton neutre, nous n'envoyons au coach IA que des indications de style (comment te parler), jamais tes réponses ni tes scores (article 3.4) ; ajout du concours que tu peux demander et de la suppression des comptes sans essai ni paiement qui ne se sont pas connectés depuis 12 mois (articles 3.4, 4 et 6) ; il est précisé que, dans l'enregistrement de chaque séance, nous conservons la zone du corps où tu signales une gêne ou une douleur (article 3.3) ; ajout de la conservation de la façon dont tu nous as connus, uniquement pour compter de façon globale quels canaux amènent des utilisateurs (articles 3.1 et 4) ; l'article sur les réponses sur les réseaux sociaux est renuméroté (avant 3.12, maintenant 3.13 ; finalité 16, maintenant 23) et la ligne d'Anthropic précise que ces publications peuvent comporter le nom de la personne qui publie.</li>
+<li>Version 1.16 ([DATE DE PUBLICATION]) : certaines fonctions nécessitent désormais un abonnement payant, géré via Apple, Google et RevenueCat (articles 3.6 et 5) ; le test fermé a pris fin le 27 novembre 2026 et la liste des testeurs, y compris la liste d'attente, n'accepte plus de nouvelles inscriptions (articles 2, 3.8, 4 et 6) ; ajout du commentaire facultatif après ton examen et, si tu donnes ton autorisation, de la publication de ton témoignage avec ton prénom et ton concours sur le site et les réseaux, sans publicité (articles 3.9, 4, 5, 5.1, 6 et 8) ; précisions sur les e-mails d'avis de renouvellement et de changements dans les fonctions payantes, et ajout de l'envoi des nouveautés de Trenzia avec désinscription dans chaque e-mail (articles 3.6, 4, 5 et 6) ; ajout du prénom facultatif, avec sa finalité, sa conservation et son export (articles 3.1, 4, 5, 6 et 8) ; ajout des e-mails pour t'aider à démarrer (articles 4, 5 et 6) ; ajout de la copie temporaire des données que nous utilisons pour préparer ton plan, supprimée quand il est appliqué et, en tout état de cause, au bout de 3 semaines (article 6) ; ajout de la newsletter de Trenzia, à laquelle tu peux t'inscrire sur le site, avec sa base (ton consentement), sa conservation et son fournisseur (Resend) (articles 3.12, 4, 5 et 6) ; il est précisé que, si tu fais le test de personnalité et ne choisis pas le ton neutre, nous n'envoyons au coach IA que des indications de style (comment te parler), jamais tes réponses ni tes scores (article 3.4) ; la description du questionnaire de personnalité est corrigée (120 questions, avec traits et facettes) (article 3.4) ; ajout de l'évaluation « Ça t'a aidé ? » du coach IA (articles 3.4, 5 et 6) ; ajout du concours que tu peux demander et de la suppression des comptes sans essai ni paiement qui ne se sont pas connectés depuis 12 mois (articles 3.4, 4 et 6) ; il est précisé que, dans l'enregistrement de chaque séance, nous conservons la zone du corps où tu signales une gêne ou une douleur (article 3.3) ; ajout de la conservation de la façon dont tu nous as connus, uniquement pour compter de façon globale quels canaux amènent des utilisateurs (articles 3.1 et 4) ; l'article sur les réponses sur les réseaux sociaux est renuméroté (avant 3.12, maintenant 3.13 ; finalité 16, maintenant 23) et la ligne d'Anthropic précise que ces publications peuvent comporter le nom de la personne qui publie.</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contact</h2>
