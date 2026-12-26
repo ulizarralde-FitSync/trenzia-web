@@ -252,8 +252,13 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="even">
 <td>Questionario di personalità (BFI-2)</td>
-<td>60 risposte di tipo Likert e i punteggi derivati, usati per adattare il tono del coach IA. È facoltativo e richiede un consenso specifico (la data viene registrata in consent_given_at)</td>
+<td>Questionario di personalità di 120 domande, con risposte da 1 a 5, e i punteggi che ne derivano (tratti e sfaccettature), per adattare il tono del coach IA. È facoltativo e richiede un consenso specifico (la data viene registrata in consent_given_at).</td>
 <td>user_personality_profile (+ storico)</td>
+</tr>
+<tr class="odd">
+<td>Valutazione del coach IA</td>
+<td>Se tocchi «Ti è stato utile?» in una risposta del coach o nel tuo riepilogo settimanale, conserviamo la tua risposta (sì o no), a quale messaggio o riepilogo si riferisce e il tono del coach che avevi impostato. La usiamo per proporti un altro tono se uno non ti è utile. Non conserviamo il testo del messaggio e non viene inviata all'IA.</td>
+<td>coach_feedback</td>
 </tr>
 <tr class="odd">
 <td>Documenti PDF delle tabelle</td>
@@ -403,8 +408,8 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tr class="odd">
 <td>5</td>
 <td>Adattare il tono e lo stile del coach al tuo profilo di personalità</td>
-<td>Questionario BFI-2 (3.4)</td>
-<td>Consenso specifico, art. 6.1.a. Funzione del tutto facoltativa e revocabile</td>
+<td>Questionario BFI-2 (3.4) e le tue valutazioni «Ti è stato utile?» (3.4)</td>
+<td>Consenso specifico, art. 6.1.a. Funzione del tutto facoltativa e revocabile. Le valutazioni sono facoltative e si basano sul nostro legittimo interesse a rendere il coach utile per te (art. 6.1.f).</td>
 </tr>
 <tr class="even">
 <td>6</td>
@@ -668,6 +673,10 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Profilo di personalità (BFI-2)</td>
 <td>Cancellato subito, insieme al suo storico, quando lo chiedi dall'app</td>
 </tr>
+<tr class="even">
+<td>Valutazioni del coach IA</td>
+<td>Finché non cancelli il tuo account</td>
+</tr>
 <tr class="odd">
 <td>Salute e infortuni (risposte e consenso)</td>
 <td>Finché non le cancelli da quella schermata o elimini il tuo account. Incluse nel download dei tuoi dati</td>
@@ -930,7 +939,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Versione 1.15.1 (14 dicembre 2026): si aggiungono i video che decidi di inviare al tuo preparatore perché ti corregga la tecnica, con il loro permesso a parte, l'avviso al preparatore e i relativi termini di cancellazione (punti 3.7, 3.10, 4, 5 e 6).</li>
 <li>Versione 1.15.2 (15 dicembre 2026): si spiega che il tuo preparatore vede una valutazione automatica di come stai andando, calcolata da Trenzia a partire dai tuoi risultati, e che può annotare note private sul tuo allenamento, cancellate al massimo 30 giorni dopo che smetti di condividere i tuoi risultati con lui (punto 3.10).</li>
 <li>Versione 1.15.3 (25 dicembre 2026): se chiedi aiuto in pubblico con le tue prove fisiche su un social network, potremmo risponderti lì; conserviamo il link e una frase, al massimo per 7 giorni, con l'aiuto di un assistente di IA per trovare le pubblicazioni (punti 3.12, 4, 5 e 6).</li>
-<li>Versione 1.16 ([DATA DI PUBBLICAZIONE]): alcune funzioni richiedono ora un abbonamento a pagamento, gestito tramite Apple, Google e RevenueCat (punti 3.6 e 5); la prova chiusa è terminata il 27 novembre 2026 e la lista dei tester, compresa la lista d'attesa, non accetta più nuove iscrizioni (punti 2, 3.8, 4 e 6); si aggiunge il commento facoltativo dopo il tuo esame e, se dai il permesso, la pubblicazione della tua testimonianza con il tuo nome di battesimo e il tuo concorso sul sito e sui social, senza pubblicità (punti 3.9, 4, 5, 5.1, 6 e 8); si dettagliano le email di avviso di rinnovo e di cambiamenti nelle funzioni a pagamento, e si aggiunge l'invio delle novità di Trenzia con cancellazione in ogni email (punti 3.6, 4, 5 e 6); si aggiunge il nome di battesimo facoltativo, con la sua finalità, la sua conservazione e la sua esportazione (punti 3.1, 4, 5, 6 e 8); si aggiungono le email per aiutarti a iniziare (punti 4, 5 e 6); si aggiunge la copia temporanea dei dati che usiamo per preparare il tuo piano, cancellata quando viene applicato e, in ogni caso, dopo 3 settimane (punto 6); si aggiunge la newsletter di Trenzia, a cui puoi iscriverti sul sito, con la sua base (il tuo consenso), la sua conservazione e il suo fornitore (Resend) (punti 3.12, 4, 5 e 6); si chiarisce che, se fai il test di personalità e non scegli il tono neutro, al coach con IA inviamo solo indicazioni di stile (come parlarti), mai le tue risposte né i tuoi punteggi (punto 3.4); si aggiungono il concorso che puoi lasciare richiesto e la cancellazione degli account senza prova né pagamento che non entrano da 12 mesi (punti 3.4, 4 e 6); si precisa che nel registro di ogni sessione conserviamo la zona del corpo in cui segnali fastidio o dolore (punto 3.3); si aggiunge che conserviamo da dove ci hai conosciuto, solo per contare in forma aggregata quali canali portano utenti (punti 3.1 e 4); si rinumera il punto sulle risposte sui social network (prima 3.12, ora 3.13; finalità 16, ora 23) e si precisa nella riga di Anthropic che quelle pubblicazioni possono riportare il nome di chi pubblica.</li>
+<li>Versione 1.16 ([DATA DI PUBBLICAZIONE]): alcune funzioni richiedono ora un abbonamento a pagamento, gestito tramite Apple, Google e RevenueCat (punti 3.6 e 5); la prova chiusa è terminata il 27 novembre 2026 e la lista dei tester, compresa la lista d'attesa, non accetta più nuove iscrizioni (punti 2, 3.8, 4 e 6); si aggiunge il commento facoltativo dopo il tuo esame e, se dai il permesso, la pubblicazione della tua testimonianza con il tuo nome di battesimo e il tuo concorso sul sito e sui social, senza pubblicità (punti 3.9, 4, 5, 5.1, 6 e 8); si dettagliano le email di avviso di rinnovo e di cambiamenti nelle funzioni a pagamento, e si aggiunge l'invio delle novità di Trenzia con cancellazione in ogni email (punti 3.6, 4, 5 e 6); si aggiunge il nome di battesimo facoltativo, con la sua finalità, la sua conservazione e la sua esportazione (punti 3.1, 4, 5, 6 e 8); si aggiungono le email per aiutarti a iniziare (punti 4, 5 e 6); si aggiunge la copia temporanea dei dati che usiamo per preparare il tuo piano, cancellata quando viene applicato e, in ogni caso, dopo 3 settimane (punto 6); si aggiunge la newsletter di Trenzia, a cui puoi iscriverti sul sito, con la sua base (il tuo consenso), la sua conservazione e il suo fornitore (Resend) (punti 3.12, 4, 5 e 6); si chiarisce che, se fai il test di personalità e non scegli il tono neutro, al coach con IA inviamo solo indicazioni di stile (come parlarti), mai le tue risposte né i tuoi punteggi (punto 3.4); si corregge la descrizione del questionario di personalità (120 domande, con tratti e sfaccettature) (punto 3.4); si aggiunge la valutazione «Ti è stato utile?» del coach IA (punti 3.4, 5 e 6); si aggiungono il concorso che puoi lasciare richiesto e la cancellazione degli account senza prova né pagamento che non entrano da 12 mesi (punti 3.4, 4 e 6); si precisa che nel registro di ogni sessione conserviamo la zona del corpo in cui segnali fastidio o dolore (punto 3.3); si aggiunge che conserviamo da dove ci hai conosciuto, solo per contare in forma aggregata quali canali portano utenti (punti 3.1 e 4); si rinumera il punto sulle risposte sui social network (prima 3.12, ora 3.13; finalità 16, ora 23) e si precisa nella riga di Anthropic che quelle pubblicazioni possono riportare il nome di chi pubblica.</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contatto</h2>
