@@ -205,7 +205,7 @@
       const r = await fetch(API, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ accion: "opinar", id: Number(id), dia: Number(dia), t, respuestas }),
+        body: JSON.stringify({ accion: "opinar", id: /^\d+$/.test(id) ? Number(id) : id, dia: Number(dia), t, respuestas }),
       });
       const d = await r.json().catch(() => ({}));
       if (d.estado === "guardado") {
