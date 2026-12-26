@@ -33,12 +33,19 @@ jobs:
           if [ -n "$ESTADO" ] && [ "$ESTADO" != "built" ]; then
             echo "Pages no ha publicado (estado: $ESTADO): no se vacía."; exit 0
           fi
+          # Por si el token se pegó con un salto de línea o un espacio al final.
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          ZONA=$(printf '%s' "$ZONA" | tr -d '[:space:]')
           vaciar() {
             respuesta=$(curl -sS --max-time 30 -X POST \
               "https://api.cloudflare.com/client/v4/zones/$ZONA/purge_cache" \
               -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
               --data '{"purge_everything":true}')
-            echo "$respuesta" | grep -Eq '"success": *true' || { echo "::error::Cloudflare no ha vaciado la caché ($1)"; exit 1; }
+            if ! echo "$respuesta" | grep -Eq '"success": *true'; then
+              # Solo los códigos y mensajes de error de Cloudflare; la respuesta no lleva el token.
+              echo "$respuesta" | grep -oE '"(code|message)": *("[^"]*"|[0-9]+)' | head -6
+              echo "::error::Cloudflare no ha vaciado la caché ($1)"; exit 1
+            fi
             echo "Caché vaciada ($1)."
           }
           vaciar "al publicar"
