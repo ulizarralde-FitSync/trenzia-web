@@ -272,7 +272,7 @@
 .nota-rapida.fallo,.nota-rapida.sin-pruebas .marca-y-nota{display:none}
 .nota-rapida h3{font-size:20px;margin:0 0 14px}
 .nota-rapida .fila{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin:0 0 14px}
-.js .nota-rapida.lista~.calcula{display:none}
+.js .nota-rapida.lista:not(.fallo)~.calcula{display:none}
 .nota-rapida label,.nota-rapida .etiqueta{font-size:14px;font-weight:600;color:var(--muted)}
 .nota-rapida select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--txt);background:var(--s2);border:1px solid var(--borde);border-radius:var(--r-s);padding:10px 12px;min-height:44px}
 .nota-rapida .sexos{display:flex;gap:8px}

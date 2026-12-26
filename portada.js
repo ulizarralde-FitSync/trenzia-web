@@ -91,7 +91,9 @@
     caja.classList.add("cargando");
     await preparaMotor();
     const slug = selOpo.value;
-    datos = await ficha(slug);
+    const d = await ficha(slug);
+    if (selOpo.value !== slug) return; // ya han elegido otra: manda la última
+    datos = d;
     const convs = datos.organismo.convocatorias;
     let i = W.convocatoriaPorDefecto(convs);
     if (!W.tieneMarcas(convs[i])) i = Math.max(0, convs.findIndex((c) => W.tieneMarcas(c)));
