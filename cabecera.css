@@ -20,3 +20,6 @@ html{scroll-padding-top:84px}
 footer a{display:inline-flex;align-items:center;min-height:44px}
 /* Por debajo de 640 px la cabecera va en una línea (prueba de uso, 14/12): sin «Inicio» (lo hace el logo) y sin «Preparadores», que está en el pie de todas las páginas. */
 @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
+
+/* Comillas colgadas: un párrafo que empieza con «» deja el texto alineado (Safari; el resto lo ignora). */
+p,li{hanging-punctuation:first}
