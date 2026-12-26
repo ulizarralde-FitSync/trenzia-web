@@ -1,0 +1,39 @@
+# A2 del plan de velocidad (26/12): vaciar la caché de Cloudflare cada vez que
+# GitHub Pages publica, para que la regla que guarda el HTML nunca enseñe una
+# página vieja. Sin los dos secretos no hace nada (sale en verde con un aviso).
+#
+# Secretos del repo (los pone Urko, nunca en archivos ni buzones):
+#   CF_ZONE_ID    id de la zona trenzia.es
+#   CF_API_TOKEN  token con un solo permiso: Zone > Cache Purge > trenzia.es
+name: vaciar-cache
+
+on:
+  page_build:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  vaciar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Vaciar la caché de trenzia.es
+        env:
+          ZONA: ${{ secrets.CF_ZONE_ID }}
+          TOKEN: ${{ secrets.CF_API_TOKEN }}
+          ESTADO: ${{ github.event.build.status }}
+        run: |
+          if [ -z "$ZONA" ] || [ -z "$TOKEN" ]; then
+            echo "::warning::Faltan CF_ZONE_ID o CF_API_TOKEN: no se vacía nada."; exit 0
+          fi
+          if [ -n "$ESTADO" ] && [ "$ESTADO" != "built" ]; then
+            echo "Pages no ha publicado (estado: $ESTADO): no se vacía."; exit 0
+          fi
+          respuesta=$(curl -sS --max-time 30 -X POST \
+            "https://api.cloudflare.com/client/v4/zones/$ZONA/purge_cache" \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}')
+          echo "$respuesta" | grep -q '"success":true' || { echo "::error::Cloudflare no ha vaciado la caché"; exit 1; }
+          echo "Caché vaciada."
+
