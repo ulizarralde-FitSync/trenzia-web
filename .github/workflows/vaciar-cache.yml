@@ -38,7 +38,7 @@ jobs:
               "https://api.cloudflare.com/client/v4/zones/$ZONA/purge_cache" \
               -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
               --data '{"purge_everything":true}')
-            echo "$respuesta" | grep -q '"success":true' || { echo "::error::Cloudflare no ha vaciado la caché ($1)"; exit 1; }
+            echo "$respuesta" | grep -Eq '"success": *true' || { echo "::error::Cloudflare no ha vaciado la caché ($1)"; exit 1; }
             echo "Caché vaciada ($1)."
           }
           vaciar "al publicar"
