@@ -146,6 +146,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tbody>
 </table>
 </div>
+<p>Guardamos por dónde nos conociste: el código del enlace por el que llegaste, si lo trae, o tu respuesta a la pregunta opcional del alta. Lo usamos solo para contar, en conjunto, qué canales traen a quien sigue con Trenzia.</p>
 <h3 id="datos-de-perfil-físico-y-personal">3.2 Datos de perfil físico y personal</h3>
 <div class="tabla" role="region" aria-label="3.2 Datos de perfil físico y personal" tabindex="0">
 <table>
@@ -193,6 +194,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <ul>
 <li>Marcas y resultados en las pruebas físicas (P1–P8): valor conseguido en cada prueba, condiciones de realización, protocolo seguido, historial de evaluaciones y simulacros completos de oposición. Tablas: user_tests, user_test_state, user_test_evaluations, simulacros.</li>
 <li>Registros de sesión de entrenamiento: ejercicios realizados, series, repeticiones, cargas, RIR, esfuerzo percibido (RPE), duración, incidencias y notas libres escritas por el usuario. Tabla: session_logs.</li>
+<li>En el registro de cada sesión guardamos también la zona del cuerpo donde marcas molestia o dolor, de una lista fija. La usamos durante 7 días para no subir la carga de esa zona, y se guarda con la sesión mientras tengas la cuenta.</li>
 <li>Check-in diario de bienestar: horas y calidad del sueño, estrés percibido, nivel y zonas de agujetas/dolor muscular, puntuación de nutrición, variabilidad de la frecuencia cardiaca (HRV/RMSSD), frecuencia cardiaca en reposo y puntuación de readiness calculada. Tabla: user_daily_readiness.</li>
 <li>Fase del ciclo menstrual, si la usuaria decide facilitarla, para ajustar la carga de entrenamiento. Es un campo opcional: dejarlo vacío no limita el uso de la app. (campo no expuesto en la versión publicada de la app; se documenta por existir en el modelo de datos) Campo: user_daily_readiness.menstrual_phase.</li>
 <li>Carga y fatiga fisiológica calculadas: ATL (carga aguda), CTL (carga crónica), TSB (balance de estrés), índice de fatiga por grupo muscular, carga neural semanal. Tabla: user_physiological_load.</li>
@@ -260,6 +262,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </table>
 </div>
 <p>Si completas el test y no eliges el tono neutro, al coach con IA le enviamos indicaciones de estilo sacadas de tu perfil (cómo hablarte), nunca tus respuestas ni tus puntuaciones.</p>
+<p>Si tu oposición aún no está en Trenzia, puedes dejarla pedida. Guardamos qué oposición has pedido, junto a tu cuenta, para valorar si la cargamos y avisarte si lo hacemos. Se borra cuando la cargamos o si borras tu cuenta; si quieres quitarla antes, escríbenos a <a href="mailto:privacidad@trenzia.es">privacidad@trenzia.es</a>.</p>
 <h3 id="datos-técnicos-y-de-analítica">3.5 Datos técnicos y de analítica</h3>
 <div class="tabla" role="region" aria-label="3.5 Datos técnicos y de analítica" tabindex="0">
 <table>
@@ -305,6 +308,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tbody>
 </table>
 </div>
+<p>Si aceptas la analítica, en Android guardamos también el código de la campaña por la que instalaste la app.</p>
 <h3 id="datos-de-suscripción-y-pago">3.6 Datos de suscripción y pago</h3>
 <p>Trenzia se descarga gratis y tiene una versión gratuita. Algunas funciones requieren una suscripción de pago, que se gestiona a través de las plataformas de Apple y Google. Quienes participaron en la prueba cerrada conservan su acceso gratuito en las condiciones del apartado 9.2 de los términos de uso.</p>
 <ul>
@@ -414,8 +418,8 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </tr>
 <tr class="even">
 <td>8</td>
-<td>Garantizar la seguridad, prevenir el abuso, controlar el coste de la IA, corregir errores de la app y llevar estadísticas internas del servicio: cifras de conjunto, como cuántos planes se generan o cuántas marcas se registran, que salen de contar los datos que ya tratamos para darte el servicio, sin crear perfiles ni tomar decisiones sobre ti</td>
-<td>Logs técnicos, ai_usage_log y diagnóstico de errores (3.5)</td>
+<td>Garantizar la seguridad, prevenir el abuso, controlar el coste de la IA, corregir errores de la app y llevar estadísticas internas del servicio: cifras de conjunto, como cuántos planes se generan o cuántas marcas se registran, que salen de contar los datos que ya tratamos para darte el servicio, sin crear perfiles ni tomar decisiones sobre ti Guardamos por dónde nos conociste: el código del enlace por el que llegaste, si lo trae, o tu respuesta a la pregunta opcional del alta. Lo usamos solo para contar, en conjunto, qué canales traen a quien sigue con Trenzia.</td>
+<td>Logs técnicos, ai_usage_log y diagnóstico de errores (3.5); por dónde nos conociste (3.1)</td>
 <td>Interés legítimo — art. 6.1.f</td>
 </tr>
 <tr class="odd">
@@ -491,6 +495,12 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Tu consentimiento (art. 6.1.a del RGPD y art. 21 de la LSSI). Puedes retirarlo cuando quieras con el enlace «Darme de baja» de cada correo o escribiendo a <a href="mailto:privacidad@trenzia.es">privacidad@trenzia.es</a>; la baja es inmediata</td>
 </tr>
 <tr class="odd">
+<td>21</td>
+<td>Guardar la oposición que has pedido cuando aún no está en Trenzia, para valorar si la cargamos y avisarte si lo hacemos (3.4)</td>
+<td>La oposición que has pedido, junto a tu cuenta</td>
+<td>La ejecución del contrato, para prestarte el servicio que pides (art. 6.1.b del RGPD). Sin IA</td>
+</tr>
+<tr class="even">
 <td>23</td>
 <td>Responder, a mano y en la misma publicación, a quien pide ayuda en público con sus pruebas físicas (3.13)</td>
 <td>El enlace a tu publicación y una frase de ella</td>
@@ -793,6 +803,14 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Mientras sigas apuntado. Si no confirmas el alta, se borra a los 7 días. Si te das de baja, guardamos tu correo en una lista para no volver a escribirte y, durante 3 años, la prueba de tu consentimiento y de tu baja (fechas y versión del texto)</td>
 </tr>
 <tr class="even">
+<td>Cuenta sin prueba ni pago e inactiva</td>
+<td>Si no empiezas la prueba ni te suscribes y no entras en Trenzia durante 12 meses, borramos tu cuenta y sus datos. Te avisamos por correo 30 días antes para que, si quieres conservarla, solo tengas que entrar</td>
+</tr>
+<tr class="odd">
+<td>Oposición que has pedido y aún no está en Trenzia (finalidad 21)</td>
+<td>Se borra cuando la cargamos o si borras tu cuenta; si quieres quitarla antes, escríbenos a privacidad@trenzia.es</td>
+</tr>
+<tr class="even">
 <td>Enlace y frase de una publicación pública (finalidad 23)</td>
 <td>7 días como máximo, se haya respondido o no</td>
 </tr>
@@ -913,7 +931,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Versión 1.15.1 (14 de diciembre de 2026): se añaden los vídeos que decidas enviar a tu preparador para que te corrija la técnica, con su permiso aparte, el aviso al preparador y sus plazos de borrado (apartados 3.7, 3.10, 4, 5 y 6).</li>
 <li>Versión 1.15.2 (15 de diciembre de 2026): se explica que tu preparador ve una valoración automática de cómo vas, calculada por Trenzia a partir de tus marcas, y que puede apuntar notas privadas sobre tu entrenamiento, que se borran como máximo 30 días después de que dejes de compartir tus marcas con él (apartado 3.10).</li>
 <li>Versión 1.15.3 (25 de diciembre de 2026): si pides ayuda en público en una red social con tus pruebas físicas, puede que te respondamos allí; guardamos el enlace y una frase, como mucho 7 días, con ayuda de un asistente de IA para encontrar las publicaciones (apartados 3.12, 4, 5 y 6).</li>
-<li>Versión 1.16 ([FECHA DE PUBLICACIÓN]): algunas funciones pasan a requerir una suscripción de pago, que se gestiona a través de Apple, Google y RevenueCat (apartados 3.6 y 5); la prueba cerrada terminó el 27 de noviembre de 2026 y la lista de probadores, incluida la lista de espera, ya no admite altas nuevas (apartados 2, 3.8, 4 y 6); se añade el comentario voluntario tras tu examen y, si das permiso, la publicación de tu testimonio con tu nombre de pila y tu oposición en la web y en redes, sin anuncios (apartados 3.9, 4, 5, 5.1, 6 y 8); se detallan los correos de aviso de renovación y de cambios en las funciones de pago, y se añade el envío de novedades de Trenzia con baja en cada correo (apartados 3.6, 4, 5 y 6); se añade el nombre de pila opcional, con su finalidad, su conservación y su exportación (apartados 3.1, 4, 5, 6 y 8); se añaden los correos para ayudarte a empezar (apartados 4, 5 y 6); se añade la copia temporal de los datos que usamos para preparar tu plan, que se borra al aplicarlo y, en todo caso, a las 3 semanas (apartado 6); se añade el boletín de Trenzia, al que te puedes apuntar en la web, con su base (tu consentimiento), su conservación y su proveedor (Resend) (apartados 3.12, 4, 5 y 6); se aclara que, si haces el test de personalidad y no eliges el tono neutro, al coach con IA solo le enviamos indicaciones de estilo (cómo hablarte), nunca tus respuestas ni tus puntuaciones (apartado 3.4); se corrige la descripción del cuestionario de personalidad (120 preguntas, con rasgos y facetas) (apartado 3.4); se añade la valoración «¿Te ha servido?» del entrenador IA (apartados 3.4, 5 y 6); se renumera el apartado de respuestas en redes (antes 3.12, ahora 3.13; finalidad 16, ahora 23) y se precisa en la fila de Anthropic que esas publicaciones pueden llevar el nombre de quien publica.</li>
+<li>Versión 1.16 ([FECHA DE PUBLICACIÓN]): algunas funciones pasan a requerir una suscripción de pago, que se gestiona a través de Apple, Google y RevenueCat (apartados 3.6 y 5); la prueba cerrada terminó el 27 de noviembre de 2026 y la lista de probadores, incluida la lista de espera, ya no admite altas nuevas (apartados 2, 3.8, 4 y 6); se añade el comentario voluntario tras tu examen y, si das permiso, la publicación de tu testimonio con tu nombre de pila y tu oposición en la web y en redes, sin anuncios (apartados 3.9, 4, 5, 5.1, 6 y 8); se detallan los correos de aviso de renovación y de cambios en las funciones de pago, y se añade el envío de novedades de Trenzia con baja en cada correo (apartados 3.6, 4, 5 y 6); se añade el nombre de pila opcional, con su finalidad, su conservación y su exportación (apartados 3.1, 4, 5, 6 y 8); se añaden los correos para ayudarte a empezar (apartados 4, 5 y 6); se añade la copia temporal de los datos que usamos para preparar tu plan, que se borra al aplicarlo y, en todo caso, a las 3 semanas (apartado 6); se añade el boletín de Trenzia, al que te puedes apuntar en la web, con su base (tu consentimiento), su conservación y su proveedor (Resend) (apartados 3.12, 4, 5 y 6); se aclara que, si haces el test de personalidad y no eliges el tono neutro, al coach con IA solo le enviamos indicaciones de estilo (cómo hablarte), nunca tus respuestas ni tus puntuaciones (apartado 3.4); se corrige la descripción del cuestionario de personalidad (120 preguntas, con rasgos y facetas) (apartado 3.4); se añade la valoración «¿Te ha servido?» del entrenador IA (apartados 3.4, 5 y 6); se añaden la oposición que puedes dejar pedida y el borrado de las cuentas sin prueba ni pago que llevan 12 meses sin entrar (apartados 3.4, 4 y 6); se precisa que en el registro de cada sesión guardamos la zona del cuerpo donde marcas molestia o dolor (apartado 3.3); se añade que guardamos por dónde nos conociste, solo para contar en conjunto qué canales traen usuarios (apartados 3.1 y 4); se renumera el apartado de respuestas en redes (antes 3.12, ahora 3.13; finalidad 16, ahora 23) y se precisa en la fila de Anthropic que esas publicaciones pueden llevar el nombre de quien publica.</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contacto</h2>
