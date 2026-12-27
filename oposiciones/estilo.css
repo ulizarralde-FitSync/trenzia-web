@@ -38,7 +38,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
 
 /* Comillas colgadas: un párrafo que empieza con «» deja el texto alineado (Safari; el resto lo ignora). */
-p,li{hanging-punctuation:first}.volver{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:0 0 12px}
+p,li{hanging-punctuation:first}
+.volver{display:inline-block;font-size:14px;color:var(--muted);text-decoration:none;margin:0 0 12px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}
 h1 em{font-style:normal;color:var(--o)}
 .lead{font-size:18px;color:var(--soft);margin:0 0 24px}
