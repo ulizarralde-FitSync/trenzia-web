@@ -105,7 +105,7 @@
     const botones = document.querySelectorAll("#elegir button");
     botones.forEach((b) => (b.disabled = true));
     try {
-      const r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ accion, id: Number(id), t }) });
+      const r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ accion, id: /^\d+$/.test(id) ? Number(id) : id, t }) });
       const d = await r.json().catch(() => ({}));
       switch (d.estado) {
         case "baja":
