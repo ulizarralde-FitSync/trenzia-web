@@ -49,7 +49,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </header>
 <main>
 <h1>Politique de confidentialité de Trenzia</h1>
-<p><strong>Dernière mise à jour : [DATE DE PUBLICATION] · Version 1.16</strong></p>
+<p><strong>Dernière mise à jour : [DATE DE LA 1.18] · Version 1.18</strong></p>
 <p>Ceci est une traduction à titre informatif. En cas de différence, la version espagnole prévaut, sans limiter les droits que la loi de ton pays te reconnaît.</p>
 <h2 id="responsable-del-tratamiento">1. Responsable du traitement</h2>
 <div class="tabla" role="region" aria-label="1. Responsable du traitement" tabindex="0">
@@ -155,6 +155,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </table>
 </div>
 <p>Nous conservons la façon dont tu nous as connus : le code du lien par lequel tu es arrivé, s'il en contient un, ou ta réponse à la question facultative de l'inscription. Nous l'utilisons uniquement pour compter, de façon globale, quels canaux amènent les personnes qui continuent avec Trenzia.</p>
+<p>Si tu arrives par le lien d'invitation d'une autre personne ou si tu saisis son code à l'inscription, nous conservons qui t'a invité pour attribuer la récompense du programme « Invite un camarade ». À la personne qui invite, nous disons seulement combien de personnes venues par son lien se sont abonnées, jamais qui. Les conditions figurent dans le <a href="https://trenzia.es/invita.html">règlement du programme</a> (en espagnol).</p>
 <h3 id="datos-de-perfil-físico-y-personal">3.2 Données de profil physique et personnel</h3>
 <div class="tabla" role="region" aria-label="3.2 Données de profil physique et personnel" tabindex="0">
 <table>
@@ -202,7 +203,8 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <ul>
 <li>Les performances et résultats aux épreuves physiques (P1–P8) : valeur obtenue à chaque épreuve, conditions de réalisation, protocole suivi, historique des évaluations et simulations complètes de concours. Tables : user_tests, user_test_state, user_test_evaluations, simulacros.</li>
 <li>Les enregistrements des séances d'entraînement : exercices réalisés, séries, répétitions, charges, RIR, effort ressenti (RPE), durée, incidents et notes libres écrites par l'utilisateur. Table : session_logs.</li>
-<li>Dans l'enregistrement de chaque séance, nous conservons aussi la zone du corps où tu signales une gêne ou une douleur, à partir d'une liste fixe. Nous l'utilisons pendant 7 jours pour ne pas augmenter la charge sur cette zone, et elle est conservée avec la séance tant que tu as ton compte.</li>
+<li>Dans l'enregistrement de chaque séance, nous conservons aussi la zone du corps où tu signales une gêne ou une douleur, à partir d'une liste fixe. Nous l'utilisons pour ne pas solliciter à nouveau cette zone de la même façon tant que tu ne nous as pas dit que la douleur a disparu (au minimum 72 heures, ou 7 jours s'il reste plus d'un mois avant ton épreuve) et, si la douleur revient, pour mettre cette zone en pause et te demander de consulter un professionnel de santé. Elle est conservée avec la séance tant que tu as ton compte.</li>
+<li>Si tu signales une douleur, nous conservons aussi, dans l'enregistrement de la séance, son intensité de 0 à 10 et si elle est apparue d'un coup ou modifie ta façon de bouger. Nous l'utilisons pour arrêter l'exercice et ne pas solliciter à nouveau cette zone tant que tu as mal, et ces informations sont conservées avec la séance tant que tu as ton compte.</li>
 <li>Le suivi quotidien de bien-être : heures et qualité du sommeil, stress ressenti, niveau et zones de courbatures/douleurs musculaires, score de nutrition, variabilité de la fréquence cardiaque (VFC/RMSSD), fréquence cardiaque au repos et score de forme calculé. Table : user_daily_readiness.</li>
 <li>La phase du cycle menstruel, si l'utilisatrice décide de la fournir, pour ajuster la charge d'entraînement. C'est un champ facultatif : le laisser vide ne limite pas l'utilisation de l'app. (champ non affiché dans la version publiée de l'app ; il est documenté parce qu'il existe dans le modèle de données) Champ : user_daily_readiness.menstrual_phase.</li>
 <li>La charge et la fatigue physiologiques calculées : ATL (charge aiguë), CTL (charge chronique), TSB (équilibre de stress), indice de fatigue par groupe musculaire, charge neurale hebdomadaire. Table : user_physiological_load.</li>
@@ -507,6 +509,12 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Conserver le concours que tu as demandé quand il n'est pas encore dans Trenzia, pour étudier si nous l'ajoutons et te prévenir si nous le faisons (3.4)</td>
 <td>Le concours que tu as demandé, avec ton compte</td>
 <td>L'exécution du contrat, pour te fournir le service que tu demandes (art. 6.1.b du RGPD). Sans IA</td>
+</tr>
+<tr class="even">
+<td>22</td>
+<td>Attribuer à la personne qui invite la récompense du programme « Invite un camarade » (3.1)</td>
+<td>Qui t'a invité, si tu es arrivé par son lien ou si tu as saisi son code à l'inscription ; à la personne qui invite, nous disons seulement combien de personnes venues par son lien se sont abonnées, jamais qui</td>
+<td>Pour la personne qui invite, l'exécution du contrat, selon le règlement du programme (art. 6.1.b du RGPD) ; pour la personne qui arrive par le lien ou saisit le code, notre intérêt légitime à attribuer la récompense à celle qui l'a invitée (art. 6.1.f du RGPD). Sans IA</td>
 </tr>
 <tr class="even">
 <td>23</td>
@@ -819,6 +827,10 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Supprimé quand nous l'ajoutons ou si tu supprimes ton compte ; si tu veux le retirer avant, écris-nous à <a href="mailto:privacidad@trenzia.es">privacidad@trenzia.es</a></td>
 </tr>
 <tr class="even">
+<td>Qui t'a invité, dans « Invite un camarade » (finalité 22)</td>
+<td>Pendant la durée du programme et 1 an de plus, pour traiter les réclamations</td>
+</tr>
+<tr class="even">
 <td>Lien et phrase d'une publication publique (finalité 23)</td>
 <td>7 jours au maximum, que nous ayons répondu ou non</td>
 </tr>
@@ -941,6 +953,8 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Version 1.15.2 (15 décembre 2026) : il est expliqué que ton préparateur voit une évaluation automatique de ta progression, calculée par Trenzia à partir de tes performances, et qu'il peut noter des remarques privées sur ton entraînement, effacées au plus tard 30 jours après que tu arrêtes de partager tes performances avec lui (article 3.10).</li>
 <li>Version 1.15.3 (25 décembre 2026) : si tu demandes publiquement de l'aide pour tes épreuves sportives sur un réseau social, nous pouvons te répondre là-bas ; nous gardons le lien et une phrase, 7 jours au maximum, avec l'aide d'un assistant d'IA pour trouver les publications (articles 3.12, 4, 5 et 6).</li>
 <li>Version 1.16 ([DATE DE PUBLICATION]) : certaines fonctions nécessitent désormais un abonnement payant, géré via Apple, Google et RevenueCat (articles 3.6 et 5) ; le test fermé a pris fin le 27 novembre 2026 et la liste des testeurs, y compris la liste d'attente, n'accepte plus de nouvelles inscriptions (articles 2, 3.8, 4 et 6) ; ajout du commentaire facultatif après ton examen et, si tu donnes ton autorisation, de la publication de ton témoignage avec ton prénom et ton concours sur le site et les réseaux, sans publicité (articles 3.9, 4, 5, 5.1, 6 et 8) ; précisions sur les e-mails d'avis de renouvellement et de changements dans les fonctions payantes, et ajout de l'envoi des nouveautés de Trenzia avec désinscription dans chaque e-mail (articles 3.6, 4, 5 et 6) ; ajout du prénom facultatif, avec sa finalité, sa conservation et son export (articles 3.1, 4, 5, 6 et 8) ; ajout des e-mails pour t'aider à démarrer (articles 4, 5 et 6) ; ajout de la copie temporaire des données que nous utilisons pour préparer ton plan, supprimée quand il est appliqué et, en tout état de cause, au bout de 3 semaines (article 6) ; ajout de la newsletter de Trenzia, à laquelle tu peux t'inscrire sur le site, avec sa base (ton consentement), sa conservation et son fournisseur (Resend) (articles 3.12, 4, 5 et 6) ; il est précisé que, si tu fais le test de personnalité et ne choisis pas le ton neutre, nous n'envoyons au coach IA que des indications de style (comment te parler), jamais tes réponses ni tes scores (article 3.4) ; la description du questionnaire de personnalité est corrigée (120 questions, avec traits et facettes) (article 3.4) ; ajout de l'évaluation « Ça t'a aidé ? » du coach IA (articles 3.4, 5 et 6) ; ajout du concours que tu peux demander et de la suppression des comptes sans essai ni paiement qui ne se sont pas connectés depuis 12 mois (articles 3.4, 4 et 6) ; il est précisé que, dans l'enregistrement de chaque séance, nous conservons la zone du corps où tu signales une gêne ou une douleur (article 3.3) ; ajout de la conservation de la façon dont tu nous as connus, uniquement pour compter de façon globale quels canaux amènent des utilisateurs (articles 3.1 et 4) ; l'article sur les réponses sur les réseaux sociaux est renuméroté (avant 3.12, maintenant 3.13 ; finalité 16, maintenant 23) et la ligne d'Anthropic précise que ces publications peuvent comporter le nom de la personne qui publie.</li>
+<li>Version 1.17 ([DATE DE PUBLICATION]) : ajout du programme « Invite un camarade » : si tu arrives par le lien d'une autre personne ou si tu saisis son code à l'inscription, nous conservons qui t'a invité pour lui attribuer sa récompense (articles 3.1, 4 et 6).</li>
+<li>Version 1.18 ([DATE DE LA 1.18]) : si tu signales une douleur pendant une séance, nous conservons aussi son intensité de 0 à 10 et si elle est apparue d'un coup ou modifie ta façon de bouger ; la zone est utilisée pour ne pas la solliciter à nouveau tant que tu as mal et, si la douleur revient, pour la mettre en pause (article 3.3) ; il est aussi précisé que les vidéos envoyées au préparateur ont leur son.</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contact</h2>
