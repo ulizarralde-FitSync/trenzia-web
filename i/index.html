@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<meta name="robots" content="noindex">
+<title>Te han invitado a Trenzia</title>
+<meta name="description" content="Te han invitado a Trenzia, el plan para tus pruebas físicas.">
+<!-- Página de paso para la biografía de Instagram y TikTok (embudo, 14/12): en el iPhone
+     o el Android redirige a su tienda con la campaña; en el ordenador se queda. Sin indexar
+     y fuera del sitemap. Se sirve en /descarga y en /descarga.html: rutas absolutas. -->
+<style>
+ /* Paleta V2 (web-68). Ver ESTILO.md. */
+ @font-face{font-family:Inter;src:url(/fuentes/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}@font-face{font-family:Poppins;src:url(/fuentes/poppins-latin-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{color-scheme:dark;--o:#FF5A1F;--k:#0B0C0E;--txt:#FAFAFA;--muted:#9A9FA8;--line:#5B6068}
+h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:700}
+ *{box-sizing:border-box}
+ body{margin:0;font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--k);color:var(--txt);line-height:1.6}
+ main{max-width:720px;margin:0 auto;padding:24px 20px 48px}
+  h1{font-size:34px;line-height:1.2;margin:0 0 16px}
+ p.lead{font-size:19px;color:var(--muted);margin:0 0 32px}
+ /* Botón principal: relleno naranja y texto tinta */
+ .tiendas{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0 0 24px}
+ .tiendas a{display:inline-block;line-height:0;border-radius:6px}
+ .tiendas a:focus-visible{outline:2px solid var(--txt);outline-offset:3px}
+ .tiendas img{display:block;height:auto}
+ .cta{display:inline-block;background:var(--o);color:var(--k);text-decoration:none;font-weight:700;font-size:19px;border-radius:999px;padding:13px 26px;margin:0 12px 16px 0}
+ .cta:focus-visible{outline:2px solid var(--txt);outline-offset:3px}
+ .otro:focus-visible{outline:2px solid var(--txt);outline-offset:3px}
+ .otro{color:var(--txt);font-size:17px}
+ footer{border-top:1px solid var(--line);padding-top:24px;margin-top:48px;font-size:14px;color:var(--muted)}
+ footer a{color:var(--txt);margin-right:18px;display:inline-block;padding:12px 0}
+ .codigo{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:32px;font-weight:700;letter-spacing:4px;margin:4px 0 12px;color:var(--o)}
+</style>
+<link rel="stylesheet" href="/cabecera.css">
+</head>
+<body>
+<main>
+ <header class="cab">
+ <a class="logo" href="/" aria-label="Trenzia, portada"><img class="simbolo" src="/logo.svg" alt="" width="37" height="32"><img class="completo" src="/lockup.svg" alt="" width="161" height="32"></a>
+ <nav aria-label="Principal">
+ <a class="enlace" href="/">Inicio</a>
+ <a class="enlace" href="/oposiciones/">Oposiciones</a>
+ <a class="enlace" href="/preparadores.html">Preparadores</a>
+ </nav>
+ </header>
+ <h1>Te han invitado a Trenzia</h1>
+ <p class="lead">Tus pruebas físicas, en un plan hasta tu examen. Gratis para empezar.</p>
+ <div id="con-codigo" hidden>
+  <p>Tu código de invitación:</p>
+  <p class="codigo" id="codigo" lang="zxx"></p>
+  <p id="aviso-ios">Si tienes iPhone o iPad, escríbelo al abrir la app, en «¿Cómo nos conociste?».</p>
+ </div>
+ <p class="tiendas">
+  <a href="https://apps.apple.com/app/id6794259784" rel="noopener" data-tienda="app_store"><img src="/img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play"><img src="/img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
+ </p>
+ <p><a class="otro" href="/invita.html">Bases de «Invita a tu compañero»</a></p>
+ <p><a class="otro" href="/">Conoce Trenzia en la portada</a></p>
+ <footer>
+  <p>
+   <a href="/privacidad.html">Política de privacidad</a>
+   <a href="/terminos.html">Términos de uso</a>
+   <a href="/aviso-legal.html">Aviso legal</a>
+   <a href="/accesibilidad.html">Accesibilidad</a>
+  </p>
+  <p>Contacto: <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a></p>
+ </footer>
+</main>
+<script>
+/*
+ * Invitación (encargo de Code servidor, 20/12): trenzia.es/i/<código>.
+ * La web es estática: /i/<código> lo sirve 404.html, que salta aquí con ?c=<código>.
+ * Código: 8 de [a-z2-9]. En Google Play va en el referrer (utm_source=inv-<código>), que la app
+ * guarda con guardar_origen; en la App Store, como campaña (ct) y bien visible para escribirlo
+ * en la pregunta de origen. Sin cookies, sin guardar nada y sin analítica en esta página.
+ */
+(function () {
+  var c = new URLSearchParams(location.search).get("c") || "";
+  var m = location.pathname.match(/^\/i\/([a-z2-9]{8})\/?$/);
+  if (m) c = m[1];
+  c = c.toLowerCase();
+  if (!/^[a-z2-9]{8}$/.test(c)) return;
+  var origen = "inv-" + c;
+  document.getElementById("codigo").textContent = c.toUpperCase();
+  document.getElementById("con-codigo").hidden = false;
+  var ua = navigator.userAgent || "";
+  var android = /Android/.test(ua);
+  if (android) document.getElementById("aviso-ios").hidden = true;
+  var play = document.querySelector("a[data-tienda=google_play]");
+  var u = new URL(play.href);
+  u.searchParams.set("referrer", "utm_source=" + origen);
+  play.href = u.toString();
+  document.querySelector("a[data-tienda=app_store]").href = "https://apps.apple.com/app/apple-store/id6794259784?pt=129216101&ct=" + origen + "&mt=8";
+})();
+</script>
+</body>
+</html>
