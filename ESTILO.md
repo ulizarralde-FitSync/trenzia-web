@@ -130,6 +130,7 @@ Tokens de la app rediseñada (`producto/rediseno-T-170/`), en el `<style>` de `i
 - No borres ni cambies el archivo `CNAME`: sin él, trenzia.es deja de funcionar.
 - `probar.html`, `probar-confirmar.html`, `probar-gestionar.html` y `opinion.html` recogen datos de personas y hablan con el servidor. Si necesitas tocarlas, avisa antes.
 - Si añades o cambias una página pública, añádela o sube su fecha (`lastmod`) en `sitemap.xml`.
+- **Páginas legales con los datos del titular** (privacidad, términos y aviso legal, en todos los idiomas): siempre con `<meta name="robots" content="noindex">` dentro del `<head>` y **fuera de `sitemap.xml`**. No se bloquean en `robots.txt`, para que el buscador pueda leer la etiqueta. Siguen publicadas y enlazadas desde la web, la app y las fichas de las tiendas. Decisión de Urko (28/12), con visto bueno del asesor legal; primera vez en el #157.
 - En el Pull Request, pon capturas en móvil y en ordenador.
 
 ## Pendiente
