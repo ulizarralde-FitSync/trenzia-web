@@ -48,7 +48,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </header>
 <main>
 <h1>Informativa sulla privacy di Trenzia</h1>
-<p><strong>Ultimo aggiornamento: [DATA DELLA 1.18] · Versione 1.18</strong></p>
+<p><strong>Ultimo aggiornamento: [DATA DELLA 1.19] · Versione 1.19</strong></p>
 <p>Questa è una traduzione a titolo informativo. In caso di differenze prevale la versione spagnola, senza limitare i diritti che la legge del tuo Paese ti riconosce.</p>
 <h2 id="responsable-del-tratamiento">1. Titolare del trattamento</h2>
 <div class="tabla" role="region" aria-label="1. Titolare del trattamento" tabindex="0">
@@ -154,6 +154,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </table>
 </div>
 <p>Conserviamo da dove ci hai conosciuto: il codice del link da cui sei arrivato, se lo contiene, o la tua risposta alla domanda facoltativa della registrazione. Lo usiamo solo per contare, in forma aggregata, quali canali portano chi continua con Trenzia.</p>
+<p>Se arrivi tramite il link di invito di un'altra persona o inserisci il suo codice durante la registrazione, conserviamo chi ti ha invitato per assegnare il premio del programma «Invita un compagno». A chi invita diciamo quante persone sono arrivate con il suo link e quante si sono abbonate, mai chi. Per dargli il premio usiamo lo store in cui paga l'abbonamento: se paga con l'App Store, gli inviamo un codice Apple; se paga con Google Play, chiediamo a Google di rinviare il suo prossimo addebito. Perché uno stesso abbonamento non dia due premi, conserviamo un'impronta cifrata del numero di acquisto, che non permette di sapere chi sei senza i nostri registri. Le condizioni sono nel <a href="https://trenzia.es/it/invita.html">regolamento del programma</a>.</p>
 <h3 id="datos-de-perfil-físico-y-personal">3.2 Dati del profilo fisico e personale</h3>
 <div class="tabla" role="region" aria-label="3.2 Dati del profilo fisico e personale" tabindex="0">
 <table>
@@ -228,7 +229,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tbody>
 <tr class="odd">
 <td>Conversazioni con il coach IA</td>
-<td>Testo integrale dei messaggi inviati e delle risposte generate</td>
+<td>Testo integrale dei messaggi inviati e delle risposte generate. Se segnali un messaggio del coach dall'app, riceviamo in un'email interna quel messaggio e un frammento della conversazione di massimo 200 caratteri per esaminarlo. Non lo usiamo per nient'altro e lo cancelliamo una volta risolta la segnalazione, al più tardi dopo 30 giorni.</td>
 <td>coach_conversations, coach_messages</td>
 </tr>
 <tr class="even">
@@ -261,7 +262,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Se tocchi «Ti è stato utile?» in una risposta del coach o nel tuo riepilogo settimanale, conserviamo la tua risposta (sì o no), a quale messaggio o riepilogo si riferisce e il tono del coach che avevi impostato. La usiamo per proporti un altro tono se uno non ti è utile. Non conserviamo il testo del messaggio e non viene inviata all'IA.</td>
 <td>coach_feedback</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Documenti PDF delle tabelle</td>
 <td>Bandi ufficiali che l'utente carica perché l'IA estragga le tabelle dei punteggi. Sono documenti pubblici, non personali</td>
 <td>Bucket bareme_pdfs + bareme_extraction_jobs</td>
@@ -293,23 +294,23 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Statistiche del sito trenzia.es (senza cookie)</td>
 <td>Quando visiti trenzia.es contiamo quali pagine vengono viste, da quale link arrivi (per esempio, il codice di un'accademia), se usi il calcolatore di un concorso e se alla fine ti iscrivi alla prova. Lo facciamo con PostHog, con i dati nell'Unione europea, senza cookie e senza salvare nulla nel tuo browser. Per non contare due volte la stessa visita nello stesso giorno, i server di PostHog calcolano un codice non reversibile a partire dal tuo indirizzo IP, dal tuo browser e da un valore che cambia ogni giorno e viene cancellato alla fine della giornata. L'IP non viene conservato. Non registriamo il tuo nome, la tua email né i risultati che scrivi nel calcolatore. Se il tuo browser invia il segnale Global Privacy Control o «Do Not Track», non misuriamo nulla.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Token delle notifiche push</td>
 <td>Identificativo che Firebase Cloud Messaging assegna al dispositivo per poter consegnare i promemoria. Campi users.expo_push_token, push_platform, push_token_updated_at</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Preferenze di notifica e di voce</td>
 <td>users.notifications_enabled, notifications_preferences, voice_settings</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Consumo di IA</td>
 <td>Funzione chiamata, numero di token e costo stimato, per controllare la spesa e applicare limiti. Tabella ai_usage_log</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Diagnosi degli errori</td>
 <td>Quando l'app si chiude in modo inatteso o va in errore, a Sentry vengono inviati il report tecnico dell'errore, il modello e il sistema operativo del dispositivo e la versione dell'app. In alcuni report, Sentry aggiunge un identificativo di installazione casuale non legato al tuo account. Non include la tua email, il tuo nome né il tuo identificativo utente, e il tuo indirizzo IP non viene conservato. Serve solo a correggere errori e non dipende dalla casella di analisi. Non usiamo Firebase Crashlytics né Firebase Performance</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Log tecnici del server</td>
 <td>Il nostro fornitore di infrastruttura (Supabase) genera automaticamente log di accesso che possono includere l'indirizzo IP e l'orario delle richieste, a fini di sicurezza e diagnosi</td>
 </tr>
@@ -403,7 +404,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tr class="even">
 <td>4</td>
 <td>Offrirti il coach IA conversazionale</td>
-<td>Messaggi della chat + contesto di profilo, piani e risultati (3.3, 3.4)</td>
+<td>Messaggi della chat + contesto di profilo, piani e risultati (3.3, 3.4); se segnali un messaggio, quel messaggio e un frammento della conversazione</td>
 <td>Consenso esplicito, art. 6.1.a e art. 9.2.a. L'uso del coach è facoltativo</td>
 </tr>
 <tr class="odd">
@@ -508,8 +509,14 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Il concorso che hai richiesto, insieme al tuo account</td>
 <td>L'esecuzione del contratto, per fornirti il servizio che chiedi (art. 6.1.b GDPR). Senza IA</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>22</td>
+<td>Assegnare a chi invita il premio del programma «Invita un compagno» (3.1)</td>
+<td>Chi ti ha invitato, se sei arrivato o arrivata tramite il suo link o hai inserito il suo codice durante la registrazione, e un'impronta cifrata del numero di acquisto; a chi invita diciamo quante persone sono arrivate con il suo link e quante si sono abbonate, mai chi</td>
+<td>Per chi invita, l'esecuzione del contratto, secondo il regolamento del programma (art. 6.1.b del GDPR); per chi arriva tramite il link o inserisce il codice, il nostro legittimo interesse a dare il premio a chi lo ha invitato e a evitare che un abbonamento conti due volte (art. 6.1.f del GDPR). Senza IA</td>
+</tr>
+<tr class="odd">
+<td>23</td>
 <td>Rispondere, a mano e nella stessa pubblicazione, a chi chiede aiuto in pubblico con le sue prove fisiche (3.13)</td>
 <td>Il link alla tua pubblicazione e una sua frase</td>
 <td>Il nostro legittimo interesse a far conoscere Trenzia a chi chiede aiuto (art. 6.1.f GDPR). Con IA, solo per trovare le pubblicazioni (Claude, di Anthropic); senza decisioni automatizzate</td>
@@ -674,152 +681,164 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Profilo di personalità (BFI-2)</td>
 <td>Cancellato subito, insieme al suo storico, quando lo chiedi dall'app</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Valutazioni del coach IA</td>
 <td>Finché non cancelli il tuo account</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Salute e infortuni (risposte e consenso)</td>
 <td>Finché non le cancelli da quella schermata o elimini il tuo account. Incluse nel download dei tuoi dati</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Copia temporanea per preparare il tuo piano</td>
 <td>Per preparare il tuo piano conserviamo per alcuni giorni una copia temporanea dei dati che usa (i tuoi risultati, gli infortuni che hai dichiarato e il tuo stile di allenamento). Viene cancellata quando il piano viene applicato e, in ogni caso, dopo 3 settimane</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Data e versione dell'avviso generale sulla salute e di ogni consenso accettato</td>
 <td>Finché l'account resta attivo, per poter dimostrare cosa hai accettato e quando</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Log tecnici del server (incluso l'IP)</td>
 <td>Secondo la configurazione del fornitore di infrastruttura (tra 1 e 90 giorni)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Analisi del prodotto (il nostro database e PostHog)</td>
 <td>12 mesi, poi cancellazione automatica</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Statistiche del sito (PostHog)</td>
 <td>12 mesi. L'IP non viene conservato e il codice giornaliero non è reversibile.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Report di errore (Sentry)</td>
 <td>30 giorni</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Registro del consumo di IA (ai_usage_log)</td>
 <td>24 mesi</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Dati di fatturazione e abbonamento</td>
 <td>Per la durata del rapporto e poi per il termine legale di prescrizione: 4 anni in materia fiscale e 6 anni secondo il Codice di commercio spagnolo</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Account inattivi</td>
 <td>Avviso via email dopo 24 mesi di inattività e cancellazione a 36 mesi</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Lista dei tester: iscrizioni non confermate</td>
 <td>Cancellate 90 giorni dopo l'iscrizione</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Lista dei tester: cancellazioni</td>
 <td>Cancellati 30 giorni dopo che ti sei cancellato</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Lista dei tester: lista d'attesa</td>
 <td>Gli stessi termini del resto della lista dei tester. La lista ha smesso di accettare iscrizioni il 27 novembre 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Lista dei tester: resto</td>
 <td>Cancellati 6 mesi dopo la fine della fase beta. Se sei diventato utente dell'app, i tuoi dati dell'app seguono i termini precedenti</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Commenti inviati dall'app</td>
 <td>Cancellati con il tuo account. In ogni caso, quelli inviati durante la fase beta vengono cancellati 6 mesi dopo la sua fine, e quelli successivi dopo 24 mesi</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Monitoraggio dell'uso durante la prova e l'accesso gratuito, e risposte ai questionari</td>
 <td>Cancellati con la tua iscrizione nella lista dei tester, negli stessi termini della lista</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Commento dopo l'esame (non pubblicato)</td>
 <td>Cancellato con il tuo account e, al più tardi, dopo 24 mesi</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Testimonianza pubblicata</td>
 <td>Finché non revochi il permesso o elimini il tuo account e, al massimo, 2 anni dalla pubblicazione. La rimuoviamo dal sito e dai nostri profili entro un massimo di 7 giorni. Non possiamo rimuovere le copie che altre persone abbiano fatto mentre era pubblicata. La prova del permesso e della sua revoca (data e versione, senza il testo) si conserva 3 anni</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Nome di battesimo</td>
 <td>Finché non lo cancelli in Profilo o elimini il tuo account</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Registro degli avvisi di rinnovo inviati</td>
 <td>Finché dura l'abbonamento e altri 3 anni, come prova dell'avviso</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Novità di Trenzia (finalità 17)</td>
 <td>Finché non ti cancelli dalle novità o elimini il tuo account. Se ti cancelli, conserviamo solo la tua email in una lista di esclusione per non scriverti più</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Email per aiutarti a iniziare (finalità 19)</td>
 <td>Finché non ti cancelli o elimini il tuo account. Se ti cancelli, conserviamo solo la tua email nella lista di esclusione (come per le novità)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Avvisi di sessione interrotta per dolore</td>
 <td>90 giorni da ogni avviso o 30 giorni dopo la revoca del permesso, se precedente</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Video inviati al preparatore</td>
 <td>90 giorni dal caricamento; al massimo 30 giorni dopo la revoca del permesso</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Correzioni del preparatore</td>
 <td>Finché dura il collegamento; cancellate quando lo revochi o elimini il tuo account</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Dati condivisi con il preparatore (risultati, sessioni, registro giornaliero)</td>
 <td>Condivisi finché dura il collegamento. Quando revochi il permesso, il preparatore smette subito di vederli</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Prova del consenso per il preparatore (versione, data, preparatore, ogni permesso e la sua revoca)</td>
 <td>Finché dura l'account e altri 3 anni, come prova che l'hai dato</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>File del piano caricato dal preparatore</td>
 <td>Cancellato alla conferma del piano convertito. Se non viene confermato, 30 giorni dopo il caricamento</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Piano convertito non confermato (bozza)</td>
 <td>30 giorni</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Piano convertito e confermato</td>
 <td>Finché il preparatore lo mantiene e il suo account è attivo; se lo cancella o chiude l'account, al massimo 30 giorni</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Registro delle letture dei piani (senza contenuto)</td>
 <td>12 mesi</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Prova della conferma del piano (preparatore, data, versione)</td>
 <td>Finché dura l'account del preparatore e altri 3 anni</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Newsletter di Trenzia (finalità 20)</td>
 <td>Finché resti iscritto. Se non confermi l'iscrizione, viene cancellata dopo 7 giorni. Se ti cancelli, conserviamo la tua email in una lista per non scriverti più e, per 3 anni, la prova del tuo consenso e della tua cancellazione (date e versione del testo)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Account senza prova né pagamento e inattivo</td>
 <td>Se non inizi la prova né ti abboni e non entri in Trenzia per 12 mesi, cancelliamo il tuo account e i suoi dati. Ti avvisiamo via email 30 giorni prima perché, se vuoi conservarlo, ti basti entrare</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Concorso che hai richiesto e che non è ancora in Trenzia (finalità 21)</td>
 <td>Viene cancellato quando lo carichiamo o se cancelli il tuo account; se vuoi toglierlo prima, scrivici a <a href="mailto:privacidad@trenzia.es">privacidad@trenzia.es</a></td>
 </tr>
 <tr class="odd">
-<td>Link e frase di una pubblicazione pubblica (finalità 22)</td>
+<td>Chi ti ha invitato, in «Invita un compagno» (finalità 22)</td>
+<td>Per la durata del programma e 1 anno in più, per gestire eventuali reclami</td>
+</tr>
+<tr class="even">
+<td>Impronta cifrata del numero di acquisto (finalità 22)</td>
+<td>Lo stesso periodo dei dati di fatturazione (6 anni secondo il Codice di commercio spagnolo), anche se cancelli il tuo account, senza il tuo nome né la tua email</td>
+</tr>
+<tr class="odd">
+<td>Messaggi del coach che segnali (finalità 4)</td>
+<td>Fino alla risoluzione della segnalazione, al massimo 30 giorni</td>
+</tr>
+<tr class="even">
+<td>Link e frase di una pubblicazione pubblica (finalità 23)</td>
 <td>Al massimo 7 giorni, che abbiamo risposto o no</td>
 </tr>
 </tbody>
@@ -943,6 +962,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Versione 1.15.4 (29 dicembre 2026): al punto 3.7 si chiarisce che i video che invii al tuo preparatore includono l'audio.</li>
 <li>Versione 1.16 ([DATA DI PUBBLICAZIONE]): alcune funzioni richiedono ora un abbonamento a pagamento, gestito tramite Apple, Google e RevenueCat (punti 3.6 e 5); la prova chiusa è terminata il 27 novembre 2026 e la lista dei tester, compresa la lista d'attesa, non accetta più nuove iscrizioni (punti 2, 3.8, 4 e 6); si aggiunge il commento facoltativo dopo il tuo esame e, se dai il permesso, la pubblicazione della tua testimonianza con il tuo nome di battesimo e il tuo concorso sul sito e sui social, senza pubblicità (punti 3.9, 4, 5, 5.1, 6 e 8); si dettagliano le email di avviso di rinnovo e di cambiamenti nelle funzioni a pagamento, e si aggiunge l'invio delle novità di Trenzia con cancellazione in ogni email (punti 3.6, 4, 5 e 6); si aggiunge il nome di battesimo facoltativo, con la sua finalità, la sua conservazione e la sua esportazione (punti 3.1, 4, 5, 6 e 8); si aggiungono le email per aiutarti a iniziare (punti 4, 5 e 6); si aggiunge la copia temporanea dei dati che usiamo per preparare il tuo piano, cancellata quando viene applicato e, in ogni caso, dopo 3 settimane (punto 6); si aggiunge la newsletter di Trenzia, a cui puoi iscriverti sul sito, con la sua base (il tuo consenso), la sua conservazione e il suo fornitore (Resend) (punti 3.12, 4, 5 e 6); si chiarisce che, se fai il test di personalità e non scegli il tono neutro, al coach con IA inviamo solo indicazioni di stile (come parlarti), mai le tue risposte né i tuoi punteggi (punto 3.4); si corregge la descrizione del questionario di personalità (120 domande, con tratti e sfaccettature) (punto 3.4); si aggiunge la valutazione «Ti è stato utile?» del coach IA (punti 3.4, 5 e 6); si aggiungono il concorso che puoi lasciare richiesto e la cancellazione degli account senza prova né pagamento che non entrano da 12 mesi (punti 3.4, 4 e 6); si precisa che nel registro di ogni sessione conserviamo la zona del corpo in cui segnali fastidio o dolore (punto 3.3); si aggiunge che conserviamo da dove ci hai conosciuto, solo per contare in forma aggregata quali canali portano utenti (punti 3.1 e 4); si rinumera il punto sulle risposte sui social network (prima 3.12, ora 3.13; finalità 16, ora 23) e si precisa nella riga di Anthropic che quelle pubblicazioni possono riportare il nome di chi pubblica.</li>
 <li>Versione 1.18 ([DATA DELLA 1.18]): se segnali dolore in una sessione, conserviamo anche quanto ti fa male da 0 a 10 e se è comparso all'improvviso o ti cambia il modo di muoverti, e la zona si usa per non caricarla di nuovo finché non ti fa più male e, se si ripete, per metterla in pausa (punto 3.3), e chiarisce che i video inviati al preparatore includono il loro audio.</li>
+<li>Versione 1.19 ([DATA DELLA 1.19]): si aggiunge il programma «Invita un compagno»: se arrivi tramite il link di un'altra persona o inserisci il suo codice durante la registrazione, conserviamo chi ti ha invitato per darle il premio, e un'impronta cifrata del numero di acquisto perché un abbonamento non conti due volte (punti 3.1, 4 e 6); e se segnali un messaggio del coach, lo esaminiamo e lo cancelliamo al più tardi dopo 30 giorni (punti 3, 4 e 6).</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contatto</h2>
