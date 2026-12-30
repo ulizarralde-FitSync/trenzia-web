@@ -154,7 +154,7 @@
  .cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
  html{scroll-padding-top:84px}
  /* Por debajo de 640 px la cabecera va en una línea (prueba de uso, 14/12): sin «Inicio» (lo hace el logo) y sin «Preparadores», que está en el pie de todas las páginas. */
- @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
+ @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href^="/?"],.cab nav a.enlace[href*="preparadores.html"]{display:none}}
  .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}
  .cab nav .boton{margin-left:4px;padding:10px 12px}
  .cab .largo{display:none}
