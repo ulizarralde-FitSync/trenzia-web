@@ -43,7 +43,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <main>
 <p lang="en" style="margin:0 0 8px;font-size:14px"><a href="/en/privacidad.html" hreflang="en">Read this in English</a></p>
 <h1>Política de Privacidad de Trenzia</h1>
-<p><strong>Última actualización: [FECHA DE LA 1.18] · Versión 1.18</strong></p>
+<p><strong>Última actualización: [FECHA DE LA 1.19] · Versión 1.19</strong></p>
 <h2 id="responsable-del-tratamiento">1. Responsable del tratamiento</h2>
 <div class="tabla" role="region" aria-label="1. Responsable del tratamiento" tabindex="0">
 <table>
@@ -148,6 +148,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 </table>
 </div>
 <p>Guardamos por dónde nos conociste: el código del enlace por el que llegaste, si lo trae, o tu respuesta a la pregunta opcional del alta. Lo usamos solo para contar, en conjunto, qué canales traen a quien sigue con Trenzia.</p>
+<p>Si entras con el enlace de invitación de otra persona o pones su código al darte de alta, guardamos quién te invitó para dar el premio del programa «Invita a tu compañero». A quien invita solo le contamos cuántas personas de su enlace se han suscrito, nunca quién. Para darle el premio usamos la tienda donde paga su suscripción: si paga en App Store, le enviamos un código de Apple; si paga en Google Play, pedimos a Google que retrase su próximo cobro. Para que una misma suscripción no dé dos premios, guardamos una huella cifrada del número de compra, que no permite saber quién eres sin nuestros registros. Las condiciones están en las <a href="https://trenzia.es/invita.html">bases del programa</a>.</p>
 <h3 id="datos-de-perfil-físico-y-personal">3.2 Datos de perfil físico y personal</h3>
 <div class="tabla" role="region" aria-label="3.2 Datos de perfil físico y personal" tabindex="0">
 <table>
@@ -222,7 +223,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tbody>
 <tr class="odd">
 <td>Conversaciones con el entrenador IA</td>
-<td>Texto íntegro de los mensajes enviados y de las respuestas generadas</td>
+<td>Texto íntegro de los mensajes enviados y de las respuestas generadas. Si reportas un mensaje del coach desde la app, recibimos en un correo interno ese mensaje y un trozo de la conversación de hasta 200 caracteres para revisarlo. No lo usamos para nada más y lo borramos al resolverlo, como mucho a los 30 días.</td>
 <td>coach_conversations, coach_messages</td>
 </tr>
 <tr class="even">
@@ -255,7 +256,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Si pulsas «¿Te ha servido?» en una respuesta del coach o en tu resumen semanal, guardamos tu respuesta (sí o no), a qué mensaje o resumen corresponde y el tono del coach que tenías puesto. Lo usamos para proponerte otro tono si uno no te sirve. No guardamos el texto del mensaje y no se envía a la IA.</td>
 <td>coach_feedback</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Documentos PDF de baremos</td>
 <td>Convocatorias oficiales que el usuario sube para que la IA extraiga las tablas de puntuación. Son documentos públicos, no personales</td>
 <td>Bucket bareme_pdfs + bareme_extraction_jobs</td>
@@ -287,23 +288,23 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Estadísticas de la web trenzia.es (sin cookies)</td>
 <td>Cuando visitas trenzia.es contamos qué páginas se ven, desde qué enlace llegas (por ejemplo, el código de una academia), si usas la calculadora de una oposición y si terminas apuntándote a la prueba. Lo hacemos con PostHog, con los datos en la Unión Europea, sin cookies y sin guardar nada en tu navegador. Para no contar dos veces la misma visita en un día, los servidores de PostHog calculan un código que no se puede revertir a partir de tu dirección IP, tu navegador y un valor que cambia cada día y se borra al terminar ese día. La IP no se guarda. No registramos tu nombre, tu correo ni las marcas que escribes en la calculadora. Si tu navegador envía la señal Global Privacy Control o «No rastrear», no medimos nada.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Token de notificaciones push</td>
 <td>Identificador que asigna Firebase Cloud Messaging al dispositivo, para poder entregar recordatorios. Campos users.expo_push_token, push_platform, push_token_updated_at</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Preferencias de notificación y de voz</td>
 <td>users.notifications_enabled, notifications_preferences, voice_settings</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Consumo de IA</td>
 <td>Función invocada, número de tokens y coste estimado, para controlar el gasto y aplicar límites. Tabla ai_usage_log</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Diagnóstico de errores</td>
 <td>Cuando la app se cierra de forma inesperada o falla, se envía a Sentry el informe técnico del fallo, el modelo y sistema operativo del dispositivo y la versión de la app. En algunos informes de fallo, Sentry añade un identificador aleatorio de instalación que no está ligado a tu cuenta. No incluye tu correo, tu nombre ni tu identificador de usuario, y no se guarda tu dirección IP. Sirve solo para corregir errores y no depende de la casilla de analítica. No usamos Firebase Crashlytics ni Firebase Performance</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Registros técnicos del servidor</td>
 <td>Nuestro proveedor de infraestructura (Supabase) genera automáticamente logs de acceso que pueden incluir la dirección IP y la marca temporal de las peticiones, con fines de seguridad y diagnóstico</td>
 </tr>
@@ -397,7 +398,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <tr class="even">
 <td>4</td>
 <td>Ofrecerte el entrenador IA conversacional</td>
-<td>Mensajes del chat + contexto de perfil, planes y marcas (3.3, 3.4)</td>
+<td>Mensajes del chat + contexto de perfil, planes y marcas (3.3, 3.4); si reportas un mensaje, ese mensaje y un trozo de la conversación</td>
 <td>Consentimiento explícito — art. 6.1.a y art. 9.2.a. El uso del coach es voluntario</td>
 </tr>
 <tr class="odd">
@@ -502,8 +503,14 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>La oposición que has pedido, junto a tu cuenta</td>
 <td>La ejecución del contrato, para prestarte el servicio que pides (art. 6.1.b del RGPD). Sin IA</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>22</td>
+<td>Dar el premio del programa «Invita a tu compañero» a quien invita (3.1)</td>
+<td>Quién te invitó, si entraste con su enlace o pusiste su código al darte de alta, y una huella cifrada del número de compra; a quien invita solo le contamos cuántas personas de su enlace se han suscrito, nunca quién</td>
+<td>Para quien invita, la ejecución del contrato, según las bases del programa (art. 6.1.b del RGPD); para quien entra con el enlace o pone el código, nuestro interés legítimo en dar el premio a quien le invitó y en evitar que una suscripción cuente dos veces (art. 6.1.f del RGPD). Sin IA</td>
+</tr>
+<tr class="odd">
+<td>23</td>
 <td>Responder, a mano y en la misma publicación, a quien pide ayuda en público con sus pruebas físicas (3.13)</td>
 <td>El enlace a tu publicación y una frase de ella</td>
 <td>Nuestro interés legítimo en dar a conocer Trenzia a quien pide ayuda (art. 6.1.f del RGPD). Con IA, solo para encontrar las publicaciones (Claude, de Anthropic); sin decisiones automatizadas</td>
@@ -668,152 +675,164 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <td>Perfil de personalidad (BFI-2)</td>
 <td>Se elimina inmediatamente, junto con su histórico, cuando lo solicitas desde la propia app</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Valoraciones del entrenador IA</td>
 <td>Hasta que borres tu cuenta.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Salud y lesiones (respuestas y consentimiento)</td>
 <td>Hasta que las borres desde esa pantalla o elimines tu cuenta. Se incluyen en la descarga de tus datos</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Copia temporal para preparar tu plan</td>
 <td>Para preparar tu plan guardamos unos días una copia temporal de los datos que usa (tus marcas, las lesiones que has declarado y tu estilo de entrenamiento). Se borra al aplicar el plan y, en todo caso, a las 3 semanas.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Fecha y versión del aviso general de salud y de cada consentimiento aceptado</td>
 <td>Mientras la cuenta permanezca activa, para poder demostrar qué aceptaste y cuándo</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Registros técnicos del servidor (incluida la IP)</td>
 <td>Según la configuración del proveedor de infraestructura (entre 1 y 90 días)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Analítica de producto (nuestra base de datos y PostHog)</td>
 <td>12 meses, con borrado automático posterior</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Estadísticas de la web (PostHog)</td>
 <td>12 meses. La IP no se guarda y el código diario no se puede revertir.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Informes de fallos (Sentry)</td>
 <td>30 días</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Registro de consumo de IA (ai_usage_log)</td>
 <td>24 meses</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Datos de facturación y suscripción</td>
 <td>Durante la vigencia de la relación y, después, el plazo legal de prescripción: 4 años en materia tributaria y 6 años conforme al Código de Comercio</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Cuentas inactivas</td>
 <td>Aviso por correo a los 24 meses de inactividad y eliminación a los 36</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Lista de probadores: altas sin confirmar</td>
 <td>Se borran 90 días después del alta</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Lista de probadores: bajas</td>
 <td>Se borran 30 días después de darte de baja</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Lista de probadores: lista de espera</td>
 <td>Los mismos plazos que el resto de la lista de probadores. La lista dejó de admitir altas el 27 de noviembre de 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Lista de probadores: resto</td>
 <td>Se borran 6 meses después de terminar la fase beta. Si te has hecho usuario de la app, tus datos de la app siguen los plazos anteriores</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Comentarios enviados desde la app</td>
 <td>Se borran con tu cuenta. En todo caso, los enviados durante la fase beta se borran 6 meses después de que termine, y los posteriores, a los 24 meses</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Seguimiento del uso durante la prueba y el acceso gratuito, y respuestas a las encuestas</td>
 <td>Se borran con tu inscripción en la lista de probadores, en los mismos plazos que la lista</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Comentario tras el examen (sin publicar)</td>
 <td>Se borra con tu cuenta y, como tarde, a los 24 meses</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Testimonio publicado</td>
 <td>Hasta que retires el permiso o elimines tu cuenta y, como máximo, 2 años desde la publicación. Lo retiramos de la web y de nuestros perfiles en un máximo de 7 días. No podemos retirar las copias que otras personas hayan hecho mientras estuvo publicado. La constancia del permiso y de su retirada (fecha y versión, sin el texto) se conserva 3 años</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Nombre de pila</td>
 <td>Hasta que lo borres en Perfil o elimines tu cuenta</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Registro de avisos de renovación enviados</td>
 <td>Mientras dure la suscripción y 3 años más, como prueba de que se avisó</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Novedades de Trenzia (finalidad 17)</td>
 <td>Hasta que te des de baja de las novedades o borres tu cuenta. Si te das de baja, guardamos solo tu correo en una lista de exclusión para no volver a escribirte</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Correos para ayudarte a empezar (finalidad 19)</td>
 <td>Hasta que te des de baja o borres tu cuenta. Si te das de baja, solo guardamos tu correo en la lista de exclusión (como en las novedades)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Avisos de que paraste una sesión por dolor</td>
 <td>90 días desde cada aviso o 30 días después de retirar el permiso, lo que ocurra antes</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Vídeos enviados al preparador</td>
 <td>90 días desde que los subes; como máximo 30 días después de retirar el permiso</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Correcciones del preparador</td>
 <td>Mientras dure el vínculo; se borran al retirarlo o al borrar tu cuenta</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Datos compartidos con el preparador (marcas, sesiones, registro diario)</td>
 <td>Se comparten mientras dure el vínculo. Al retirar el permiso, el preparador deja de verlos al momento</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Constancia del consentimiento para el preparador (versión, fecha, preparador, cada permiso y su retirada)</td>
 <td>Mientras dure la cuenta y 3 años más, como prueba de que lo diste</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Archivo de plan que sube el preparador</td>
 <td>Se borra al confirmar el plan convertido. Si no se confirma, a los 30 días de subirlo</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Plan convertido sin confirmar (borrador)</td>
 <td>30 días</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Plan convertido y confirmado</td>
 <td>Mientras el preparador lo mantenga y su cuenta esté activa; si lo borra o cierra la cuenta, máximo 30 días</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Registro de lecturas de planes (sin contenido)</td>
 <td>12 meses</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Constancia de la confirmación del plan (preparador, fecha, versión)</td>
 <td>Mientras dure la cuenta del preparador y 3 años más</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Boletín de Trenzia (finalidad 20)</td>
 <td>Mientras sigas apuntado. Si no confirmas el alta, se borra a los 7 días. Si te das de baja, guardamos tu correo en una lista para no volver a escribirte y, durante 3 años, la prueba de tu consentimiento y de tu baja (fechas y versión del texto)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Cuenta sin prueba ni pago e inactiva</td>
 <td>Si no empiezas la prueba ni te suscribes y no entras en Trenzia durante 12 meses, borramos tu cuenta y sus datos. Te avisamos por correo 30 días antes para que, si quieres conservarla, solo tengas que entrar</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Oposición que has pedido y aún no está en Trenzia (finalidad 21)</td>
 <td>Se borra cuando la cargamos o si borras tu cuenta; si quieres quitarla antes, escríbenos a privacidad@trenzia.es</td>
 </tr>
 <tr class="odd">
-<td>Enlace y frase de una publicación pública (finalidad 22)</td>
+<td>Quién te invitó, en «Invita a tu compañero» (finalidad 22)</td>
+<td>Mientras dure el programa y 1 año más, para atender reclamaciones</td>
+</tr>
+<tr class="even">
+<td>Huella cifrada del número de compra (finalidad 22)</td>
+<td>El mismo plazo que los datos de facturación (6 años conforme al Código de Comercio), también si borras tu cuenta, sin tu nombre ni tu correo</td>
+</tr>
+<tr class="odd">
+<td>Mensajes del coach que reportas (finalidad 4)</td>
+<td>Hasta resolver el aviso, como mucho 30 días</td>
+</tr>
+<tr class="even">
+<td>Enlace y frase de una publicación pública (finalidad 23)</td>
 <td>7 días como máximo, se haya respondido o no</td>
 </tr>
 </tbody>
@@ -936,6 +955,7 @@ h1,h2{font-family:Poppins,Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,
 <li>Versión 1.15.4 (29 de diciembre de 2026): se aclara en el apartado 3.7 que los vídeos que envías a tu preparador llevan sonido.</li>
 <li>Versión 1.16 ([FECHA DE PUBLICACIÓN]): algunas funciones pasan a requerir una suscripción de pago, que se gestiona a través de Apple, Google y RevenueCat (apartados 3.6 y 5); la prueba cerrada terminó el 27 de noviembre de 2026 y la lista de probadores, incluida la lista de espera, ya no admite altas nuevas (apartados 2, 3.8, 4 y 6); se añade el comentario voluntario tras tu examen y, si das permiso, la publicación de tu testimonio con tu nombre de pila y tu oposición en la web y en redes, sin anuncios (apartados 3.9, 4, 5, 5.1, 6 y 8); se detallan los correos de aviso de renovación y de cambios en las funciones de pago, y se añade el envío de novedades de Trenzia con baja en cada correo (apartados 3.6, 4, 5 y 6); se añade el nombre de pila opcional, con su finalidad, su conservación y su exportación (apartados 3.1, 4, 5, 6 y 8); se añaden los correos para ayudarte a empezar (apartados 4, 5 y 6); se añade la copia temporal de los datos que usamos para preparar tu plan, que se borra al aplicarlo y, en todo caso, a las 3 semanas (apartado 6); se añade el boletín de Trenzia, al que te puedes apuntar en la web, con su base (tu consentimiento), su conservación y su proveedor (Resend) (apartados 3.12, 4, 5 y 6); se aclara que, si haces el test de personalidad y no eliges el tono neutro, al coach con IA solo le enviamos indicaciones de estilo (cómo hablarte), nunca tus respuestas ni tus puntuaciones (apartado 3.4); se corrige la descripción del cuestionario de personalidad (120 preguntas, con rasgos y facetas) (apartado 3.4); se añade la valoración «¿Te ha servido?» del entrenador IA (apartados 3.4, 5 y 6); se añaden la oposición que puedes dejar pedida y el borrado de las cuentas sin prueba ni pago que llevan 12 meses sin entrar (apartados 3.4, 4 y 6); se precisa que en el registro de cada sesión guardamos la zona del cuerpo donde marcas molestia o dolor (apartado 3.3); se añade que guardamos por dónde nos conociste, solo para contar en conjunto qué canales traen usuarios (apartados 3.1 y 4); se renumera el apartado de respuestas en redes (antes 3.12, ahora 3.13; finalidad 16, ahora 23) y se precisa en la fila de Anthropic que esas publicaciones pueden llevar el nombre de quien publica.</li>
 <li>Versión 1.18 ([FECHA DE LA 1.18]): si marcas dolor en una sesión, guardamos también cuánto te duele de 0 a 10 y si ha aparecido de golpe o te cambia la forma de moverte, y la zona se usa para no volver a cargarla hasta que ya no te duela y, si se repite, para ponerla en pausa (apartado 3.3), y aclara que los vídeos al preparador llevan su sonido.</li>
+<li>Versión 1.19 ([FECHA DE LA 1.19]): se añade el programa «Invita a tu compañero»: si entras con el enlace de otra persona o pones su código al darte de alta, guardamos quién te invitó para darle su premio, y una huella cifrada del número de compra para que una suscripción no cuente dos veces (apartados 3.1, 4 y 6); y si reportas un mensaje del coach, lo revisamos y lo borramos en 30 días como mucho (apartados 3, 4 y 6).</li>
 </ul>
 <hr />
 <h2 id="contacto">11. Contacto</h2>
