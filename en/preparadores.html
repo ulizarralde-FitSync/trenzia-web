@@ -57,7 +57,7 @@
  @media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
  .cab nav a.enlace:hover{text-decoration:underline}
  /* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. */
- @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
+ @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href^="/?"],.cab nav a.enlace[href*="preparadores.html"]{display:none}}
 
  /* Botón principal: naranja con texto tinta (la única acción naranja de cada bloque) */
  .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--o);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px;border-radius:var(--r);padding:10px 16px;white-space:nowrap}
@@ -156,6 +156,7 @@
 
  /* Página de preparadores (encargo del 14/12/2026): dos botones juntos y cuatro pasos */
  .acciones{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0}
+@media (max-width:479px){.acciones .boton{white-space:normal;text-align:center}}
  .boton.secundario{background:transparent;color:var(--txt);border:1px solid var(--borde)}
  .boton.secundario:hover{border-color:var(--txt)}
  .articulo .lista-puntos{padding-left:20px}

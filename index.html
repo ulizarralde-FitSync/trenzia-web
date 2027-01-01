@@ -163,7 +163,7 @@
  .cab{position:sticky;top:0;z-index:40;background:#0B0C0E;box-shadow:0 0 0 100vmax #0B0C0E;clip-path:inset(0 -100vmax)}
  html{scroll-padding-top:84px}
  /* Por debajo de 640 px la cabecera va en una línea (prueba de uso, 14/12): sin «Inicio» (lo hace el logo) y sin «Preparadores», que está en el pie de todas las páginas. */
- @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
+ @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href^="/?"],.cab nav a.enlace[href*="preparadores.html"]{display:none}}
  .cab nav a.enlace{font-size:15px;font-weight:600;text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}
  .cab nav .boton{margin-left:4px;padding:10px 12px}
  .cab .largo{display:none}
@@ -313,7 +313,7 @@
    <h1>Un plan para todas tus pruebas físicas que <em>cambia cada día según cómo te encuentras.</em></h1>
    <p class="entradilla">Carrera, natación y fuerza repartidas en tu semana, con el baremo de tu convocatoria y el tiempo que tienes.</p>
   </div>
-  <img class="captura" src="img/app-hoy-r-390.webp" srcset="img/app-hoy-r-390.webp 390w, img/app-hoy-r-780.webp 780w" sizes="(min-width:880px) 300px, 280px" width="390" height="402" decoding="async" fetchpriority="high" alt="Pantalla Hoy de la app: la sesión del viernes 11, course navette de 61 minutos con rodaje base y técnica de pivote, y el botón Empezar sesión.">
+  <img class="captura" src="img/app-hoy-r-390.webp" srcset="img/app-hoy-r-390.webp 390w, img/app-hoy-r-780.webp 780w" sizes="(min-width:880px) 300px, 280px" width="390" height="354" decoding="async" fetchpriority="high" alt="Pantalla Hoy de la app: la sesión del miércoles 16, natación de 30 minutos con técnica y primeros sprints cortos, la marca mínima ya conseguida y el botón Empezar sesión.">
  </div>
 
  <section class="problema" aria-labelledby="problema-titulo">
@@ -331,11 +331,11 @@
   <h2 id="resuelve-titulo">Qué hace Trenzia por ti</h2>
   <div class="bloques">
    <div class="bloque">
-    <img class="captura" src="img/app-semana-r-390.webp" srcset="img/app-semana-r-390.webp 390w, img/app-semana-r-780.webp 780w" sizes="280px" width="390" height="692" loading="lazy" decoding="async" alt="Pantalla Semana de la app: del lunes 7 al domingo 13, dominadas, circuito de agilidad, carrera, press banca, course navette y natación, cada día marcado como hecho, hoy, pendiente o sin registrar.">
+    <img class="captura" src="img/app-semana-r-390.webp" srcset="img/app-semana-r-390.webp 390w, img/app-semana-r-780.webp 780w" sizes="280px" width="390" height="734" loading="lazy" decoding="async" alt="Pantalla Semana de la app, del 14 al 20 de diciembre: cinco sesiones (press banca y course navette, natación, circuito de agilidad y course navette) y tres días de descanso: martes, viernes y domingo.">
     <div><h3>Un solo plan para todas tus pruebas</h3><p>Se reparten en tu semana según tus días, dónde entrenas y lo que necesita descansar cada músculo.</p></div>
    </div>
    <div class="bloque">
-    <img class="captura" src="img/app-checkin-r-390.webp" srcset="img/app-checkin-r-390.webp 390w, img/app-checkin-r-780.webp 780w" sizes="280px" width="390" height="692" loading="lazy" decoding="async" alt="Check-in de hoy en la app: 7 horas de sueño, calidad del sueño 7 de 10, estrés 3 de 10 y agujetas 2 de 10, cada uno con su deslizador.">
+    <img class="captura" src="img/app-checkin-r-390.webp" srcset="img/app-checkin-r-390.webp 390w, img/app-checkin-r-780.webp 780w" sizes="280px" width="390" height="593" loading="lazy" decoding="async" alt="Check-in de hoy en la app: 7 horas de sueño, calidad del sueño 7 de 10, estrés 3 de 10 y agujetas 2 de 10.">
     <div><h3>Cada mañana te pregunta cómo estás y ajusta la sesión</h3><p>Te pregunta cómo has dormido, el estrés y las agujetas, y ajusta la sesión de hoy. Un minuto.</p></div>
    </div>
    <div class="bloque">
@@ -402,10 +402,11 @@
  </section>
 
  <section class="descarga" id="descarga" aria-labelledby="descarga-titulo">
-  <h2 id="descarga-titulo">Empieza hoy, gratis</h2>
+  <h2 id="descarga-titulo">Empieza hoy: 24 horas sin tarjeta</h2>
   <p class="entradilla">Elige tu oposición, mide dónde estás y ten tu plan en 2 minutos.</p>
+  <p class="entradilla">24 horas sin tarjeta para ver tu nota o cuánto te falta y un plan de ejemplo. Después, gratis: los baremos de tu oposición, tus marcas y tus puntuaciones. El plan a medida y el coach (con IA) son de Premium, con 7 días de prueba gratis; luego, 14,99 € al mes o 59,99 € cada 6 meses (pase fundador), si no la cancelas antes. Cancela cuando quieras desde tu cuenta de App Store o Google Play.</p>
   <p class="tiendas">
-   <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_descarga"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
+   <a href="https://apps.apple.com/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_descarga"><img src="img/insignia-app-store.svg" alt="Consíguelo en el App Store" width="144" height="48"></a>
    <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_descarga"><img src="img/insignia-google-play.png" alt="Disponible en Google Play" width="160" height="62"></a>
   </p>
  </section>
@@ -419,7 +420,7 @@
   <details data-faq="datos_salud"><summary>¿Qué hacéis con mis datos de salud?</summary><div class="resp"><p>Tu plan se calcula con datos de salud: tus marcas, tus sesiones, cómo llegas cada mañana (sueño, estrés, agujetas) y, solo si quieres contarlo, tus lesiones. Solo los usamos con tu consentimiento explícito, que te pedimos en la app antes de empezar, y solo para preparar tu plan y ajustarlo.</p><p>Lo que cuentas en «Salud y lesiones» es voluntario y puedes borrarlo cuando quieras desde esa pantalla.</p><p>Para redactar tu plan y responder al entrenador con IA, enviamos parte de tus datos a Anthropic, nuestro proveedor de IA, que los procesa en Estados Unidos. No recibe tu nombre, ni tu correo, ni ningún identificador de tu cuenta, ni tus lesiones, y no usa tus datos para entrenar sus modelos.</p><p>No vendemos tus datos ni los usamos para publicidad. Puedes retirar tu consentimiento cuando quieras desde Ajustes. Como la app no funciona sin estos datos, retirarlo supone eliminar tu cuenta y tus datos. Todo el detalle está en la <a href="privacidad.html">política de privacidad</a>.</p></div></details>
   <details data-faq="apto"><summary>¿Me asegura el apto?</summary><p>No. Nadie puede asegurarlo, y Trenzia tampoco: el apto depende de ti y del día del examen. Trenzia te dice cuánto te falta en cada prueba y qué entrenar para recortarlo.</p></details>
   <details data-faq="marcas"><summary>¿De dónde salen las marcas?</summary><p>De las bases oficiales de cada convocatoria. Cada ficha enlaza a su boletín. Manda siempre la convocatoria oficial.</p></details>
-  <details data-faq="probar"><summary>¿Cómo la consigo?</summary><p>Está en <a href="https://apps.apple.com/es/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_faq">App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_faq">Google Play</a>. Descárgala, elige tu oposición y la app te prepara el plan para tus pruebas físicas.</p></details>
+  <details data-faq="probar"><summary>¿Cómo la consigo?</summary><p>Está en <a href="https://apps.apple.com/app/id6794259784" rel="noopener" data-tienda="app_store" data-origen="portada_faq">App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.fitsyncopo.app" rel="noopener" data-tienda="google_play" data-origen="portada_faq">Google Play</a>. Descárgala, elige tu oposición y la app te prepara el plan para tus pruebas físicas.</p></details>
  </section>
 
  <p class="preparadores-linea"><a class="enlace-flecha" href="/preparadores.html">¿Eres preparador? Conoce el panel de Trenzia&nbsp;→</a></p>

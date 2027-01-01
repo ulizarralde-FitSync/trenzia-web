@@ -57,7 +57,7 @@
  @media (min-width:480px){.cab .largo{display:inline;white-space:pre}}
  .cab nav a.enlace:hover{text-decoration:underline}
  /* Página de preparadores (14/12/2026): con «Preparadores» la cabecera no cabe en una fila por debajo de 640 px. Ahí ese enlace baja a una segunda línea, a la derecha; nunca se esconde. */
- @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href$="preparadores.html"]{display:none}}
+ @media (max-width:639px){.cab nav a.enlace[href="/"],.cab nav a.enlace[href^="/?"],.cab nav a.enlace[href*="preparadores.html"]{display:none}}
 
  /* Botón principal: naranja con texto tinta (la única acción naranja de cada bloque) */
  .boton{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--o);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px;border-radius:var(--r);padding:10px 16px;white-space:nowrap}
@@ -156,6 +156,7 @@
 
  /* Página de preparadores (encargo del 14/12/2026): dos botones juntos y cuatro pasos */
  .acciones{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0}
+@media (max-width:479px){.acciones .boton{white-space:normal;text-align:center}}
  .boton.secundario{background:transparent;color:var(--txt);border:1px solid var(--borde)}
  .boton.secundario:hover{border-color:var(--txt)}
  .articulo .lista-puntos{padding-left:20px}
@@ -191,7 +192,7 @@
   <a class="boton" href="mailto:soporte@trenzia.es?subject=Voglio%20essere%20preparatore%20su%20Trenzia&amp;body=Nome%3A%0AConcorsi%20che%20prepari%3A%0ACitt%C3%A0%20o%20online%3A%0ASito%20o%20social%3A%0A">Voglio essere preparatore su Trenzia</a>
   <a class="boton secundario" href="https://panel.trenzia.es" rel="noopener">Ho già un account: entra nel pannello</a>
  </p>
- <p class="nota-legal"><a href="/privacidad.html#si-te-vinculas-con-un-preparador" hreflang="es">Informativa sulla privacy (in spagnolo)</a></p>
+ <p class="nota-legal"><a href="/it/privacidad.html#si-te-vinculas-con-un-preparador">Informativa sulla privacy</a></p>
  <section aria-labelledby="p1">
   <h2 id="p1">Cosa ti dà il pannello</h2>
   <ul class="lista-puntos">
@@ -224,8 +225,8 @@
 <footer class="ancho">
  <p><a href="/it/como-planifica-trenzia.html">Come nasce il tuo piano</a> <a href="/it/preparadores.html">Preparatori</a></p>
  <p>
-  <a href="/privacidad.html" hreflang="es">Informativa sulla privacy (in spagnolo)</a>
-  <a href="/terminos.html" hreflang="es">Termini d'uso (in spagnolo)</a>
+  <a href="/it/privacidad.html">Informativa sulla privacy</a>
+  <a href="/it/terminos.html">Termini d'uso</a>
   <a href="/it/eliminar-cuenta.html">Elimina account</a>
   <a href="/aviso-legal.html" hreflang="es">Note legali (in spagnolo)</a>
  </p>
