@@ -7,6 +7,7 @@ Las marcas y tablas de cada convocatoria se transcriben de las bases oficiales (
 ## Pruebas físicas por oposición
 
 - [Índice de oposiciones](https://trenzia.es/oposiciones/?ref=ia): buscador y calculadora de nota
+- [Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente](https://trenzia.es/oposiciones/agentes-medioambientales.html?ref=ia): 1 prueba, BOE n.º 323, de 30 de diciembre de 2026
 - [Bomberos del Principado de Asturias (SEPA)](https://trenzia.es/oposiciones/bomberos-auton-asturias.html?ref=ia): 6 pruebas, BOPA n.º 238, de 11 de diciembre de 2026
 - [Bomberos del Gobierno de Cantabria](https://trenzia.es/oposiciones/bomberos-auton-cantabria.html?ref=ia): 6 pruebas, BOC (Cantabria) n.º 189, de 1 de octubre de 2026
 - [Bombers de la Generalitat](https://trenzia.es/oposiciones/bomberos-auton-cataluna.html?ref=ia): 3 pruebas, DOGC n.º 9751, de 15 de septiembre de 2026
@@ -55,6 +56,7 @@ Las marcas y tablas de cada convocatoria se transcriben de las bases oficiales (
 - [Policía Local de Galicia](https://trenzia.es/oposiciones/policia-local-galicia.html?ref=ia): 5 pruebas por persona, DOG n.º 143, de 31 de julio de 2026
 - [Policía Local de Puigcerdà](https://trenzia.es/oposiciones/policia-local-puigcerda.html?ref=ia): 5 pruebas, BOP de Girona n.º 214, de 6 de noviembre de 2026
 - [Guardia Urbana de Barcelona](https://trenzia.es/oposiciones/policia-mun-barcelona.html?ref=ia): 3 pruebas, DOGC n.º 9374, de 19 de marzo de 2025
+- [Agentes del Servicio de Vigilancia Aduanera](https://trenzia.es/oposiciones/vigilancia-aduanera.html?ref=ia): 4 pruebas, BOE n.º 323, de 30 de diciembre de 2026
 
 ## Sobre la app
 

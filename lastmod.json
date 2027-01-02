@@ -1,6 +1,10 @@
 {
   "oposiciones/": {
-    "hash": "f16fcf038b182307",
+    "hash": "d6ea7187462f9248",
+    "fecha": "2027-01-02"
+  },
+  "oposiciones/agentes-medioambientales.html": {
+    "hash": "4b82cc10a7219e49",
     "fecha": "2027-01-02"
   },
   "oposiciones/bomberos-auton-asturias.html": {
@@ -193,6 +197,10 @@
   },
   "oposiciones/policia-mun-barcelona.html": {
     "hash": "9ea107691efd7d89",
+    "fecha": "2027-01-02"
+  },
+  "oposiciones/vigilancia-aduanera.html": {
+    "hash": "86dc175c79bcd32e",
     "fecha": "2027-01-02"
   }
 }
