@@ -55,6 +55,33 @@ var TrenziaNota = (() => {
     return marca !== null && !!metricaDelUsuario && !!metricaDelBaremo && metricaDelUsuario !== metricaDelBaremo;
   }
 
+  // supabase/functions/_shared/varias_convocatorias.ts
+  var FACTOR = {
+    m: { base: "m", f: 1 },
+    km: { base: "m", f: 1e3 },
+    s: { base: "s", f: 1 },
+    seg: { base: "s", f: 1 },
+    min: { base: "s", f: 60 },
+    kg: { base: "kg", f: 1 },
+    g: { base: "kg", f: 1e-3 },
+    cm: { base: "m", f: 0.01 }
+  };
+  function normalizarCondicion(valor, unidad) {
+    if (valor === null || valor === void 0 || valor === "") return null;
+    const v = Number(valor);
+    if (!Number.isFinite(v)) return null;
+    const u = (unidad != null ? unidad : "").trim().toLowerCase();
+    const k = FACTOR[u];
+    if (!k) return { v, u };
+    return { v: Math.round(v * k.f * 1e6) / 1e6, u: k.base };
+  }
+  function esOtraCondicion(a, b) {
+    const x = normalizarCondicion(a.test_condition_value, a.test_condition_unit);
+    const y = normalizarCondicion(b.test_condition_value, b.test_condition_unit);
+    if (!x || !y || !x.u || x.u !== y.u) return false;
+    return Math.abs(x.v - y.v) >= 1e-6;
+  }
+
   // supabase/functions/_shared/points_tramos.ts
   function tramosDe(rows) {
     const out = [];
@@ -136,7 +163,8 @@ var TrenziaNota = (() => {
       ...o.nota === "media" ? { nota: "media" } : {},
       ...minPrueba !== null && o.min_points_per_test_raw === true ? { min_points_per_test_raw: true } : {},
       ...excepciones && !ambas ? { exceptions: excepciones } : {},
-      ...ceros !== null && !ambas ? { zeros_allowed: ceros } : {}
+      ...ceros !== null && !ambas ? { zeros_allowed: ceros } : {},
+      ...o.sin_minimo === true && minPrueba === null && num(o.min_total_points) === null ? { sin_minimo: true } : {}
     };
     if (rules.min_points_per_test === null && rules.min_total_points === null && rules.max_total_points === null) return null;
     return rules;
@@ -240,17 +268,22 @@ var TrenziaNota = (() => {
     const label = r.apto ? labelForPoints(r.puntos, minP, maxP) : "No apto";
     return { puntos: r.puntos, isApto: r.apto, puntos_min: minP, puntos_max: maxP, label };
   }
-  function pickBaremeFor(userTest, baremes) {
+  function emparejarBaremo(userTest, baremes) {
     var _a;
     const wantSubtype = (_a = userTest.test_subtype) != null ? _a : null;
     const sameType = baremes.filter((b) => b.test_type === userTest.test_type);
-    const exact = sameType.find((b) => {
-      var _a2;
-      return ((_a2 = b.test_subtype) != null ? _a2 : null) === wantSubtype;
-    });
-    if (exact) return exact;
-    if (sameType.length === 1) return sameType[0];
-    return null;
+    const elegir = (filas) => {
+      var _a2, _b;
+      return (_b = filas.find((b) => {
+        var _a3;
+        return ((_a3 = b.test_subtype) != null ? _a3 : null) === wantSubtype;
+      })) != null ? _b : sameType.length === 1 ? (_a2 = filas[0]) != null ? _a2 : null : null;
+    };
+    const bareme = elegir(sameType.filter((b) => !esOtraCondicion(userTest, b)));
+    return { bareme, otraCondicion: !bareme && elegir(sameType) !== null };
+  }
+  function pickBaremeFor(userTest, baremes) {
+    return emparejarBaremo(userTest, baremes).bareme;
   }
 
   // supabase/functions/_shared/score_totals.ts
@@ -364,6 +397,20 @@ var TrenziaNota = (() => {
         min_points: null,
         points_max: null,
         scored_by: "binary"
+      };
+    }
+    if (!isApto && p.sinMinimo) {
+      return {
+        ...base,
+        mark: marca,
+        puntos: 0,
+        label: "Por debajo de la referencia",
+        is_apto: true,
+        bajo_referencia: true,
+        percent_of_max: 0,
+        min_points: minPoints,
+        points_max: maxPoints,
+        scored_by: "lineal"
       };
     }
     let puntos;
@@ -554,7 +601,8 @@ var TrenziaNota = (() => {
         metricaDeLaMarca: p.metricaDeLaMarca,
         baremo,
         scoringModel: p.scoringModel,
-        tramosDelTipo
+        tramosDelTipo,
+        sinMinimo: p.sinMinimo
       })
     };
   }
