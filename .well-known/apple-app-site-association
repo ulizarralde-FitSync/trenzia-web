@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["[IDENTIFICADOR-DE-EQUIPO-DE-APPLE].com.fitsyncopo.app"],
+        "components": [
+          { "/": "/app/reset-password" },
+          { "/": "/app/login-callback" }
+        ]
+      }
+    ]
+  }
+}

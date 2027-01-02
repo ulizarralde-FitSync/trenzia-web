@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fitsyncopo.app",
+      "sha256_cert_fingerprints": ["[HUELLA-SHA256-DE-ANDROID]"]
+    }
+  }
+]
