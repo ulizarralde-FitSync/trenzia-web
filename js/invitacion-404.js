@@ -1,0 +1,1 @@
+/* Invitaciones (20/12): /i/<código> salta a la página /i/ con el código. */(function(){var m=location.pathname.match(/^\/i\/([A-Za-z2-9]{8})\/?$/);if(m)location.replace("/i/?c="+m[1].toLowerCase());})();
