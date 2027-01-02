@@ -4,16 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0B0C0E">
-<script>
- // Portal (09/12/2026): probar ya no es una página de destino. Lleva a la descarga de la
- // portada con su ?ref= (si es válido, como en ref.js). Se queda aquí solo con #ya, el
- // «¿Ya te apuntaste…?» que enlaza probar-gestionar: pedir el enlace de baja y borrado.
- (function () {
-  if (location.hash === "#ya") return;
-  var r = new URLSearchParams(location.search).get("ref");
-  location.replace("/" + (r && /^[a-z0-9-]{1,40}$/.test(r) ? "?ref=" + r : "") + "#descarga");
- })();
-</script>
+<script src="/js/probar-salto.js"></script>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
@@ -84,48 +75,7 @@
  </footer>
 </main>
 
-<script>
-(() => {
-  "use strict";
-  // Página de descarga desde que la app está en las tiendas (web-66). El formulario
-  // de alta ya no está; solo queda pedir el enlace de baja y borrado.
-  // ?oposicion= y ?ref= pueden seguir llegando de las fichas y de las redes: no se usan aquí
-  // (ref.js y analitica.js leen ?ref= por su cuenta).
-  const API = "https://zbmtqhipmnsztplraeqk.supabase.co/functions/v1/beta-testers";
-  const abierto = Date.now();
-  const $ = (id) => document.getElementById(id);
-  // probar.html#ya viene de «pedir el enlace otra vez».
-  if (location.hash === "#ya") $("ya").open = true;
-
-  // ── «¿Ya te apuntaste?»: manda el enlace de baja y borrado ──
-  $("form-enlace").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    $("err-enlace").textContent = "";
-    const boton = $("enviar-enlace");
-    boton.disabled = true;
-    try {
-      const r = await fetch(API, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ accion: "enlace", email: $("email-enlace").value, web: $("web-enlace").value, ms: Date.now() - abierto }),
-      });
-      const d = await r.json().catch(() => ({}));
-      if (r.ok) {
-        $("form-enlace").hidden = true;
-        const h = $("hecho-enlace");
-        h.hidden = false;
-        h.textContent = "Si ese correo está en la lista, te acabamos de mandar el enlace. Si no lo ves en unos minutos, mira en correo no deseado.";
-      } else {
-        $("err-enlace").textContent = (d.errores && d.errores.email) || d.message || "Algo ha fallado. Inténtalo de nuevo.";
-      }
-    } catch {
-      $("err-enlace").textContent = "No hemos podido conectar. Inténtalo de nuevo.";
-    } finally {
-      boton.disabled = false;
-    }
-  });
-})();
-</script>
+<script src="/js/probar.js"></script>
 <script src="/oposiciones/ref.js"></script>
 <script src="/analitica.js" defer></script>
 </body>
