@@ -15,7 +15,7 @@
  * lleva de una página a otra. Lo publica el generador en /oposiciones/tienda.js.
  */
 (function () {
-  var APPLE_CAMPANA = "https://apps.apple.com/app/apple-store/id6794259784";
+  var APPLE_CAMPANA = "https://apps.apple.com/es/app/apple-store/id6794259784";
   var PT = "129216101";
 
   var ref = new URLSearchParams(location.search).get("ref");
