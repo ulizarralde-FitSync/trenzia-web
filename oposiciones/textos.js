@@ -20,7 +20,7 @@ var TrenziaTextos = (function () {
   const estadoCompleto = (c) => c.aviso ? String(c.aviso).trim().replace(/\.$/, "") : c.estado === "proximamente" ? (c.estado_sin_fecha ? estado(c.estado) : "Próxima convocatoria") : `${estado(c.estado)}${c.estado_sin_fecha ? ", sin fecha" : ""}`;
   /** La clase de la etiqueta de estado: la del estado o, con aviso, «aviso». */
   const claseEstado = (c) => (c.aviso ? "aviso" : c.estado);
-  const TIPO = { bomberos: "Bomberos", policia: "Policía", policia_local: "Policía local", ejercito: "Ejército" };
+  const TIPO = { bomberos: "Bomberos", policia: "Policía", policia_local: "Policía local", ejercito: "Ejército", otros_estado: "Otros cuerpos del Estado" };
   const tipo = (t) => TIPO[t] ?? legible(t);
   // Solo en el índice (filtro y título del grupo), para que se vea que la Guardia
   // Civil está dentro (web-24). Las fichas siguen diciendo «Policía».
