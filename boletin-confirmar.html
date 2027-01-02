@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Confirma tu correo · Boletín Trenzia</title>
+<link rel="stylesheet" href="probar.css">
+<link rel="stylesheet" href="/cabecera.css">
+</head>
+<body>
+<main>
+ <header class="cab">
+ <a class="logo" href="/" aria-label="Trenzia, portada"><img class="simbolo" src="/logo.svg" alt="" width="37" height="32"><img class="completo" src="/lockup.svg" alt="" width="161" height="32"></a>
+ <nav aria-label="Principal">
+ <a class="enlace" href="/">Inicio</a>
+ <a class="enlace" href="/oposiciones/">Oposiciones</a>
+ <a class="enlace" href="/preparadores.html">Preparadores</a>
+ <a class="boton" href="/#descarga">Descarga</a>
+ </nav>
+ </header>
+
+ <!--
+  El enlace del correo trae aquí, y es ESTE botón el que actúa. No se hace nada
+  al abrir la página: los antivirus del correo abren los enlaces antes que la
+  persona. Borrador (17/12/2026), sin publicar: contrato de boletin-alta, PR #1906.
+ -->
+ <section id="pedir">
+  <h1>Confirma tu correo</h1>
+  <p class="lead">Pulsa el botón para confirmar que este correo es tuyo y recibir el boletín de Trenzia.</p>
+  <button class="primary" id="accion" type="button">Confirmar mi correo</button>
+  <span class="err" id="err"></span>
+ </section>
+
+ <section id="resultado" tabindex="-1" aria-live="polite" hidden></section>
+
+ <footer>
+  <p><a href="/oposiciones/">Pruebas físicas por oposición</a> <a href="/preparadores.html">Preparadores</a></p>
+  <p>
+   <a href="privacidad.html">Política de privacidad</a>
+   <a href="terminos.html">Términos de uso</a>
+   <a href="aviso-legal.html">Aviso legal</a>
+   <a href="accesibilidad.html">Accesibilidad</a>
+  </p>
+  <p>Síguenos: <a href="https://www.instagram.com/trenzia.app/" rel="noopener me">Instagram</a> <a href="https://www.tiktok.com/@trenziaapp" rel="noopener me">TikTok</a> <a href="https://www.linkedin.com/company/trenzia/" rel="noopener me">LinkedIn</a></p>
+  <p>Contacto: <a href="mailto:soporte@trenzia.es">soporte@trenzia.es</a></p>
+ </footer>
+</main>
+
+<script>
+(() => {
+  "use strict";
+  const API = "https://zbmtqhipmnsztplraeqk.supabase.co/functions/v1/boletin-alta";
+  const q = new URLSearchParams(location.search);
+  // Los datos del enlace no se quedan en la barra de direcciones (capturas, historial).
+  if (location.search) history.replaceState(null, "", location.pathname);
+  const pedir = document.getElementById("pedir");
+  const res = document.getElementById("resultado");
+  function mostrar(titulo, parrafos, enlace) {
+    pedir.hidden = true;
+    res.hidden = false;
+    res.textContent = "";
+    const h = document.createElement("h1");
+    h.textContent = titulo;
+    res.appendChild(h);
+    for (const p of parrafos) {
+      const el = document.createElement("p");
+      el.textContent = p;
+      res.appendChild(el);
+    }
+    if (enlace) {
+      const a = document.createElement("a");
+      a.href = enlace[1];
+      a.textContent = enlace[0];
+      a.className = "primary";
+      const p = document.createElement("p");
+      p.appendChild(a);
+      res.appendChild(p);
+    }
+    res.focus();
+  }
+  const INICIO = ["Ir a Trenzia", "/"];
+  const t = q.get("t") || "";
+  if (!t) { mostrar("Falta el enlace", ["Abre el enlace del correo que te hemos mandado, o apúntate de nuevo en la página del boletín."], ["Ir al boletín", "/boletin.html"]); return; }
+  document.getElementById("accion").addEventListener("click", async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    b.textContent = "Confirmando…";
+    try {
+      const r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ accion: "confirmar", t }) });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok && d.ok) {
+        mostrar("Correo confirmado", ["Gracias. Desde ahora te avisaremos de las convocatorias nuevas con pruebas físicas. Puedes darte de baja con el enlace de cualquier correo."], INICIO);
+        return;
+      }
+      if (d.error === "enlace") {
+        mostrar("Este enlace no es válido", ["Puede que haya caducado: los correos sin confirmar se borran a los 7 días. Apúntate de nuevo en la página del boletín."], ["Ir al boletín", "/boletin.html"]);
+        return;
+      }
+      throw new Error("respuesta inesperada");
+    } catch {
+      b.disabled = false;
+      b.textContent = "Confirmar mi correo";
+      document.getElementById("err").textContent = "No hemos podido confirmar. Revisa tu conexión e inténtalo de nuevo.";
+    }
+  });
+})();
+</script>
+</body>
+</html>
