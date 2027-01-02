@@ -17,7 +17,7 @@
   let conv = W.convocatoriaPorDefecto(convs);
   let sexo = "M";
   let nacimiento = null, edadEscrita = null;
-  const marcasTxt = {};
+  const marcasPulifano = {};
 
   // Estadísticas sin cookies (web-52, /analitica.js): códigos y resultado, nunca las marcas ni la edad.
   const medir = (nombre, props) => (globalThis.trz = globalThis.trz || []).push([nombre, props]);
@@ -109,14 +109,14 @@
         <div class="prueba-cab"><h3 id="t-${p.codigo}">${esc(nombre)}</h3><span class="pts" id="pts-${p.codigo}"></span></div>
         ${T.comoSeHace(p.prueba.baremos).map((t) => `<p class="como">${esc(t)}</p>`).join("")}
         <p class="cond">${esc(T.condicion(b, uni, T.noElimina(c), T.enMinutos(p.prueba)))}</p>
-        <div class="entrada"><input id="in-${p.codigo}" inputmode="${entero ? "numeric" : "decimal"}" autocomplete="off" placeholder="${ayuda}" value="${esc(marcasTxt[p.codigo] ?? "")}" aria-label="Tu marca en ${esc(nombre)}, en ${esc(T.unidadCampo(b.metrica, uni))}" aria-describedby="msg-${p.codigo}"><span class="unidad">${esc(T.unidadCampo(b.metrica, uni))}</span></div>
+        <div class="entrada"><input id="in-${p.codigo}" inputmode="${entero ? "numeric" : "decimal"}" autocomplete="off" placeholder="${ayuda}" value="${esc(marcasPulifano[p.codigo] ?? "")}" aria-label="Tu marca en ${esc(nombre)}, en ${esc(T.unidadCampo(b.metrica, uni))}" aria-describedby="msg-${p.codigo}"><span class="unidad">${esc(T.unidadCampo(b.metrica, uni))}</span></div>
         <div class="barra" aria-hidden="true"><i id="bar-${p.codigo}"></i></div>
         <p class="msg" id="msg-${p.codigo}" aria-live="polite"></p>
       </section>`;
     }).join("");
     res.pruebas.forEach((p) => {
       const i = $("in-" + p.codigo);
-      if (i) i.addEventListener("input", (e) => { marcasTxt[p.codigo] = e.target.value; calcula(); });
+      if (i) i.addEventListener("input", (e) => { marcasPulifano[p.codigo] = e.target.value; calcula(); });
     });
     calcula();
   }
@@ -150,7 +150,7 @@
     const marcas = {}, leidas = {};
     for (const p of c.pruebas) {
       const b = p.baremos[0];
-      const v = W.leeMarca(marcasTxt[p.codigo], b && b.metrica, cat[p.codigo] && cat[p.codigo].unidad);
+      const v = W.leeMarca(marcasPulifano[p.codigo], b && b.metrica, cat[p.codigo] && cat[p.codigo].unidad);
       leidas[p.codigo] = v;
       marcas[p.codigo] = Number.isNaN(v) ? null : v;
     }
@@ -158,7 +158,7 @@
     // puntúa: cuenta como vacía y sale un aviso. Se mira con el baremo de esta persona (web-46).
     const avisos = {};
     for (const p of W.puntuar(N, c, sexo, edad, marcas).pruebas) {
-      const a = p.baremo && T.revisaMarca(marcasTxt[p.codigo], marcas[p.codigo], p.baremo, cat[p.codigo] && cat[p.codigo].unidad);
+      const a = p.baremo && T.revisaMarca(marcasPulifano[p.codigo], marcas[p.codigo], p.baremo, cat[p.codigo] && cat[p.codigo].unidad);
       if (a) { avisos[p.codigo] = a; marcas[p.codigo] = null; }
     }
     const res = W.puntuar(N, c, sexo, edad, marcas);
@@ -191,7 +191,7 @@
         ptsEl.textContent = p.r.label === "Sin marca" ? "–" : p.r.is_apto ? "Apto" : "No apto";
         bar.style.width = p.r.is_apto ? "100%" : "0";
       }
-      const m = mensaje(p, marcasTxt[p.codigo], res.nota.tipo);
+      const m = mensaje(p, marcasPulifano[p.codigo], res.nota.tipo);
       msg.className = m.cls;
       msg.textContent = m.txt;
     }
